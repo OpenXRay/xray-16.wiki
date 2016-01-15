@@ -1,8 +1,25 @@
 Most recent changes are listed first.
 
-<!-- XXX nitrocaster: List all changes compared to vanilla engine -->
-
 ## New/changed features
+* [8fa8982](../../commit/8fa8982)
+  New script bingings dumper (run game with `-dump_bindings` parameter to execute dumper)
+  * `XXX: add link to feature description`
+* [2acea69](../../commit/2acea69)
+  Deleted `lua_help` console command (along with the related script engine function)
+* [b94f18c](../../commit/b94f18c) `*`
+  Luabind updated to v0.9.1 ([OpenXRay/luabind-deboostified](https://github.com/OpenXRay/luabind-deboostified))
+* [84f3b8a](../../commit/84f3b8a)
+  Engine doesn't convert command line to lowercase
+* [fe7bc5f](../../commit/fe7bc5f)
+  Engine doesn't unload render dynamic libraries (to prevent RTTI invalidation)
+* [c216ba2](../../commit/c216ba2) `*`
+  LuaJIT updated to v2.0.4 ([OpenXRay/LuaJIT](https://github.com/OpenXRay/LuaJIT))
+* [24130eb](../../commit/24130eb)
+  Removed virtual memory size check
+* [ab829e1](../../commit/ab829e1)
+  Deleted parental control check
+* [7dce40d](../../commit/7dce40d)
+  Sleep dialog can be closed with ESC
 * [a175012](../../commit/a175012)
   Engine doesn't scan directories with `.xrignore` file
 * [9097307](../../commit/9097307)
@@ -15,6 +32,22 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
+* [34ad8a8](../../commit/34ad8a8)
+  Crash due to null pointer dereference when running `g_kill` command in disconnected state
+* [3373816](../../commit/3373816)
+  Crash due to R_ASSERT failure when trying to stop inactive script profile timer
+* [4dc7572](../../commit/4dc7572)
+  Incorrect name of exported script function
+* [90a9f54](../../commit/90a9f54)
+  Incorrect bullet manager time factor rounding (caused crash when using small time factor)
+* [f0109a3](../../commit/f0109a3)
+  Recursive crash in `xrDebug::backend`
+* [e699503](../../commit/e699503)
+  `xrIDirect3DDevice9::GetSoftwareVertexProcessing` returns `HRESULT` instead of `BOOL`
+* [fdc90c6](../../commit/fdc90c6)
+  Self assignment of `pCaps->VertexTextureFilterCaps`
+* [5ee7d8b](../../commit/5ee7d8b)
+  Crash due to R_ASSERT failure in `CUILines::GetColorFromText` (had been used to crash multiplayer clients)
 * [9097307](../../commit/9097307)
   Crash due to a stack overflow when indexing large directory trees
 * [1ef11cf](../../commit/1ef11cf)
@@ -56,3 +89,20 @@ Most recent changes are listed first.
   Incorrect weather button order in MP voting dialog
 * [2d152f8](../../commit/2d152f8)
   Incorrect depth stencil initialization in `dx10StateUtils::ValidateState`
+
+## Module structure changes
+* [e1fa93f](../../commit/e1fa93f)
+  AI navigation core moved to `xrAICore` dynamic library
+* [7b18fa2](../../commit/7b18fa2)
+  New module `xrRenderGL` for OpenGL renderer
+* [cb4b496](../../commit/cb4b496),
+  [c6f1ada](../../commit/c6f1ada),
+  [6e9d982](../../commit/6e9d982)
+  OpenSSL is linked as external dynamic library, `crypto` merged into `xrCore`
+* [7ae37de](../../commit/7ae37de),
+  [c83bc23](../../commit/c83bc23)
+  Script engine code moved to `xrScriptEngine` dynamic library
+* [a4a74e1](../../commit/a4a74e1)
+  Plugins use `xrCore` instead of deleted `xrCoreStatic`
+* [cdd6c53](../../commit/cdd6c53)
+  `xrCPU_Pipe` merged into `xrCore`
