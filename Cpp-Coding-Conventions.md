@@ -1264,25 +1264,24 @@ code fragments, put a comment line.
 ```
 ### File naming and mandatory content
 
-Class Foo in src/Bar/Foo.cpp & Foo.hpp.
+Class `Foo` in `src/Bar/Foo.cpp` & `Foo.hpp`.
 
 All files should follow this exact example.
 
-Unless using precompiled headers, #include "Config.hpp" must be first in
-the *.cpp file to make sure the features configuration affect all the rest of
-the files. If using precompiled headers, #include "Config.hpp" must appear
-immediately after the precompiled header file (e.g. stdafx.hpp).
+Unless using precompiled headers, `#include "Config.hpp"` must be first in
+the `*.cpp` file to make sure the features configuration affect all the rest of
+the files. If using precompiled headers, `#include "Config.hpp"` must appear
+immediately after the precompiled header file (e.g. `stdafx.hpp`).
 
 Header files must be self contained, i.e. they must be able to compile
 without relying on another include line to come before them.
 
-Therefore #include "Foo.hpp" must be immediately after to make sure Foo.hpp
+Therefore `#include "Foo.hpp"` must be immediately after to make sure Foo.hpp
 compiles standalone without any dependency on includes before it.
 
  GOOD
 
-    Foo.hpp template
-    ------------------------------
+ Foo.hpp template
 ```cpp
     #pragma once
     #include "Config.hpp"
@@ -1290,8 +1289,7 @@ compiles standalone without any dependency on includes before it.
     
     // ... Put here your declarations ...
 ```
-    Foo.cpp template
-    ------------------------------
+ Foo.cpp template
 ```cpp
     #include "Config.hpp"
     #include "Foo.hpp"
@@ -1301,15 +1299,13 @@ compiles standalone without any dependency on includes before it.
 ```
  GOOD (using precompiled headers)
 
-    stdafx.hpp template
-    ------------------------------
+ stdafx.hpp template
 ```cpp
     #pragma once
     #include "Config.hpp"
     // ... Put here additional includes ...
 ```    
-    Foo.hpp template
-    ------------------------------
+ Foo.hpp template
 ```cpp
     #pragma once
     #include "Config.hpp"
@@ -1317,8 +1313,7 @@ compiles standalone without any dependency on includes before it.
     
     // ... Put here your declarations ...
 ```
-    Foo.cpp template
-    ------------------------------
+ Foo.cpp template
 ```cpp
     #include "stdafx.hpp"
     #include "Config.hpp"
