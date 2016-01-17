@@ -106,3 +106,5 @@ Most recent changes are listed first.
   Plugins use `xrCore` instead of deleted `xrCoreStatic`
 * [cdd6c53](../commit/cdd6c53)
   `xrCPU_Pipe` merged into `xrCore`
+* [32a7801](../commit/32a7801)
+  Common level compiler UI moved to `xrLCUtil` dynamic library
