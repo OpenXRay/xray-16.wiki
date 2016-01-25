@@ -100,6 +100,8 @@ Most recent changes are listed first.
   Incorrect depth stencil initialization in `dx10StateUtils::ValidateState`
 
 ## Module structure changes
+* [`3f12bb1`](../commit/3f12bb177b611d50b7530e06ee4c3749a5c0a038)
+  `xrXMLParser` merged into `xrCore`
 * [`e1fa93f`](../commit/e1fa93f)
   AI navigation core moved to `xrAICore` dynamic library
 * [`7b18fa2`](../commit/7b18fa2)
