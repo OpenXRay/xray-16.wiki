@@ -32,6 +32,8 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
+* [`e8f39ef`](../commit/e8f39efeb2936b562de1c02246969362e31e3e01)
+  Blurred text on R4.
 * [`34ad8a8`](../commit/34ad8a8)
   Crash due to null pointer dereference when running `g_kill` command in disconnected state
 * [`3373816`](../commit/3373816)
