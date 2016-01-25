@@ -1,6 +1,8 @@
 Most recent changes are listed first.
 
 ## New/changed features
+* [`28261db`](../commit/28261dbfc7ec634d158e121d9418de3ff19d9334)
+  Desktop cursor is confined by game window client space when game cursor is hidden
 * [`8fa8982`](../commit/8fa8982)
   New script bingings dumper (run game with `-dump_bindings` parameter to execute dumper)
   * `XXX: add link to feature description`
