@@ -1,7 +1,10 @@
 Most recent changes are listed first.
 
 ## New/changed features
-* [`28261db`](../commit/28261dbfc7ec634d158e121d9418de3ff19d9334)
+* [`7de32ef`](../commit/7de32ef326f64d8efa08dc559d65d6edec34e530)
+  Support screenshot feature in DX9 window mode
+* [`28261db`](../commit/28261dbfc7ec634d158e121d9418de3ff19d9334),
+  [`0e56552`](../commit/0e5655297675651a9274fa26d43ce7f3ad4bfd2b)
   Desktop cursor is confined by game window client space when game cursor is hidden
 * [`8fa8982`](../commit/8fa8982)
   New script bingings dumper (run game with `-dump_bindings` parameter to execute dumper)
