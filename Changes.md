@@ -37,6 +37,8 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
+* [`169b901`](../commit/169b901e493a2c1af4c80a5de8ef3cf7cd7ad66a)
+  'Ding' sounds caused by Alt+key combinations in window mode
 * [`e8f39ef`](../commit/e8f39efeb2936b562de1c02246969362e31e3e01)
   Blurred text on R4
 * [`34ad8a8`](../commit/34ad8a8)
