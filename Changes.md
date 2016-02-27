@@ -37,7 +37,8 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
-* [`2b2a60b`](../commit/2b2a60b0010b1fbc5c4bd98e0d0c283813d3daed)
+* [`2b2a60b`](../commit/2b2a60b0010b1fbc5c4bd98e0d0c283813d3daed),
+  [`9d13453`](../commit/9d13453c879cb852709c7d340fe31a4ccacf826d)
   Memory leak in render resource managers
 * [`169b901`](../commit/169b901e493a2c1af4c80a5de8ef3cf7cd7ad66a)
   'Ding' sounds caused by Alt+key combinations in window mode
