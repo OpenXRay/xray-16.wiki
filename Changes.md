@@ -37,7 +37,7 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
-* [`c5cbc9e`](../commit/c5cbc9e18f3c6df87303657923329f97ddfa60c5) Fix nil _who_ object passed to lua bind_physic_object:death_callback
+* [`c5cbc9e`](../commit/c5cbc9e18f3c6df87303657923329f97ddfa60c5) CDestroyablePhysicsObject: Fix incorrect type passed to GameObject::eDeath callback
 * [`2b2a60b`](../commit/2b2a60b0010b1fbc5c4bd98e0d0c283813d3daed),
   [`9d13453`](../commit/9d13453c879cb852709c7d340fe31a4ccacf826d)
   Memory leak in render resource managers
