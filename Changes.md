@@ -7,7 +7,7 @@ Most recent changes are listed first.
   [`0e56552`](../commit/0e5655297675651a9274fa26d43ce7f3ad4bfd2b)
   Desktop cursor is confined by game window client space when game cursor is hidden
 * [`8fa8982`](../commit/8fa8982)
-  New script bingings dumper (run game with `-dump_bindings` parameter to execute dumper)
+  New script bindings dumper (run game with `-dump_bindings` parameter to execute dumper)
   * `XXX: add link to feature description`
 * [`2acea69`](../commit/2acea69)
   Deleted `lua_help` console command (along with the related script engine function)
@@ -37,6 +37,7 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
+* [`c5cbc9e`](../commit/c5cbc9e18f3c6df87303657923329f97ddfa60c5) Fix nil _who_ object passed to lua bind_physic_object:death_callback
 * [`2b2a60b`](../commit/2b2a60b0010b1fbc5c4bd98e0d0c283813d3daed),
   [`9d13453`](../commit/9d13453c879cb852709c7d340fe31a4ccacf826d)
   Memory leak in render resource managers
