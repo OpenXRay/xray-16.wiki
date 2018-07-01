@@ -39,7 +39,7 @@ Linux port status:
     - [ ] Math
   - [ ] Debug
     - [x] Log
-    - [x] xrDebugNew
+    - [x] xrDebug
     - [ ] StackTrace (optional, not required for the initial port)
   - [x] Strings
     - [x] xrString
