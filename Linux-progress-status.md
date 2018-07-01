@@ -16,7 +16,8 @@ Linux port status:
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 - [ ] xrCore module (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt))
-  - [x] xrCore
+
+- [x] xrCore
   - [ ] Locator
     - [x] Fix everything being lowered
     - [ ] Decide on forward <-> backward slashes. Note, that game resources also have paths.
@@ -59,9 +60,11 @@ Linux port status:
 - [ ] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
   - [ ] SDL backend for Input system (currently works via DirectInput)
   - [ ] SDL backend for Window system (currently works via DirectX)
+
 - [ ] xrRender
   - [ ] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
   - [ ] Actual port
+
 - [ ] xrAI
 - [ ] xrPhysics
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
