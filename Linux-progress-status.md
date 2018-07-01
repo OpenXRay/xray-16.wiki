@@ -16,14 +16,14 @@ Linux port status:
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 - [ ] xrCore module (see [src/xrCore/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrCore/CMakeLists.txt))
-  - [ ] xrCore (WIP)
+  - [x] xrCore
   - [ ] Locator
-    - [ ] Fix everything being lowered
+    - [x] Fix everything being lowered
     - [ ] Decide on forward <-> backward slashes. Note, that game resources also have paths.
     - [ ] Introduce DirectoryLookup API (WIP)
     - [ ] Implement the API for posix.
-  - [ ] VFS
-    - [ ] Files mapping
+  - [x] VFS
+    - [x] Files mapping
   - [x] xrIni
   - [x] Introduce module lookup abstraction
     - [x] Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods
@@ -55,6 +55,7 @@ Linux port status:
     - [x] Trivial Threads API
   - [ ] LZO Wrapper
   - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
+  - [x] xrXMLParser (Should be easy enough)
 - [ ] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
   - [ ] SDL backend for Input system (currently works via DirectInput)
   - [ ] SDL backend for Window system (currently works via DirectX)
@@ -65,4 +66,3 @@ Linux port status:
 - [ ] xrPhysics
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
 - [ ] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
-- [ ] xrXMLParser (Should be easy enough)
