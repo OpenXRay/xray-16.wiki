@@ -18,7 +18,7 @@ Linux port status:
 
 - [x] xrCore
   - [ ] Locator
-    - [x] Fix everything being lowered
+    - [ ] Fix everything being lowered
     - [ ] Decide on forward <-> backward slashes. Note, that game resources also have paths.
     - [ ] Introduce DirectoryLookup API (WIP)
     - [ ] Implement the API for posix.
