@@ -139,6 +139,10 @@ Most recent changes are listed first.
   Incorrect depth stencil initialization in `dx10StateUtils::ValidateState`
 
 ## Module structure changes
+* [`0dbc011`](../commit/0dbc0111b75ac45b19545129ac863aa4bfd5aeca),
+  [`8bed91b`](../commit/8bed91b65860ca62f148ba1b7fc4ddc31712bef6),
+  [`ed8eac4`](../commit/ed8eac410a186d0dcb647ad162bc9ea6732c2136)
+  TinyXML replaced by pugixml
 * [`3f12bb1`](../commit/3f12bb177b611d50b7530e06ee4c3749a5c0a038)
   `xrXMLParser` merged into `xrCore`
 * [`e1fa93f`](../commit/e1fa93f)
