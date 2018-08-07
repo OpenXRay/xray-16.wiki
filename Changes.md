@@ -143,7 +143,9 @@ Most recent changes are listed first.
   `crypto` replaced with `Crypto++`
 * [`0dbc011`](../commit/0dbc0111b75ac45b19545129ac863aa4bfd5aeca),
   [`8bed91b`](../commit/8bed91b65860ca62f148ba1b7fc4ddc31712bef6),
-  [`ed8eac4`](../commit/ed8eac410a186d0dcb647ad162bc9ea6732c2136)
+  [`ed8eac4`](../commit/ed8eac410a186d0dcb647ad162bc9ea6732c2136),
+  [`3700132`](../commit/3700132231102e5090338484c01ca513eb0a1d3e),
+  [`f4f542b`](../commit/f4f542bc5fdc3ff702cd24a88012a66680db2b1f)
   `TinyXML` replaced by `pugixml`
 * [`3f12bb1`](../commit/3f12bb177b611d50b7530e06ee4c3749a5c0a038)
   `xrXMLParser` merged into `xrCore`
