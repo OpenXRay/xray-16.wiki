@@ -1,6 +1,10 @@
 Most recent changes are listed first.
 
 ## New/changed features
+* [`ece7b6f`](../commit/ece7b6f01809452af27d431f299358a2c62f1f21),
+  [`892f9ff`](../commit/892f9ffcc33b61887e314340cecfb846b603eff0),
+  [`7912112`](../commit/79121121c67a971f9e23b9859b9c4790fa1a25b5)
+  `DEFINE_*` macros substitution
 * [`fb907f2`](../commit/fb907f29ab0b54f5c085b47f16d4716bf0d87b18)
   `intrusive_ptr` refactoring
 * [`b24059e`](../commit/b24059e14cda2a9424a043c03a431fa26ea4ae13)
