@@ -1,6 +1,41 @@
 Most recent changes are listed first.
 
 ## New/changed features
+* [`6e27c40`](../commit/6e27c40f490ab6b6bf8f506ce0f3e22957698b0c),
+  [`563c5a4`](../commit/563c5a4fcf78e6a2ed8de89f2189aa3129bafb33),
+  [`c64e28c`](../commit/c64e28cba732394f0c25214d475fe8090f0fe238),
+  [`2409db7`](../commit/2409db7814784c77855b2c8fd46112a542bfab08),
+  [`581908b`](../commit/581908b9e5386c01961e44572fc14376b4db32af),
+  [`8dc6fdb`](../commit/8dc6fdb864292fed0bf68646d4e23c86a022101c),
+  [`18066a6`](../commit/18066a6169cdcc8c0779f5080965fbdcf85dc8b0),
+  [`7f68ed6`](../commit/7f68ed697639b9815d2d51ebda3834c538751354),
+  [`f27c0fb`](../commit/f27c0fbc4d0a8803fe010274af83d6917370ee75),
+  [`8ffff01`](../commit/8ffff0104eec5ace8523a73b0fe53db8305e8e00),
+  [`7a92351`](../commit/7a92351a3594a4594115a1d13bcc0f5367650bc1),
+  [`0f22237`](../commit/0f2223750b7a117489367c4de23454fad5a48030),
+  [`6a0d250`](../commit/6a0d2509b5b464aff2e2fd113ce76e8af85750a8),
+  [`f5d67ba`](../commit/f5d67ba805483797d43323212e7e551d87199f3d),
+  [`b466f3c`](../commit/b466f3c236618dc3d4f4e2db170ca939cc4fa9e2),
+  [`f6e3fd5`](../commit/f6e3fd5ee8bd3181aab60be4aa2b250cdd71aff1),
+  [`7f6d671`](../commit/7f6d671db0e45790216268db791459fae2ef3b58),
+  [`0c055a7`](../commit/0c055a72238118704c94633f405bc1d84dc8643b),
+  [`56d8280`](../commit/56d82807a03315e551014b1928163a5d37d14d1b),
+  [`2fc32b2`](../commit/2fc32b2c59bc5f683e03b61a423f1d89667973b1),
+  [`bd31055`](../commit/bd3105504c3fe05dad2659e56e05f262bf637875),
+  [`7e21269`](../commit/7e212695003a872948dc942c65ea7e89d9799670),
+  [`33fdef2`](../commit/33fdef2e6e9092bfe49b8e577271d4f9da066b09),
+  [`7d29e2f`](../commit/7d29e2fdd2438f0165feda1e951257d1342e8056),
+  [`9998198`](../commit/9998198867ca68927a990a2202146a29c6da89cf),
+  [`8943eae`](../commit/8943eae03b61d8f1bddbd83ffe10d6334beebf4b),
+  [`6f24305`](../commit/6f2430521181a48d58e6197b5511cf4918535b1f),
+  [`82bfa36`](../commit/82bfa3678a794fdd2db26450fca961ec6cd02f60),
+  [`c31426e`](../commit/c31426e103c0f371eafb778e8d6ca35f7d259944),
+  [`5a3b1e4`](../commit/5a3b1e4f83a186c904989d22072494d1a3241312),
+  [`da3e330`](../commit/da3e330a56b3c82b7980696a77a09d590002df1d)
+
+  Compile-time refactoring and other improvements by [@tamlin-mike](https://github.com/tamlin-mike/)
+* [`c289fee`](../commit/c289feeae57633d0c7d2ef1015ec86eed7db8c36)
+  Obtaining CPU information was rewritten to C++ instead of ASM
 * [`7de32ef`](../commit/7de32ef326f64d8efa08dc559d65d6edec34e530)
   Added support for screenshot feature in DX9 window mode
 * [`28261db`](../commit/28261dbfc7ec634d158e121d9418de3ff19d9334),
