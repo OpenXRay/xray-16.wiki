@@ -1,6 +1,10 @@
 Most recent changes are listed first.
 
 ## New/changed features
+* [`fb907f2`](../commit/fb907f29ab0b54f5c085b47f16d4716bf0d87b18)
+  `intrusive_ptr` refactoring
+* [`b24059e`](../commit/b24059e14cda2a9424a043c03a431fa26ea4ae13)
+  `crc32` refactored to be thread safe
 * [`6e27c40`](../commit/6e27c40f490ab6b6bf8f506ce0f3e22957698b0c),
   [`563c5a4`](../commit/563c5a4fcf78e6a2ed8de89f2189aa3129bafb33),
   [`c64e28c`](../commit/c64e28cba732394f0c25214d475fe8090f0fe238),
