@@ -1,17 +1,25 @@
+Common status:
+1. Project don't building
+1. Project is can't run (<== WE ARE HERE )
+1. Project is can running, but don't working properly
+1. Project is runned properly, but working slow.
+1. Project runned fast and properly, but is outdated and nobody needs
+
 Libraries unbundling status:
 - [x] LuaBind (Use custom version for initial port)
 - [x] LuaJit [#33](https://github.com/OpenXRay/xray-16/issues/33)
 - [ ] TinyXML [#43](https://github.com/OpenXRay/xray-16/issues/43)
-- [ ] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Use custom version for initial port)
-- [ ] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)
+- [x] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Use custom version for initial port)
+- [ ] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)(Now use system library, probably not needed)
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
 - [x] Lzo [#47](https://github.com/OpenXRay/xray-16/issues/47)
 - [ ] PPM [#48](https://github.com/OpenXRay/xray-16/issues/48)
 - [x] OpenSSL
 
 Linux port status:
-- [ ] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
-  - [ ] Linux build (WIP)
+- [x] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
+  - [ ] Linux build (WIP, now can run game binary)
+    - [ ] Fix Cryptopp usage
 - [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/OpenXRay/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
@@ -32,8 +40,8 @@ Linux port status:
     - [x] Pool
     - [ ] Usage info
     - [ ] Align
-  - [ ] CPU
-    - [ ] Detection
+  - [x] CPU
+    - [x] Detection (via SDL2)
     - [ ] Math
   - [ ] Debug
     - [x] Log
@@ -55,15 +63,16 @@ Linux port status:
   - [ ] LZO Wrapper
   - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
   - [x] xrXMLParser (Should be easy enough)
-- [ ] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
-  - [ ] SDL backend for Input system (currently works via DirectInput)
-  - [ ] SDL backend for Window system (currently works via DirectX)
+- [x] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
+  - [x] SDL backend for Input system
+  - [x] SDL backend for Window system
 
 - [ ] xrRender
+  - [ ] Replace D3dUtils by glm (https://glm.g-truc.net)
   - [x] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
   - [ ] Actual port
 
 - [ ] xrAI
-- [ ] xrPhysics
+- [x] xrPhysics
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
-- [ ] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
+- [x] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
