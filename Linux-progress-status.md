@@ -1,9 +1,9 @@
-Common status:
-1. Project don't building
-1. Project is can't run (<== WE ARE HERE )
-1. Project is can running, but don't working properly
-1. Project is runned properly, but working slow.
-1. Project runned fast and properly, but is outdated and nobody needs
+Current Linux port step:
+- [x] _Project is not compileable._
+- [x] **Project is compileable but doesn't run.**
+- [ ] Project runs, but doesn't work properly.
+- [ ] Project runs properly, but slow.
+- [ ] Project runs fast and has no bugs, but nobody needs it (Linux gamers is about 1%)
 
 Libraries unbundling status:
 - [x] LuaBind (Use custom version for initial port)
