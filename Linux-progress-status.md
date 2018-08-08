@@ -66,13 +66,20 @@ Linux port status:
 - [x] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
   - [x] SDL backend for Input system
   - [x] SDL backend for Window system
+- [ ] xr_3da (Actual executable file)
 
 - [ ] xrRender
   - [ ] Replace D3dUtils by glm (https://glm.g-truc.net)
   - [x] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
-  - [ ] Actual port
+    - [ ] Actual port
 
-- [ ] xrAI
-- [x] xrPhysics
+- [ ] xrAICore
+- [ ] xrCDB
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
+- [ ] xrGameSpy
+- [ ] xrNetServer
+  - [ ] Replace outdated DirectPlay
+- [ ] xrParticles
+- [x] xrPhysics
+- [ ] xrScriptEngine
 - [x] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
