@@ -20,7 +20,7 @@ Linux port status:
 - [x] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
   - [ ] Linux build (WIP, now can run game binary)
     - [ ] Fix Cryptopp usage
-- [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/OpenXRay/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
+- [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/Kaffeine/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 
