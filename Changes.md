@@ -88,7 +88,12 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
-* [`c5cbc9e`](../commit/c5cbc9e18f3c6df87303657923329f97ddfa60c5) CDestroyablePhysicsObject: Fix incorrect type passed to GameObject::eDeath callback
+* [`b47a3e9`](../commit/b47a3e98d76005724ff8c9bf96191175b2efcab4)
+  Fix by SkyLoader: reload effector works not every time
+* [`0c34678`](../commit/0c346781a864809407ceacec3e7d22f7e7135aa2)
+  HangingLamp fix by SkyLoader
+* [`c5cbc9e`](../commit/c5cbc9e18f3c6df87303657923329f97ddfa60c5)
+  CDestroyablePhysicsObject: Fix incorrect type passed to GameObject::eDeath callback
 * [`2b2a60b`](../commit/2b2a60b0010b1fbc5c4bd98e0d0c283813d3daed),
   [`9d13453`](../commit/9d13453c879cb852709c7d340fe31a4ccacf826d)
   Memory leak in render resource managers
