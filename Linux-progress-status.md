@@ -35,11 +35,10 @@ Linux port status:
   - [x] xrIni
   - [x] Introduce module lookup abstraction
     - [x] Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods
-  - [ ] Memory
-    - [x] Alloc/Free (Forced pure allocations)
+  - [ ] Memory 
+    - [x] Alloc/Free (Now we are using crossplatform TBB)
     - [x] Pool
     - [ ] Usage info
-    - [ ] Align
   - [x] CPU
     - [x] Detection (via SDL2)
     - [ ] Math
