@@ -1,6 +1,10 @@
 Most recent changes are listed first.
 
 ## New/changed features
+* [`3ba633f`](../commit/3ba633fcff67162e154c4f32f62792635b9e7c74)
+  Fix camera glitch when reloading or strafing
+* [`2a91825`](../commit/2a91825eeb30b3cf8af6b91201a25bd4a90cd01e)
+  HQ Geometry by Shoker
 * [`8ed36ae`](../commit/8ed36ae2afe8b9113c9cf9ae1cd1057b149afb4f)
   Exported bit and FFI to script engine
 * [`c8eae93`](../commit/c8eae93b2fe0b6303ad2e21d89cf744cddba56a4),
