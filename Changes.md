@@ -1,8 +1,6 @@
 Most recent changes are listed first.
 
 ## New/changed features
-* [`3ba633f`](../commit/3ba633fcff67162e154c4f32f62792635b9e7c74)
-  Fix camera glitch when reloading or strafing
 * [`2a91825`](../commit/2a91825eeb30b3cf8af6b91201a25bd4a90cd01e)
   HQ Geometry by Shoker
 * [`8ed36ae`](../commit/8ed36ae2afe8b9113c9cf9ae1cd1057b149afb4f)
@@ -92,6 +90,35 @@ Most recent changes are listed first.
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
 ## Fixed bugs
+* [`d243af2`](../commit/d243af2234dda3d6f63083be998b981cdd68632f),
+  [`42ac33e`](../commit/42ac33e1a6d283ac5c12d07e0b6a48c8ffc0c408)
+  Fixed quick changing of target slot restarts animation of hiding
+* [`8fb4797`](../commit/8fb4797aacce2bfc102b1df9d56b9ae5d9d8b344)
+  Fixed incorrect zoom after attaching 'custom' scope to the weapon
+* [`f2d6cb8`](../commit/f2d6cb88beb6cef1557d35228a00a7ba82b788f1)
+  Corrected zooming in/out command handler
+* [`b4c412f0`](../commit/b4c412f0f2fe9b5af5d0b66ad9b3b006d276241b)
+  Fixed incorrect ammotype changing
+* [`6cebfa2`](../commit/6cebfa2934933739a5f0c7a315b67a457199011e)
+  Removed flickering after game item usage
+* [`5e59f8f`](../commit/5e59f8f09754b793f4fe7a28d3cab24c7edd6523)
+  Fixed disappearing grenade
+* [`e9c867f`](../commit/e9c867f48893d6052c0d1f51c367fd7e741b7492)
+  Fixed Lookout feature starts working incorrectly if user tries to activate both lookouts simultaneously
+* [`705040f`](../commit/705040f379317f54bc72b1fb1f683afc5311a13f)
+  Fixed detector holds active state after it was dropped
+* [`705040f`](../commit/705040f379317f54bc72b1fb1f683afc5311a13f),
+  [`940bdb2`](../commit/940bdb2b8c45aa606ed6dcb749b9a4f7cdb23af1)
+  Fixed incorrect weapon weight calculation
+* [`449c91a`](../commit/449c91a65ebcf5555f81fcfafc7a4c4b26206316)
+  Fixed inversion of cartridges' order when switching to grenade mode
+* [`2a91825`](../commit/33f0521550558e8b7784c4d359635974572f709a)
+  Crows fixes by Sin!
+* [`f97093b`](../commit/f97093b31bc069d7f7c6927a2c7feb99bb4ff6ba)
+  Fix incorrect npc's memory loading.
+* [`3ba633f`](../commit/3ba633fcff67162e154c4f32f62792635b9e7c74),
+  [`e270edf`](../commit/e270edfd21fdbb201dc43904495a29b4e0236f3f)
+  Fix camera glitch when reloading or strafing
 * [`b47a3e9`](../commit/b47a3e98d76005724ff8c9bf96191175b2efcab4)
   Fix by SkyLoader: reload effector works not every time
 * [`0c34678`](../commit/0c346781a864809407ceacec3e7d22f7e7135aa2)
