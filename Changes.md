@@ -6,6 +6,7 @@ Most recent changes are listed first.
 * [`c8eae93`](../commit/c8eae93b2fe0b6303ad2e21d89cf744cddba56a4),
   [`7b87b2c`](../commit/7b87b2ca04b6ca5fa2754a53fae2babbe473112d)
   64-bit fixes
+  * `XXX: insert more fixes here`
 * [`85cf953`](../commit/85cf953969dd094e35ff8f5fa5f2c8730afc67bb)
   LuaJIT uses own allocator
 * [`ece7b6f`](../commit/ece7b6f01809452af27d431f299358a2c62f1f21),
