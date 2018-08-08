@@ -70,7 +70,7 @@ Most recent changes are listed first.
   Engine doesn't convert command line to lowercase
 * [`fe7bc5f`](../commit/fe7bc5f)
   Engine doesn't unload render dynamic libraries (to prevent RTTI invalidation)
-* [`00ca384`](../commit/00ca3847bae31f2a80d19be67210e3f6047926e4) `*`
+* [`5c4770b`](../commit/5c4770bbf09b80e742403c16fb9d8374be8ba9ef) `*`
   LuaJIT updated to v2.0.5 ([OpenXRay/LuaJIT](https://github.com/OpenXRay/LuaJIT))
 * [`24130eb`](../commit/24130eb)
   Removed virtual memory size check
