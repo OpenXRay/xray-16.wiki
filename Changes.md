@@ -1,6 +1,13 @@
 Most recent changes are listed first.
 
 ## New/changed features
+* [`8ed36ae`](../commit/8ed36ae2afe8b9113c9cf9ae1cd1057b149afb4f)
+  Exported bit and FFI to script engine
+* [`c8eae93`](../commit/c8eae93b2fe0b6303ad2e21d89cf744cddba56a4),
+  [`7b87b2c`](../commit/7b87b2ca04b6ca5fa2754a53fae2babbe473112d)
+  64-bit fixes
+* [`85cf953`](../commit/85cf953969dd094e35ff8f5fa5f2c8730afc67bb)
+  LuaJIT uses own allocator
 * [`ece7b6f`](../commit/ece7b6f01809452af27d431f299358a2c62f1f21),
   [`892f9ff`](../commit/892f9ffcc33b61887e314340cecfb846b603eff0),
   [`7912112`](../commit/79121121c67a971f9e23b9859b9c4790fa1a25b5)
@@ -153,7 +160,8 @@ Most recent changes are listed first.
   [`8bed91b`](../commit/8bed91b65860ca62f148ba1b7fc4ddc31712bef6),
   [`ed8eac4`](../commit/ed8eac410a186d0dcb647ad162bc9ea6732c2136),
   [`3700132`](../commit/3700132231102e5090338484c01ca513eb0a1d3e),
-  [`f4f542b`](../commit/f4f542bc5fdc3ff702cd24a88012a66680db2b1f)
+  [`f4f542b`](../commit/f4f542bc5fdc3ff702cd24a88012a66680db2b1f),
+  [`e3b1bf5`](../commit/e3b1bf5b576309b22611e638847300b3b2a7854b)
   `TinyXML` replaced by `pugixml`
 * [`3f12bb1`](../commit/3f12bb177b611d50b7530e06ee4c3749a5c0a038)
   `xrXMLParser` merged into `xrCore`
