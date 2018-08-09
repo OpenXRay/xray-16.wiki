@@ -1,5 +1,7 @@
 Most recent changes are listed first.
 
+BE AWARE! This is outdated changes list! If you can help with filling this page, please participate.
+
 ## New/changed features
 * [`2a91825`](../commit/2a91825eeb30b3cf8af6b91201a25bd4a90cd01e)
   HQ Geometry by Shoker
