@@ -1,3 +1,5 @@
+### !!! Actual work in https://github.com/q4a/xray-16/ !!! 
+## Do not fork this repo, he can be outdated and you can do waste work!!!
 Current Linux port step:
 - [x] _Project is not compileable._
 - [x] **Project is compileable but doesn't run.**
