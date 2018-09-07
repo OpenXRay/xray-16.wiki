@@ -27,9 +27,9 @@ Linux port status:
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 
 - [x] xrCore
-  - [ ] Locator
-    - [ ] Fix everything being lowered
-    - [ ] Decide on forward <-> backward slashes. Note, that game resources also have paths.
+  - [X] Locator
+    - [X] Fix everything being lowered
+    - [X] Decide on forward <-> backward slashes. Note, that game resources also have paths.
     - [ ] Introduce DirectoryLookup API (WIP)
     - [ ] Implement the API for posix.
   - [x] VFS
@@ -44,10 +44,10 @@ Linux port status:
   - [x] CPU
     - [x] Detection (via SDL2)
     - [ ] Math
-  - [ ] Debug
+  - [x] Debug
     - [x] Log
     - [x] xrDebug
-    - [ ] StackTrace (optional, not required for the initial port)
+    - [x] StackTrace (optional, not required for the initial port)
   - [x] Strings
     - [x] xrString
     - [x] xrTrims
@@ -67,20 +67,20 @@ Linux port status:
 - [x] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
   - [x] SDL backend for Input system
   - [x] SDL backend for Window system
-- [ ] xr_3da (Actual executable file)
+- [x] xr_3da (Actual executable file)
 
 - [ ] xrRender
   - [ ] Replace D3dUtils by glm (https://glm.g-truc.net)
   - [x] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
     - [ ] Actual port
 
-- [ ] xrAICore
-- [ ] xrCDB
+- [x] xrAICore
+- [x] xrCDB
 - [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
 - [ ] xrGameSpy
 - [ ] xrNetServer
   - [ ] Replace outdated DirectPlay
-- [ ] xrParticles
+- [x] xrParticles
 - [x] xrPhysics
 - [x] xrScriptEngine
 - [x] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
