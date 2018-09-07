@@ -82,5 +82,5 @@ Linux port status:
   - [ ] Replace outdated DirectPlay
 - [ ] xrParticles
 - [x] xrPhysics
-- [ ] xrScriptEngine
+- [x] xrScriptEngine
 - [x] xrSound (OpenAL soft seems to fit all requirements, but we need to make EAX an optional dependency [#83](https://github.com/OpenXRay/xray-16/issues/83)
