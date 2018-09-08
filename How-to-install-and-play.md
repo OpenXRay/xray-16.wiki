@@ -30,6 +30,7 @@ You can get the lastest build from the latest commit on [AppVeyor](https://ci.ap
 # Installation
 **Make sure that you have Microsoft Visual C++ 2017 Redistributable installed** (x86 or x64 depending on what build you have selected)
 1. Download archive that you want
-2. Extract it to game root folder
-3. Launch the game using original launcher `Stalker-COP.exe`
+1. It's recommended to delete your original `bin` folder (backup before deleting it)
+1. Extract it to game root folder
+1. Launch the game using original launcher `Stalker-COP.exe`
    1. Launch oalinst.exe if you have problems with OpenAL and install it
