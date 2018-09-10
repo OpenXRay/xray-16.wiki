@@ -193,7 +193,7 @@ BE AWARE! This is outdated changes list! If you can help with filling this page,
   Incorrect depth stencil initialization in `dx10StateUtils::ValidateState`
 
 ## Module structure changes
-* [`e1fa93f`](../commit/ca82820bd1af0c77ba9ab1b7d24b6f2edb3102cd)
+* [`e1fa93f`](../commit/94acc9ac7eb3bdde02345ea1c5982b198c28ee09)
   UI core moved to `xrUICore` dynamic library
 * [`0dbc011`](../commit/0dbc0111b75ac45b19545129ac863aa4bfd5aeca),
   [`8bed91b`](../commit/8bed91b65860ca62f148ba1b7fc4ddc31712bef6),
