@@ -12,7 +12,7 @@ Libraries unbundling status:
 - [x] LuaJit [#33](https://github.com/OpenXRay/xray-16/issues/33)
 - [ ] TinyXML [#43](https://github.com/OpenXRay/xray-16/issues/43)
 - [x] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Use custom version for initial port)
-- [ ] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)(Now use system library, probably not needed)
+- [x] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)(Now use system library, probably not needed)
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
 - [x] Lzo [#47](https://github.com/OpenXRay/xray-16/issues/47)
 - [ ] PPM [#48](https://github.com/OpenXRay/xray-16/issues/48)
@@ -21,7 +21,7 @@ Libraries unbundling status:
 Linux port status:
 - [x] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
   - [ ] Linux build (WIP, now can run game binary)
-    - [ ] Fix Cryptopp usage
+    - [x] Fix Cryptopp usage
 - [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/Kaffeine/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
 - [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
@@ -76,7 +76,7 @@ Linux port status:
 
 - [x] xrAICore
 - [x] xrCDB
-- [ ] xrGame (Seems to have the only one issue - incorrect includes casing)
+- [x] xrGame
 - [ ] xrGameSpy
 - [ ] xrNetServer
   - [ ] Replace outdated DirectPlay
