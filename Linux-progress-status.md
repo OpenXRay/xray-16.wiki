@@ -36,7 +36,8 @@ Linux port status:
     - [x] Files mapping
   - [x] xrIni
   - [x] Introduce module lookup abstraction
-    - [x] Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods
+    - [x] ~~Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods~~
+    - [x] Add XRay::Module class to automatically load and unload modules
   - [ ] Memory 
     - [x] Alloc/Free (Now we are using crossplatform TBB)
     - [x] Pool
