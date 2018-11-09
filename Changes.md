@@ -3,6 +3,8 @@ Most recent changes are listed first.
 BE AWARE! This is outdated changes list! If you can help with filling this page, please participate.
 
 ## New/changed features
+* [`ca1b93b`](../commit/ca1b93bf06a763f29f57647eb7628c2ab9a1daca)
+  ShoC style texture description reading
 * [`2a91825`](../commit/2a91825eeb30b3cf8af6b91201a25bd4a90cd01e)
   HQ Geometry by Shoker
 * [`8ed36ae`](../commit/8ed36ae2afe8b9113c9cf9ae1cd1057b149afb4f)
