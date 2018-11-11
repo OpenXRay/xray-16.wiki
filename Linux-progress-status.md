@@ -1,5 +1,3 @@
-### !!! Main fork where the Linux port happens: https://github.com/q4a/xray-16/ !!! 
-## If you want to participate in the Linux port, please look in the fork above !!!
 Current Linux port step:
 - [x] ~~_Project is not compileable._~~
 - [x] ~~Project is compileable but doesn't run.~~
