@@ -1,7 +1,7 @@
 # Build naming system
 We have a special build naming system:
 
-**X**x**YY** – Dx86, Dx64, Mx86, Mx64, Rx86, Rx64.
+**Y**x**ZZ** – Dx86, Dx64, Mx86, Mx64, Rx86, Rx64.
 
 The first letter denotes the configuration:
 
