@@ -1,36 +1,37 @@
-# Build naming system
-We have a special build naming system:
+## Please, carefully read the text about build naming system:
 
-**Y**x**ZZ** – Dx86, Dx64, Mx86, Mx64, Rx86, Rx64.
+## Build naming system
+Engine archives are packed using special system used to determine purpose and the architecture of the build
 
-The first letter denotes the configuration:
+There are six configurations: Dx86, Dx64, Mx86, Mx64, Rx86, Rx64;
 
-* _D – Debug; Special debugging build not intended for playing the game and only designed for debugging under the debugger._
-* M – Mixed; Game debugging build that includes advanced capabilities for debugging the game process.
-* **R – Release; Game release build, designed to play and enjoy the process =) Most likely, this is what you need.**
+They are named using **Y**x**ZZ** template, where
+* **Y** – letter that denotes the configuration;
+* **ZZ** – two numbers denoting architectute.
 
-Next comes the letter x and the numbers denoting the platform:
+There are three configurations:
+
+* _D – Debug; Special debugging build intended for engine developers only._
+* M – Mixed; Game debugging build intended for modmakers. _(includes advanced capabilities for debugging the game process)_
+* **R – Release; Game release build intended for players.** _(most likely, this is what you need)_
+
+And two architectures:
 * x86 – 32-bit build
 * x64 – 64-bit build
 
-**Standard game archives named as `OpenXRay.XxYY.7z` (Most likely, this is what you need)**
+**Standard game archives are named as `OpenXRay.YxZZ.7z` (Most likely, this is what you need)**
 
-_Archives with debug symbols named as `Symbols.XxYY.7z` (needed only for developers)_
+_Archives with debug symbols are named as `Symbols.YxZZ.7z` (needed only for developers)_
 
+## Download
+**Stable releases and release candidates are contained on [Releases page](https://github.com/OpenXRay/xray-16/releases).**
 
+_You can get the lastest build from the latest commit on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (use them only if necessary)_
 
-# Download
-**Make sure you read the text about the build naming system carefully.**
-
-Stable releases and release candidates are contained [here](https://github.com/OpenXRay/xray-16/releases).
-
-You can get the lastest build from the latest commit on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16).
-
-
-# Installation
+## Installation
 **Make sure that you have Microsoft Visual C++ 2017 Redistributable installed** (x86 or x64 depending on what build you have selected)
 1. Download archive that you want
-1. It's recommended to delete your original `bin` folder (backup before deleting it)
-1. Extract it to game root folder
+1. Delete your original `bin` folder (backup before deleting it)
+1. Extract the archive to game root folder
 1. Launch the game using original launcher `Stalker-COP.exe`
-   1. Launch oalinst.exe if you have problems with OpenAL and install it
+   1. If you have problems with OpenAL install it using oalinst.exe
