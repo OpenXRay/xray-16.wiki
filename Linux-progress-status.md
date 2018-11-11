@@ -2,8 +2,8 @@
 ## If you want to participate in the Linux port, please look in the fork above !!!
 Current Linux port step:
 - [x] ~~_Project is not compileable._~~
-- [x] **Project is compileable but doesn't run.**
-- [ ] Project runs, but doesn't work properly.
+- [x] ~~Project is compileable but doesn't run.~~
+- [x] **Project runs, but doesn't work properly**.
 - [ ] Project runs properly, but slow.
 - [ ] Project runs fast and has no bugs, but nobody needs it (Linux gamers is about 1%)
 
