@@ -28,9 +28,9 @@ Archieven met foutopsporingssymbolen worden genoemd als ``Symbols.YxZZ.7z`` (all
 
 ## Download
 
-****Stabiele versies van het spel en release-kandidaten staan ​​op de pagina 'Releases page'.****
+****Stabiele versies van het spel en release-kandidaten staan ​​op de pagina ['Releases page'](https://github.com/OpenXRay/xray-16/releases).****
 
-Je kunt de nieuwste versie krijgen op AppVeyor. (gebruik het alleen als dit echt nodig is)
+Je kunt de nieuwste versie krijgen op [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (gebruik het alleen als dit echt nodig is)
 
 ## Installatie
 ****Zorg ervoor dat u Microsoft Visual C ++ 2017 Redistributable heeft geïnstalleerd**** (x86 of x64 afhankelijk van welke versie van de game u heeft geselecteerd)
