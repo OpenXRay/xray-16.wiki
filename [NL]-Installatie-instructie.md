@@ -15,7 +15,7 @@ Er zijn drie configuraties:
 
 * D - Debug; Speciale versie voor foutopsporing, die is alleen bedoeld voor mod ontwikkelaars.
 * M - gemengd; Game debugging versie bedoeld voor mod ontwikkelaars. (bevat geavanceerde mogelijkheden voor het debuggen van de game)
-* ****R - Release; Game release versie bedoeld voor spelers. (dit is waarschijnlijk de versie die u zoekt)****
+* R - Release; Game release versie bedoeld voor spelers. ****(dit is waarschijnlijk de versie die u zoekt****
 
 En twee architecturen:
 
