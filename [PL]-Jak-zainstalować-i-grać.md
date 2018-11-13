@@ -9,7 +9,7 @@ Są nazwane przy użyciu szablonu **Y**x**ZZ**, gdzie:
 * **Y** – litera oznaczająca konfigurację;
 * **ZZ** – dwie liczby oznaczają architekturę.
 
-Существует три конфигурации:
+Istnieją trzy konfiguracje:
 * _D – Debug; Specjalna wersja do debugowania przeznaczona wyłącznie dla programistów silników._
 * M – Mixed; Konstrukcja debugowania gry przeznaczona dla twórców mody. _(zawiera zaawansowane możliwości debugowania procesu gry)_
 * **R – Release; Wersja do wydania gry przeznaczona dla graczy.** _(najprawdopodobniej to jest to, czego potrzebujesz)_
