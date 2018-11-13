@@ -15,14 +15,14 @@ Er zijn drie configuraties:
 
 * D - Debug; Speciale versie voor foutopsporing, die is alleen bedoeld voor mod ontwikkelaars.
 * M - gemengd; Game debugging versie bedoeld voor mod ontwikkelaars. (bevat geavanceerde mogelijkheden voor het debuggen van de game)
-* R - Release; Game release versie bedoeld voor spelers. ****(dit is waarschijnlijk de versie die u zoekt****
+* R - Release; Game release versie bedoeld voor spelers. ****(Dit is waarschijnlijk de versie die u zoekt****
 
 En twee architecturen:
 
 * x86 - 32-bit build
 * x64 - 64-bit build
 
-Standaard game-archieven zijn vernoemd naar OpenXRay.YxZZ.7z (Dit is hoogstwaarschijnlijk wat u nodig heeft)****
+Standaard game-archieven zijn vernoemd naar OpenXRay.YxZZ.7z ****(Dit is hoogstwaarschijnlijk wat u zoekt)****
 
 Archieven met foutopsporingssymbolen worden genoemd als ``Symbols.YxZZ.7z`` (alleen nodig voor mod ontwikkelaars)
 
