@@ -36,7 +36,7 @@ _Je kunt de nieuwste versie krijgen op [AppVeyor](https://ci.appveyor.com/projec
 **Zorg ervoor dat u Microsoft Visual C ++ 2017 Redistributable heeft geïnstalleerd** (x86 of x64 afhankelijk van welke versie van de game u heeft geselecteerd)
 
 1. Download het archief bestand dat u zoekt
-2. Verwijder uw originele bin-map (Wees zeker om een back-up te maken voordat u deze verwijdert)
+2. Verwijder uw originele `bin`-map (Wees zeker om een back-up te maken voordat u deze verwijdert)
 3. Pak het archief bestand uit naar de hoofdmap van het spel
 4. Start het spel met de originele launcher ``Stalker-COP.exe``
    1. Als u problemen heeft met OpenAL installeer probeer het dan met `oalinst.exe`
