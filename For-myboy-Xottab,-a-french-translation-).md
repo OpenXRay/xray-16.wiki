@@ -34,4 +34,4 @@ _Vous pouvez récupérer la dernière version des modifications les plus récent
 1. Supprimez votre dossier `bin` original(faites une sauvegarde avant de le supprimer)
 1. Extrayez l'archive au dossier racine du jeu
 1. Démarrez le jeu en utilisant le launcher de base `Stalker-COP.exe`
-   1. Si vous rencontrez des problèmes avec OpenAL installez-le en utilisantIf you have problems with OpenAL install `oalinst.exe`
+   1. Si vous rencontrez des problèmes avec OpenAL installez-le en utilisant `oalinst.exe`
