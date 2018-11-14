@@ -19,7 +19,7 @@ And two architectures:
 * x86 – 32-bit build
 * x64 – 64-bit build
 
-**Standard game archives are named as `OpenXRay.YxZZ.7z` (Most likely, this is what you need)**
+**Standard game archives are named as `OpenXRay.YxZZ.7z` and intended for players** _(Most likely, this is what you need)_
 
 _Archives with debug symbols are named as `Symbols.YxZZ.7z` (needed only for developers)_
 
