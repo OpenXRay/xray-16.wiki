@@ -17,6 +17,7 @@ Istnieją trzy konfiguracje:
 I dwie architektury::
 * x86 – kompilacja 32-bitowa
 * x64 – 64-bitowa kompilacja
+
 **Standardowe archiwa gier są nazywane jako `OpenXRay.YxZZ.7z` i przeznaczone dla graczy.** _(najprawdopodobniej tego właśnie potrzebujesz)_
 
 _Archiwa z symbolami debugowania są nazywane jako `Symbols.YxZZ.7z` (potrzebne tylko programistom)_
