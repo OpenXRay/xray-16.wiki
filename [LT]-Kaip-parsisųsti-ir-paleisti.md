@@ -12,7 +12,7 @@ Jų pavadinimai sudaryti pagal **Y**x**ZZ** schemą, kurioje:
 Yra trys konfiguracijos:
 
 * _D – Debug; Skirta tik variklio kurėjams._
-* M – Mixed; Versija skirtas modifikacijų kūrėjams. _(turi pažangius įrankius klaidų taisymui)_
+* M – Mixed; Versija skirta modifikacijų kūrėjams. _(turi pažangius įrankius klaidų taisymui)_
 * **R – Release; Versija skirta žaidėjams.** _(Tikriausiai šio pasirinkimo ir ieškote)_
 
 Ir dvi architektūros:
