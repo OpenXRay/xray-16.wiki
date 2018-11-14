@@ -14,7 +14,7 @@ Ze heten met behulp van de **Y**x**ZZ**-sjabloon, waarvan:
 Er zijn drie configuraties:
 
 * D - Debug; Speciale versie voor foutopsporing, die is alleen bedoeld voor mod ontwikkelaars.
-* M - gemengd; Game debugging versie bedoeld voor mod ontwikkelaars. (bevat geavanceerde mogelijkheden voor het debuggen van de game)
+* M - Mixed; Game debugging versie bedoeld voor mod ontwikkelaars. (bevat geavanceerde mogelijkheden voor het debuggen van de game)
 * **R - Release; Game release versie bedoeld voor spelers.** _(Dit is waarschijnlijk de versie die u zoekt)_
 
 En twee architecturen:
@@ -22,9 +22,9 @@ En twee architecturen:
 * x86 - 32-bit build
 * x64 - 64-bit build
 
-**Standaard game-archieven zijn vernoemd naar OpenXRay.YxZZ.7z** _(Dit is hoogstwaarschijnlijk wat u zoekt)_
+**Standaard game-archieven zijn vernoemd naar `OpenXRay.YxZZ.7z`** _(Dit is hoogstwaarschijnlijk wat u zoekt)_
 
-_Archieven met foutopsporingssymbolen worden genoemd als ``Symbols.YxZZ.7z`` (alleen nodig voor mod ontwikkelaars)_
+_Archieven met foutopsporingssymbolen worden genoemd als `Symbols.YxZZ.7z` (alleen nodig voor mod ontwikkelaars)_
 
 ## Download
 
