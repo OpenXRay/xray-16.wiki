@@ -29,7 +29,7 @@ _Les archives avec les symboles de débogage sont nommées `Symbols.YxZZ` (Néce
 _Vous pouvez récupérer la dernière version des modifications les plus récentes sur [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (Utilisez-les seulement si nécessaire)_
 
 ## Installation
-**Vérifiez que vous avez bien installé Microsoft Visual C++ 2017 Redistributable (x86 ou x64 suivant la version que vous avez sélectionné)
+**Vérifiez que vous avez bien installé Microsoft Visual C++ 2017 Redistributable** (x86 ou x64 suivant la version que vous avez sélectionné)
 1. Téléchargez l'archive que vous voulez
 1. Supprimez votre dossier `bin` original(faites une sauvegarde avant de le supprimer)
 1. Extrayez l'archive au dossier racine du jeu
