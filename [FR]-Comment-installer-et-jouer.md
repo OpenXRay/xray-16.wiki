@@ -1,4 +1,4 @@
-## Veuillez, s'il vous plait, lire attentivement le texte sur le système de nommage des versions :
+## Veuillez, s'il vous plait, lire attentivement le texte sur le système de nommage des versions:
 
 ## Système de nommage des versions
 Les archives du moteur sont paquetées en utilisant un système spécial qui détermine le but et l'architecture de la version
