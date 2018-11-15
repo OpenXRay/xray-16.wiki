@@ -14,7 +14,7 @@ Ze heten met behulp van de **Y**x**ZZ**-sjabloon, waarvan:
 Er zijn drie configuraties:
 
 * D - Debug; Speciale versie voor foutopsporing, die is alleen bedoeld voor mod ontwikkelaars.
-* M - Mixed; Game debugging versie bedoeld voor mod ontwikkelaars. (bevat geavanceerde mogelijkheden voor het debuggen van de game)
+* M - Gemengd; Game debugging versie bedoeld voor mod ontwikkelaars. (bevat geavanceerde mogelijkheden voor het debuggen van de game)
 * **R - Release; Game release versie bedoeld voor spelers.** _(Dit is waarschijnlijk de versie die u zoekt)_
 
 En twee architecturen:
