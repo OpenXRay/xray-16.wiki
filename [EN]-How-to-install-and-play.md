@@ -24,7 +24,7 @@ And two architectures:
 _Archives with debug symbols are named as `Symbols.YxZZ.7z` (needed only for developers)_
 
 ## Download
-**Stable releases and release candidates are contained on [Releases page](https://github.com/OpenXRay/xray-16/releases).**
+**Stable releases and release candidates are contained on [Releases](https://github.com/OpenXRay/xray-16/releases) page.**
 
 _You can get the lastest build from the latest commit on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (use them only if necessary)_
 
