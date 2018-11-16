@@ -5,15 +5,16 @@ Les archives du moteur sont paquetées en utilisant un système spécial qui dé
 
 Il y a six configurations différentes: Dx86, Dx64, Mx86, Mx64, Rx86, Rx64;
 
-Elles sont nommées en utilisant le modèle **Y**x**ZZ**, 
-la lettre * **Y** – désigne la configuration;
-les deux nombres * **ZZ** – désignent l'architecture.
+Elles sont nommées en utilisant le modèle **Y**x**ZZ**, où
+
+* **Y** – désigne la configuration;
+* **ZZ** – désigne l'architecture.
 
 Il y a trois configurations possibles:
 
 * _D – Débogage; Version spécial débogage prévue seulement pour les développeurs du moteur_
 * M – Mixte; Version de débogage du jeu prévue pour les modders. _(Inclut des fonctionnalités avancées pour déboguer le processus du jeu)_
-* **R – Version jouable; Version du jeu prévue pour les joueurs.** _(C'est très probablement ce qu'il vous faut)_
+* **R – Release; Version du moteur prévue pour les joueurs.** _(C'est très probablement ce qu'il vous faut)_
 
 Et deux architectures:
 * x86 – version 32-bit 
@@ -23,7 +24,7 @@ Et deux architectures:
 
 _Les archives avec les symboles de débogage sont nommées `Symbols.YxZZ` (Nécessaire pour les développeurs seulement)_
 
-## Téléchargement
+## Releases
 **Les versions stables et les versions sélectionnées sont contenues dans [Page des versions](https://github.com/OpenXRay/xray-16/releases).**
 
 _Vous pouvez récupérer la dernière version des modifications les plus récentes sur [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (Utilisez-les seulement si nécessaire)_
