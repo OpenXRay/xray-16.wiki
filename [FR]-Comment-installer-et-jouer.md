@@ -25,7 +25,7 @@ Et deux architectures:
 _Les archives avec les symboles de débogage sont nommées `Symbols.YxZZ` (Nécessaire pour les développeurs seulement)_
 
 ## Releases
-**Les versions stables et les versions sélectionnées sont contenues dans [Page des releases ](https://github.com/OpenXRay/xray-16/releases).**
+**Les versions stables et les versions sélectionnées sont contenues dans page des [Releases](https://github.com/OpenXRay/xray-16/releases).**
 
 _Vous pouvez récupérer la dernière version des modifications les plus récentes sur [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (Utilisez-les seulement si nécessaire)_
 
