@@ -34,4 +34,4 @@ _You can get the lastest build from the latest commit on [AppVeyor](https://ci.a
 1. Delete your original `bin` folder (backup before deleting it)
 1. Extract the archive to game root folder
 1. Launch the game using original launcher `Stalker-COP.exe`
-   1. If you have problems with OpenAL install it using `oalinst.exe`
+   * If you have problems with OpenAL install it using `oalinst.exe`
