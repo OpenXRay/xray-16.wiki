@@ -34,4 +34,4 @@ _Naujausią laidą galima parsisiųsti iš [AppVeyor](https://ci.appveyor.com/pr
 2. Ištrinkite aplanką `bin` (patariama sukurti kopiją prieš ištrinant)
 3. Įdėkite duomenis į žaidimo aplanką
 4. Paleiskite žaidimą naudojant originalų paleidėją `Stalker-COP.exe`
-   * Jeigu "OpenAL" kelia problemas, suinstaliuokite naudojant `oalinst.exe`
+   * Jeigu `OpenAL` kelia problemas, suinstaliuokite naudojant `oalinst.exe`
