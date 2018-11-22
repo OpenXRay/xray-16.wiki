@@ -33,4 +33,4 @@ _Możesz pobrać najnowszą kompilację z ostatniego zatwierdzenia na [AppVeyor]
 2. Usuń oryginalny folder `bin` (kopia zapasowa przed usunięciem)
 3. Wyodrębnij archiwum do folderu głównego gry
 4. Uruchom grę za pomocą oryginalnego programu uruchamiającego `Stalker-COP.exe`
-   1. Jeśli masz problemy z OpenAL, zainstaluj go przy pomocy `oalinst.exe`
+   * Jeśli masz problemy z OpenAL, zainstaluj go przy pomocy `oalinst.exe`
