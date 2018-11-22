@@ -39,4 +39,4 @@ _Je kunt de nieuwste versie krijgen op [AppVeyor](https://ci.appveyor.com/projec
 2. Verwijder uw originele `bin`-map (Wees zeker om een back-up te maken voordat u deze verwijdert)
 3. Pak het archief bestand uit naar de hoofdmap van het spel
 4. Start het spel met de originele launcher ``Stalker-COP.exe``
-   1. Als u problemen heeft met OpenAL installeer probeer het dan met `oalinst.exe`
+   * Als u problemen heeft met OpenAL installeer probeer het dan met `oalinst.exe`
