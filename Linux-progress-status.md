@@ -18,31 +18,31 @@ Libraries unbundling status:
 
 Linux port status:
 - [x] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
-  - [ ] Linux build (WIP, now can run game binary)
+  - [x] Linux build (now can play)
     - [x] Fix Cryptopp usage
 - [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/Kaffeine/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
-- [ ] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
+- [x] Port command line arguments processing from win32 GetCommandLine() to main(argc,argv).
 
 - [x] xrCore
   - [X] Locator
     - [X] Fix everything being lowered
     - [X] Decide on forward <-> backward slashes. Note, that game resources also have paths.
-    - [ ] Introduce DirectoryLookup API (WIP)
-    - [ ] Implement the API for posix.
+    - [x] Introduce DirectoryLookup API
+    - [x] Implement the API for posix.
   - [x] VFS
     - [x] Files mapping
   - [x] xrIni
   - [x] Introduce module lookup abstraction
     - [x] ~~Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods~~
     - [x] Add XRay::Module class to automatically load and unload modules
-  - [ ] Memory 
+  - [x] Memory 
     - [x] Alloc/Free (Now we are using crossplatform TBB)
     - [x] Pool
-    - [ ] Usage info
+    - [x] Usage info
   - [x] CPU
     - [x] Detection (via SDL2)
-    - [ ] Math
+    - [x] Math
   - [x] Debug
     - [x] Log
     - [x] xrDebug
@@ -71,13 +71,13 @@ Linux port status:
 - [ ] xrRender
   - [ ] Replace D3dUtils by glm (https://glm.g-truc.net)
   - [x] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
-    - [ ] Actual port
+    - [x] Actual port
 
 - [x] xrAICore
 - [x] xrCDB
 - [x] xrGame
-- [ ] xrGameSpy
-- [ ] xrNetServer
+- [x] xrGameSpy
+- [x] xrNetServer
   - [ ] Replace outdated DirectPlay
 - [x] xrParticles
 - [x] xrPhysics
