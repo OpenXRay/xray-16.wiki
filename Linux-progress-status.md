@@ -14,11 +14,10 @@ Libraries unbundling status:
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
 - [x] Lzo [#47](https://github.com/OpenXRay/xray-16/issues/47)
 - [ ] PPM [#48](https://github.com/OpenXRay/xray-16/issues/48)
-- [x] OpenSSL
 
 Linux port status:
 - [x] Use CMake as build system [#21](https://github.com/OpenXRay/xray-16/issues/21)
-  - [x] Linux build (now can play)
+  - [x] Linux build
     - [x] Fix Cryptopp usage
 - [ ] Deal with mangled name of loadable procedures (make them pure C functions?) [example](https://github.com/Kaffeine/xray-16/blob/dev/src/xrScriptEngine/script_engine.cpp#L828)
 - [x] Remove dll suffix from module names [#78](https://github.com/OpenXRay/xray-16/issues/78)
@@ -34,7 +33,7 @@ Linux port status:
     - [x] Files mapping
   - [x] xrIni
   - [x] Introduce module lookup abstraction
-    - [x] ~~Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods~~
+    - [x] ~~Add XRay:: LoadLibrary/UnloadLibrary/GetProcAddress methods~~ (Replaced by XRay::Module)
     - [x] Add XRay::Module class to automatically load and unload modules
   - [x] Memory 
     - [x] Alloc/Free (Now we are using crossplatform TBB)
