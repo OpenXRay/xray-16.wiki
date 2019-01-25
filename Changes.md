@@ -197,13 +197,6 @@ BE AWARE! This is outdated changes list! If you can help with filling this page,
 ## Module structure changes
 * [`e1fa93f`](../commit/94acc9ac7eb3bdde02345ea1c5982b198c28ee09)
   UI core moved to `xrUICore` dynamic library
-* [`0dbc011`](../commit/0dbc0111b75ac45b19545129ac863aa4bfd5aeca),
-  [`8bed91b`](../commit/8bed91b65860ca62f148ba1b7fc4ddc31712bef6),
-  [`ed8eac4`](../commit/ed8eac410a186d0dcb647ad162bc9ea6732c2136),
-  [`3700132`](../commit/3700132231102e5090338484c01ca513eb0a1d3e),
-  [`f4f542b`](../commit/f4f542bc5fdc3ff702cd24a88012a66680db2b1f),
-  [`e3b1bf5`](../commit/e3b1bf5b576309b22611e638847300b3b2a7854b)
-  `TinyXML` replaced by `pugixml`
 * [`7f8af89`](../commit/7f8af89f0c532271007ea332a5dd1a54b8379f7e)
   `crypto` replaced with `Crypto++`
 * [`3f12bb1`](../commit/3f12bb177b611d50b7530e06ee4c3749a5c0a038)
