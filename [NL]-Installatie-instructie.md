@@ -23,6 +23,7 @@ En twee architecturen:
 * x64 - 64-bit build
 
 **Standaard game-archieven zijn vernoemd naar `OpenXRay.YxZZ.7z`** _(Dit is hoogstwaarschijnlijk wat u zoekt)_
+En bestemd voor spelers.
 
 _Archieven met foutopsporingssymbolen worden genoemd als `Symbols.YxZZ.7z` (alleen nodig voor mod ontwikkelaars)_
 
