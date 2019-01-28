@@ -1,9 +1,10 @@
 Current Linux port step:
 - [x] ~~_Project is not compileable._~~
-- [x] ~~Project is compileable but doesn't run.~~
-- [x] **Project runs, but doesn't work properly**.
+- [x] ~~_Project is compileable but doesn't run._~~
+- [x] ~~_Project runs, but doesn't work properly._~~
+- [x] **Project runs, but has bugs.**
 - [ ] Project runs properly, but slow.
-- [ ] Project runs fast and has no bugs
+- [ ] Project runs fast and has no bugs.
 
 Libraries unbundling status:
 - [x] LuaBind (Use custom version for initial port)
