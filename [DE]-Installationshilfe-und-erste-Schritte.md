@@ -7,7 +7,7 @@ Es gibt derzeit 6 verschiedene Bezeichnungen: Dx86, Dx64, Mx86, Mx64, Rx86, Rx64
 
 Diese sind mithilfe des folgendem Schemas aufgebaut: **Y**x**ZZ**
 * **Y** – Der Buchstabe an dieser Stelle bezeichnet die Entwicklungskonfiguration;
-* **xZZ** – An dieser Stelle befindet sich die Bezeichnung, die euch mitteilt wieviel Bit euer System haben muss. ZZ steht hierbei für 2 Zahlen.
+* **ZZ** – An dieser Stelle befindet sich die Bezeichnung, die euch mitteilt wieviel Bit euer System haben muss. ZZ steht hierbei für 2 Zahlen.
 
 Es gibt 3 verschiedene Entwicklungskonfigurationen:
 
