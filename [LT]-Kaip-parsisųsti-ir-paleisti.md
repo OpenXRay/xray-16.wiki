@@ -29,7 +29,7 @@ _Duomenys su pavadinimu "Symbols.YxZZ.7z" skirti kurėjams._
 _Naujausią laidą galima parsisiųsti iš [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (Nepatariama šios naudot, nebent turite labai gerą priežastį)_
 
 ## Instaliacija
-**Įsitikinkite, kad turite iš anksto suinstaliavę `Microsoft Visual C++ 2017 Redistributable`** (x86 arba x64, priklausomai nuo variklio konfiguracijos)
+**Įsitikinkite, kad turite iš anksto suinstaliavę Microsoft Visual C++ 2017 Redistributable** (x86 arba x64, priklausomai nuo variklio konfiguracijos)
 1. Nusikraukite pasirinktus duomenis
 2. Ištrinkite aplanką `bin` (patariama sukurti kopiją prieš ištrinant)
 3. Įdėkite duomenis į žaidimo aplanką
