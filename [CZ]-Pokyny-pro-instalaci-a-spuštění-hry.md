@@ -12,7 +12,7 @@ Pojmenovány jsou s použitím **Y**x**ZZ**, přičemž:
 3 konfigurace:
 * _D – Debug; Speciální vývojářský build vytvořen pro tvůrce enginu._
 * M – Mixed; Herní vývojářský build vytvořen pro tvůrce modifikací _(obsahuje vylepšené možnosti pro práci s enginem ve hře)_
-* **R – Release; Build vydán pro hráče.**
+* **R – Release; Build vydán pro hráče.** _(S největší pravděpodobností je to, co budete potřebovat)_
 
 2 architektury:
 * x86 – 32-bit build
