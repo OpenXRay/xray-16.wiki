@@ -21,30 +21,28 @@ All required libraries are already in repository as plain files or as submodules
 ## Setup:
 
 - Install S.T.A.L.K.E.R.: Call of Pripyat
-
 - Install [patch 1.6.02](http://cop.stalker-game.ru/?page=patches#2) (only for russian locale, worldwide release should have it included):
-
 - Clone the repository (you should not download it as an archive)
-
   - If you are using Git console, here's the command:
-
     - `git clone https://github.com/OpenXRay/xray-16.git --recursive`
-
   - If you are using Git client:
     - You can just push `Open in Desktop` if you are using Github Desktop.
     - Then type this command in the Git console `git submodule update --init --recursive`
-
 - Now you can build the engine!
 
 ## Debug/Run from Visual Studio:
 
+1. Select `engine` solution and open its properties
+   * Select:
+      * Startup Project
+         * Single startup project
+            * xr_3da
+1. Select `xr_3da` project and open its properties
+   * Select:
+      * Debugging
+         * Working Directory
+            * `C:\PATH\TO\StalkerCallOfPripyat\` (folder which contains fsgame.ltx)
 
-In solution "engine" properties in Visual Studio set:
-- Startup Project: Single startup project = xr_3da
+## Tips
 
-In Project "xr_3da" properties set:
-- Debugging: Working Directory = `C:\PATH\TO\StalkerCallOfPripyat\` (folder which contains fsgame.ltx)
-
-## Some tips
-
-Currently Debug build is very slow. It's recommended to use Mixed.
+`Debug` configuration is used for full debug and it's not playable. It's recommended to use `Mixed`.
