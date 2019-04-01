@@ -20,7 +20,7 @@ All required libraries are already in repository as plain files or as submodules
 
 ## Setup:
 
-- Install S.T.A.L.K.E.R: Call of Pripyat
+- Install S.T.A.L.K.E.R.: Call of Pripyat
 
 - Install [patch 1.6.02](http://cop.stalker-game.ru/?page=patches#2) (only for russian locale, worldwide release should have it included):
 
