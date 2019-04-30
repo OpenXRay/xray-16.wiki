@@ -1,4 +1,4 @@
-# Как собрать и настроить OpenXRay on Windows
+# Как собрать и настроить OpenXRay на Windows
 
 ## Сборка:
 
