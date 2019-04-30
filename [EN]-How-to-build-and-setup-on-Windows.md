@@ -9,6 +9,7 @@ If you don't have Visual Studio yet, you can [download](https://visualstudio.mic
 You will definitely need to install the following items that are available for installation in Visual Studio installer:
 
 * Windows Universal CRT
+* Windows Universal CRT SDK
 * Windows 8.1 SDK (or newer)
 * Visual C++ MFC for x86 and x64
 * C++/CLI support
