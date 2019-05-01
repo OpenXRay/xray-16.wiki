@@ -14,7 +14,7 @@
 * Windows 8.1 SDK (или новее)
 * Visual C++ MFC для x86 и x64
 * Поддержка C++/CLI
-* Менеджер пакетов NuGet
+* Диспетчер пакетов NuGet
 
 Вам потребуется [специальное расширение](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) для того, чтобы Visual Studio автоматически сохраняла файлы в кодировке UTF-8. (без BOM)
 
