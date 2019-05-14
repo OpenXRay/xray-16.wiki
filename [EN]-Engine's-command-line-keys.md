@@ -1,7 +1,10 @@
+### xrCDB
 |Key|Description|
 |--------|--------|
-|||
-
+|-dedicated|Enables dedicated server mode|
+|-nosplash|Disables splash screen|
+|-splashnotop|Disables TOPMOST mode for splash screen|
+|-fsltx|Sets the path to filesystem configuration file|
 ### xrCDB
 |Key|Description|
 |--------|--------|
@@ -11,35 +14,34 @@
 |--------|--------|
 |-auto_load_arch||
 |-overlay_path||
-|-nolog||
+|-nolog|Disables log|
 |asdf (Debug and Mixed only)||
-|-force_flushlog||
-|-weather||
+|-force_flushlog|Forces log flush to disk on each `Log()` call|
 |-build||
 |-ebuild||
 |-cache||
 |-file_activity||
-|-swap_on_compact||
+|-swap_on_compact|Swaps memory on `mem_compact()` call|
 ### xrEngine
 |Key|Description|
 |--------|--------|
-|-center_screen||
+|-center_screen|Centers game window|
 |-gpu_sw||
 |-gpu_nopure||
 |-gpu_ref||
 |-draw_borders||
-|-weather||
+|-weather|Enables weather editor|
 |-tune|Intel vTune integration|
 |-nes_texture_storing||
-|-noprefetch||
+|-noprefetch|Disables prefetch|
 |-ltx||
-|-r1||
-|-r2a||
-|-r2||
-|-r2.5||
-|-r3||
-|-r4||
-|-gl||
+|-r1|Forces static lighting (DX9)|
+|-r2a|Forces dynamic lighting (DX9)|
+|-r2|Forces full dynamic lighting (DX9)|
+|-r2.5|Forces enhanced full dynamic lighting (DX9)|
+|-r3|Forces enhanced full dynamic lighting (DX10)|
+|-r4|Forces enhanced full dynamic lighting (DX11)|
+|-gl|Forces enhanced full dynamic lighting (OpenGL)|
 |-start||
 |-load||
 |-xclsx|Disables red text (Appears on Debug and Mixed only)|
@@ -47,11 +49,11 @@
 |Key|Description|
 |--------|--------|
 |-designer||
-|-psp||
+|-psp|Enables PSP mode|
 |-keep_lua||
 |-ignore_save_incompatibility||
 |-demomode||
-|-nointro||
+|-nointro|Disables intro|
 |-svcfg||
 |-savescreenshots||
 |-debug_ge||
@@ -77,24 +79,24 @@
 |-nodf24||
 |-r4xx|Emulates ATI-R4XX series GPU|
 |-nonvs|Disable NVidia stencil|
-|-smap1024||
-|-smap1536||
-|-smap2048||
-|-smap2560||
-|-smap3072||
-|-smap4096||
-|-smap8192||
+|-smap1024|Shadow map quality|
+|-smap1536|Shadow map quality|
+|-smap2048|Shadow map quality|
+|-smap2560|Shadow map quality|
+|-smap3072|Shadow map quality|
+|-smap4096|Shadow map quality|
+|-smap8192|Shadow map quality|
 |-gloss||
 |-bug||
 |-sunfilter||
 |-sjitter||
 |-depth16||
-|-noshadows||
+|-noshadows|Disables shadows|
 |-tsh||
 |-mblur|Enables motion blur|
 |-nodistort|Disables distortion|
 |-nocolormap|Disables color mapping (works only on R1)|
-|-disasm||
+|-disasm|Outputs disassembled shader in `$appdata$/disasm` folder|
 |-skinw||
 ### xrScriptEngine
 |Key|Description|
@@ -105,10 +107,6 @@
 |-dump_bindings|Dumps Lua script export and saves it in `$appdata$` folder|
 |-nojit|Disables JIT scripts compilation|
 |-lua_studio|Connects the engine to GSC's LuaStudio script debugger. Doesn't work, because this program is GSC property and you cannot download it|
-|||
-|||
-|||
-|||
 ### xrSound
 |Key|Description|
 |--------|--------|
