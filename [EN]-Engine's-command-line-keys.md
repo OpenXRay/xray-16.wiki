@@ -1,4 +1,4 @@
-### xrCDB
+### xr_3da (xrEngine.exe)
 |Key|Description|
 |--------|--------|
 |-dedicated|Enables dedicated server mode|
@@ -22,7 +22,9 @@
 |-cache||
 |-file_activity||
 |-swap_on_compact|Swaps memory on `mem_compact()` call|
-### xrEngine
+|-silent_error_mode|BugTrap will just save error report without showing error window|
+|-show_error_window|Will show error window, where you can skip the error. Not related to `-silent_error_mode` key|
+### xrEngine (xrEngine.dll)
 |Key|Description|
 |--------|--------|
 |-center_screen|Centers game window|
