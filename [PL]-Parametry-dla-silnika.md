@@ -33,9 +33,9 @@
 |-gpu_ref||
 |-draw_borders||
 |-weather|Włącza edytor pogody|
-|-tune|Intel vTune integration|
+|-tune|Integracja z Intel vTune|
 |-nes_texture_storing||
-|-noprefetch|Disables prefetch|
+|-noprefetch|Wyłącza prefetch|
 |-ltx||
 |-r1|Wymusza oświetlenie statyczne (DX9)|
 |-r2a|Wymusza oświetlenie dynamiczne  (DX9)|
