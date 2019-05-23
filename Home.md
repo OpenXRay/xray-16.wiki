@@ -1,5 +1,3 @@
-## Homepage
-
 ### English (Английский)
 |For players|For modmakers|For programmers|Misc|
 |--------|--------|--------|--------|
