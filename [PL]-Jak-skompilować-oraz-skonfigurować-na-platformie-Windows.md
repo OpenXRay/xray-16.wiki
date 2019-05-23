@@ -10,7 +10,7 @@ Koniecznie potrzebujesz zainstalować następujące komponenty które są dostę
 
 * Windows Universal CRT
 * Windows Universal CRT SDK
-* Windows 8.1 SDK (or newer)
+* Windows 8.1 SDK (bądź nowszy)
 * Visual C++ MFC for x86 and x64
 * C++/CLI support
 * NuGet package manager
@@ -44,7 +44,7 @@ Wszystkie potrzebne biblioteki są od razu w repozytorium w formie plików bąd�
    * Wybierz:
       * Debugging
          * Working Directory
-            * `C:\ŚĆIEŻKA\DO\StalkerZewPrypeci\` (folder który zawiera fsgame.ltx)
+            * `C:\ŚCIEŻKA\DO\StalkerZewPrypeci\` (folder który zawiera fsgame.ltx)
 
 ## Porady
 Konfiguracja `Debug` jest używana do pełnego debugu, i nie jest grywalna. Zalecamy korzystać z konfiguracji `Mixed`.
