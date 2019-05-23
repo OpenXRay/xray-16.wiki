@@ -90,7 +90,7 @@
 |-smap8192|Jakość mapy cieni|
 |-gloss||
 |-bug||
-|-sunfilter|Cienie chmur|
+|-sunfilter||
 |-sjitter|Jittering dla cieni|
 |-depth16|16bitowa głębia (prawdopodobnie nie działa)|
 |-noshadows|Wyłącza cienie|
