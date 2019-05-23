@@ -21,7 +21,7 @@ Będziesz potrzebować następującego [rozszerzenia](https://marketplace.visual
 Wszystkie potrzebne biblioteki są od razu w repozytorium w formie plików bądź submodułów.
 
 ## Setup:
-- Zainstaluj S.T.A.L.K.E.R.: Call of Pripyat
+- Zainstaluj S.T.A.L.K.E.R.: Zew Prypeci
 - Zainstaluj patch 1.6.02 (w wypadku rosyjskiego wydania gry, ogólnoświatowe wydanie domyślnie posiada patch):
 - Sklonuj repozytorium (Nie powinieneś pobierać go w formie .zip)
   - Jeśli używasz konsoli Git, użyj tych komend:
