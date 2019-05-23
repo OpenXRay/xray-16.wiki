@@ -39,7 +39,7 @@
 |Dla graczy|Dla moderów|Dla programistów|Inny|
 |--------|--------|--------|--------|
 |[Jak zainstalować i grać](https://github.com/OpenXRay/xray-16/wiki/%5BPL%5D-Jak-zainstalować-i-grać)||[Jak skompilować oraz skonfigurować na platformie Windows](https://github.com/OpenXRay/xray-16/wiki/%5BPL%5D-Jak-skompilować-oraz-skonfigurować-na-platformie-Windows)||
-
+|||[Jak skompilować oraz skonfigurować na platformie Linux](https://github.com/OpenXRay/xray-16/wiki/%5BPL%5D-Jak-skompilować-oraz-skonfigurować-na-platformie-Linux)||
 ### Ukrainian (Українська)
 |Для гравців|Для модобудівників|Для програмістів|Інше|
 |--------|--------|--------|--------|
