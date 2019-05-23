@@ -1,9 +1,14 @@
+### General (Общее)
+|English|Russian description (описание на русском)|
+|--------|--------|
+|[Linux progress status](https://github.com/OpenXRay/xray-16/wiki/Linux-progress-status)|Текущий статус портирования на Linux|
+|[Game Data MD5 Hashes (*.db)](https://github.com/OpenXRay/xray-16/wiki/Game-Data-MD5-Hashes-(*.db))|MD5-хэши игровых архивов|
+
 ### English (Английский)
 |For players|For modmakers|For programmers|Misc|
 |--------|--------|--------|--------|
-|[How to install and play](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-install-and-play)|[Layered sound shoot](https://github.com/OpenXRay/xray-16/wiki/Layered-sound-shoot)|[How to build and setup on Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows)|[Linux progress status](https://github.com/OpenXRay/xray-16/wiki/Linux-progress-status)|
-|||[How to build and setup on Linux](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux)|[Engine's command line keys](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-Engine's-command-line-keys)|
-||||[Game Data MD5 Hashes (*.db)](https://github.com/OpenXRay/xray-16/wiki/Game-Data-MD5-Hashes-(*.db))|
+|[How to install and play](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-install-and-play)|[Layered sound shoot](https://github.com/OpenXRay/xray-16/wiki/Layered-sound-shoot)|[How to build and setup on Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows)|[Engine's command line keys](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-Engine's-command-line-keys)|
+|||[How to build and setup on Linux](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux)||
 
 ### Russian (Русский)
 |Для игроков|Для модостроителей|Для программистов|Прочее|
