@@ -23,7 +23,7 @@
 |-file_activity||
 |-swap_on_compact|Swaps memory on `mem_compact()` call|
 |-silent_error_mode|BugTrap zapisze błąd w logu, bez otwierania okna z komunikatem|
-|-show_error_window|Will show error window, where you can skip the error. Nie jest powiąązane z  `-silent_error_mode`|
+|-show_error_window|Wyświetli okno z komunikatem błędu który można pominąć. Nie jest powiązane z  `-silent_error_mode`|
 ### xrEngine (xrEngine.dll)
 |Parametr|Opis|
 |--------|--------|
