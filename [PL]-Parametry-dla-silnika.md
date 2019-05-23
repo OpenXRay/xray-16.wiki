@@ -27,7 +27,7 @@
 ### xrEngine (xrEngine.dll)
 |Parametr|Opis|
 |--------|--------|
-|-center_screen|Centers game window|
+|-center_screen|Centruje okno gry|
 |-gpu_sw||
 |-gpu_nopure||
 |-gpu_ref||
@@ -80,7 +80,7 @@
 |-no_staging||
 |-nodf24||
 |-r4xx|Emuluje GPU z serii ATI-R4XX |
-|-nonvs|Wyłącza szablon NVidia|
+|-nonvs|Wyłącza NVidia stencil|
 |-smap1024|Jakość mapy cieni|
 |-smap1536|Jakość mapy cieni|
 |-smap2048|Jakość mapy cieni|
@@ -90,9 +90,9 @@
 |-smap8192|Jakość mapy cieni|
 |-gloss||
 |-bug||
-|-sunfilter||
+|-sunfilter|Cienie chmur|
 |-sjitter|Jittering dla cieni|
-|-depth16||
+|-depth16|16bitowa głębia (prawdopodobnie nie działa)|
 |-noshadows|Wyłącza cienie|
 |-tsh||
 |-mblur|Włącza motion blur|
