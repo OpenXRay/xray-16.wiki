@@ -44,7 +44,7 @@ Wszystkie potrzebne biblioteki są od razu w repozytorium w formie plików bąd�
    * Wybierz:
       * Debugging
          * Working Directory
-            * `C:\PATH\TO\StalkerCallOfPripyat\` (folder który zawiera fsgame.ltx)
+            * `C:\ŚĆIEŻKA\DO\StalkerZewPrypeci\` (folder który zawiera fsgame.ltx)
 
 ## Porady
 Konfiguracja `Debug` jest używana do pełnego debugu, i nie jest grywalna. Zalecamy korzystać z konfiguracji `Mixed`.
