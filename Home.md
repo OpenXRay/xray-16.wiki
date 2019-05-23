@@ -1,1 +1,48 @@
-Homepage. This wiki is probably a good place to discuss things, set out a list of features to achieve, and document what has already been done.
+## Homepage
+
+### English (Английский)
+|For players|For modmakers|For programmers|Misc|
+|--------|--------|--------|--------|
+|[How to install and play](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-install-and-play)|[Layered sound shoot](https://github.com/OpenXRay/xray-16/wiki/Layered-sound-shoot)|[How to build and setup on Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows)|[Linux progress status](https://github.com/OpenXRay/xray-16/wiki/Linux-progress-status)|
+|||[How to build and setup on Linux](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux)|[Engine's command line keys](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-Engine's-command-line-keys)|
+||||[Game Data MD5 Hashes (*.db)](https://github.com/OpenXRay/xray-16/wiki/Game-Data-MD5-Hashes-(*.db))|
+
+### Russian (Русский)
+|Для игроков|Для модостроителей|Для программистов|Прочее|
+|--------|--------|--------|--------|
+|[Как установить и играть](https://github.com/OpenXRay/xray-16/wiki/%5BRU%5D-Как-установить-и-играть)||[Как собрать движок на Windows](https://github.com/OpenXRay/xray-16/wiki/%5BRU%5D-Как-собрать-движок-на-Windows)||
+
+### Czech (Český)
+|||||
+|--------|--------|--------|--------|
+|[Pokyny pro instalaci a spuštění hry](https://github.com/OpenXRay/xray-16/wiki/%5BCZ%5D-Pokyny-pro-instalaci-a-spuštění-hry)||||
+
+### German (Deutsch)
+|Für Spieler||Für Programmierer|Ander|
+|--------|--------|--------|--------|
+|[Installationshilfe und erste Schritte](https://github.com/OpenXRay/xray-16/wiki/%5BDE%5D-Installationshilfe-und-erste-Schritte)||||
+
+### French (Français)
+|||||
+|--------|--------|--------|--------|
+|[Comment installer et jouer](https://github.com/OpenXRay/xray-16/wiki/%5BFR%5D-Comment-installer-et-jouer)||||
+
+### Lithuanian (Lietuvių)
+|||||
+|--------|--------|--------|--------|
+|[Kaip parsisųsti ir paleisti](https://github.com/OpenXRay/xray-16/wiki/%5BLT%5D-Kaip-parsisųsti-ir-paleisti)||||
+
+### Dutch
+|||||
+|--------|--------|--------|--------|
+|[Installatie instructie](https://github.com/OpenXRay/xray-16/wiki/%5BNL%5D-Installatie-instructie)||||
+
+### Polish (Polski)
+|Dla graczy|Dla moderów|Dla programistów|Inny|
+|--------|--------|--------|--------|
+|[Jak zainstalować i grać](https://github.com/OpenXRay/xray-16/wiki/%5BPL%5D-Jak-zainstalować-i-grać)||||
+
+### Ukrainian (Українська)
+|Для гравців|Для модобудівників|Для програмістів|Інше|
+|--------|--------|--------|--------|
+|[Як встановити та грати](https://github.com/OpenXRay/xray-16/wiki/%5BUA%5D-Як-встановити-та-грати)||||
