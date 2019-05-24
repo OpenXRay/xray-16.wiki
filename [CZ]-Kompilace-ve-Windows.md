@@ -4,7 +4,7 @@
 
 V současné chvíli je podporován pouze MSVC kompiler.
 
-Pokud ještě nemáte nainstalované Visual Studio, můžete si ho stáhnout přímo [zde](https://visualstudio.microsoft.com) and nainstalovat Visual Studio 2017 Community Edition - je naprosto zdarma a pro OpenSource projekty bude bohatě stačit. Doporučujeme však používat anglickou verzi Visual Studio - tento návod je psán na EN Visual Studio. Vyvarujete se pak problémům při hledání na Google nebo dotazů v komunitě OpenXray. Pokud tedy neumíte Rusky.
+Pokud ještě nemáte nainstalované Visual Studio, můžete si ho stáhnout přímo [zde](https://visualstudio.microsoft.com) and nainstalovat Visual Studio 2017 Community Edition - je naprosto zdarma a pro OpenSource projekty bude bohatě stačit. Doporučujeme však používat anglickou verzi Visual Studio - tento návod je psán na EN Visual Studio. Vyvarujete se pak problémům při hledání na Google nebo dotazů v komunitě OpenXRay. Pokud tedy neumíte Rusky.
 
 Pokud budete Visual Studio instalovat, musíte společně s ním mít také nainstalované následující moduly a doplňky. Je to nutné při splnění různých závislostí při kompilaci:
 
