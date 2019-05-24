@@ -45,7 +45,7 @@ Všechny knihovny pro úspěšnou kompilaci jsou již obsaženy v repozitáři O
    * Select:
       * Debugging
          * Working Directory
-            * `C:\PATH\TO\StalkerCallOfPripyat\` (root adresář, kam jsme nainstalovaly hru a kde je umístěn fsgame.ltx)
+            * `C:\CESTA\DO\StalkerCallOfPripyat\` (root adresář, kam jsme nainstalovaly hru a kde je umístěn fsgame.ltx)
 
 ## Tipy
 
