@@ -18,7 +18,7 @@
 ### Czech (Český)
 |||||
 |--------|--------|--------|--------|
-|[Pokyny pro instalaci a spuštění hry](https://github.com/OpenXRay/xray-16/wiki/%5BCZ%5D-Pokyny-pro-instalaci-a-spuštění-hry)||||
+|[Pokyny pro instalaci a spuštění hry](https://github.com/OpenXRay/xray-16/wiki/%5BCZ%5D-Pokyny-pro-instalaci-a-spuštění-hry)||[Kompilace ve Windows](https://github.com/OpenXRay/xray-16/wiki/%5BCZ%5D-Kompilace-ve-Windows)||
 
 ### German (Deutsch)
 |Für Spieler||Für Programmierer|Ander|
