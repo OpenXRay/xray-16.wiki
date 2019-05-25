@@ -16,12 +16,12 @@
 |-overlay_path||
 |-nolog|Wyłącza logi|
 |asdf (Tylko konfiguracje Debug i Mixed )||
-|-force_flushlog|Forces log flush to disk on each `Log()` call|
+|-force_flushlog|Wymusza zapisywanie pełnego loga podczas wezwania `Log()` |
 |-build||
 |-ebuild||
 |-cache||
 |-file_activity||
-|-swap_on_compact|Swaps memory on `mem_compact()` call|
+|-swap_on_compact|Zmienia pamięć podczas wezwania `mem_compact()`|
 |-silent_error_mode|BugTrap zapisze błąd w logu, bez otwierania okna z komunikatem|
 |-show_error_window|Wyświetli okno z komunikatem błędu który można pominąć. Nie jest powiązane z  `-silent_error_mode`|
 ### xrEngine (xrEngine.dll)
@@ -53,7 +53,7 @@
 |-designer||
 |-psp|Włącza tryb kamery PSP|
 |-keep_lua||
-|-ignore_save_incompatibility||
+|-ignore_save_incompatibility|Ignoruje kompatybilność zapisów gry|
 |-demomode||
 |-nointro|Wyłącza intro|
 |-svcfg||
@@ -71,8 +71,8 @@
 |--------|--------|
 |-noaref|Wyłącza alpha reference|
 |-no_hom|Wyłącza HOM|
-|-vtf|Forces vertex texture fetch usage (For OpenGL renderer only)|
-|-no_occq|Disables occlusion testing|
+|-vtf|Wymusza użycie VTF (tylko dla renderingu OpenGL)|
+|-no_occq|Wyłącza testowanie okluzji|
 |-ss_png|Włącza screeny w formacie PNG zamiast JPEG (Tylko dla renderingu OpenGL)|
 |-list_thm|Tworzy listę plików THM i ich opis LTX w logu|
 |-game_designer|Działa tylko na R1-R2|
@@ -104,10 +104,10 @@
 |Parametr|Opis|
 |--------|--------|
 |-_g||
-|-luadumpstate|Lua state dump on crash (more detailed log)|
+|-luadumpstate|Zwraca stan LUA w pliku log podczas błędu (bardziej szczegółowy log)|
 |-break_on_assert||
-|-dump_bindings|Dumps Lua script export and saves it in `$appdata$` folder|
-|-nojit|Disables JIT scripts compilation|
+|-dump_bindings|Zwraca eksport skryptów LUA i zapisuje go w nowym pliku w folderze `$appdata$`|
+|-nojit|Wyłącza kompilację skryptów przez JIT|
 |-lua_studio|Łączy silnik ze skryptowym debuggerem GSC LuaStudio. Nie działa, z racji iż program jest własnością GSC oraz nie możesz go pobrać|
 ### xrSound
 |Parametr|Opis|
