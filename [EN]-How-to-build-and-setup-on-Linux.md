@@ -100,3 +100,6 @@ Observe a badge with the name S.T.A.L.K.E.R in the system menu Games section
 If you are installing S.T.A.L.K.E.R: Call Pripyat using *wine*. For example if you have a CD you can invoke `wine setup.exe` to start the installation. It is recommended not to use the path with spaces, for example, you can use `c:\cop` as installation path (this will be the `~/.wine/drive_c/cop` path on your linux host machine).
 If you are using Russian version, don't forget to install patch 1.6.02. You can download it from [the official page](http://cop.stalker-game.ru/?page=patches#2).
 In *Steam* you can find the game in folder `{STEAM_DIR}/steamapps/common/STALKER Call of Pripyat` if you didn't override default Steam settings.
+
+another way to install via steam:
+$ steamcmd  "+@sSteamCmdForcePlatformType windows" +login <username> +force_install_dir ~/.local/share/GSC/SCOP/ +app_update 41700 +quit
