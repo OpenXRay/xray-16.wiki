@@ -102,4 +102,4 @@ If you are using Russian version, don't forget to install patch 1.6.02. You can 
 In *Steam* you can find the game in folder `{STEAM_DIR}/steamapps/common/STALKER Call of Pripyat` if you didn't override default Steam settings.
 
 another way to install via steam:
-$ steamcmd  "+@sSteamCmdForcePlatformType windows" +login <username> +force_install_dir ~/.local/share/GSC/SCOP/ +app_update 41700 +quit
+`$ steamcmd  "+@sSteamCmdForcePlatformType windows" +login <username> +force_install_dir ~/.local/share/GSC/SCOP/ +app_update 41700 +quit`
