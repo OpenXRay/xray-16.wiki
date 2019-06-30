@@ -26,7 +26,7 @@
 |[Installationshilfe und erste Schritte](https://github.com/OpenXRay/xray-16/wiki/%5BDE%5D-Installationshilfe-und-erste-Schritte)||||
 
 ### French (Français)
-|||||
+|Joueurs|Moddeurs|Programmeurs|Divers|
 |--------|--------|--------|--------|
 |[Comment installer et jouer](https://github.com/OpenXRay/xray-16/wiki/%5BFR%5D-Comment-installer-et-jouer)||||
 
