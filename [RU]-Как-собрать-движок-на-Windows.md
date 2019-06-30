@@ -7,7 +7,7 @@
 Для сборки OpenXRay достаточно наличия Visual Studio 2019 Community (или Visual Studio 2017 Community).
 Если вы её ещё не установили, вы можете [скачать её](https://visualstudio.microsoft.com) и установить – она абсолютно бесплатна.
 
-Вам понадобятся следующие пакеты, которые вы можете установить через Visual Studio installer:
+Вам понадобятся следующие пакеты, которые вы можете установить через Visual Studio Installer:
 
 * Универсальная среда выполнения C для Windows
 * Пакет SDK для универсальной CRT для Windows
