@@ -15,6 +15,7 @@
 * Visual C++ MFC для x86 и x64
 * Поддержка C++/CLI
 * Диспетчер пакетов NuGet
+* VC++ 2017 version 15.9 v14.16 latest v141 tools
 
 Вам потребуется [специальное расширение](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) для того, чтобы Visual Studio автоматически сохраняла файлы в кодировке UTF-8. (без BOM)
 
