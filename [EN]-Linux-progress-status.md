@@ -2,14 +2,14 @@ Current Linux port step:
 - [x] ~~_Project is not compileable._~~
 - [x] ~~_Project is compileable but doesn't run._~~
 - [x] ~~_Project runs, but doesn't work properly._~~
-- [x] **Project runs, but has bugs.**
-- [ ] Project runs properly, but slow.
-- [ ] Project runs fast and has no bugs.
+- [x] Alpha.
+- [x] Beta.
+- [ ] Release.
 
 Libraries unbundling status:
 - [x] LuaBind (Use custom version for initial port)
 - [x] LuaJit [#33](https://github.com/OpenXRay/xray-16/issues/33)
-- [ ] TinyXML [#43](https://github.com/OpenXRay/xray-16/issues/43)
+- [ ] TinyXML
 - [x] ODE [#44](https://github.com/OpenXRay/xray-16/issues/44) (Use custom version for initial port)
 - [x] OpenAL [#45](https://github.com/OpenXRay/xray-16/issues/45)(Now use system library, probably not needed)
 - [ ] GameSpy [#46](https://github.com/OpenXRay/xray-16/issues/46) (can be disabled for Linux?)
@@ -67,12 +67,9 @@ Linux port status:
   - [x] SDL backend for Input system
   - [x] SDL backend for Window system
 - [x] xr_3da (Actual executable file)
-
 - [ ] xrRender
+  - [x] Implement OpenGL backend
   - [ ] Replace D3dUtils by glm (https://glm.g-truc.net)
-  - [x] Add OpenGL render (Branch at https://github.com/Armada651/xray-16/commits/opengl)
-    - [x] Actual port
-
 - [x] xrAICore
 - [x] xrCDB
 - [x] xrGame
