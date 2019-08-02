@@ -1,7 +1,7 @@
 ### General (Общее)
 |English|Russian description (описание на русском)|
 |--------|--------|
-|[Linux progress status](https://github.com/OpenXRay/xray-16/wiki/Linux-progress-status)|Текущий статус портирования на Linux|
+|[Linux progress status](https://github.com/OpenXRay/xray-16/wiki/[EN]-Linux-progress-status)|Текущий статус портирования на Linux|
 |[Game Data MD5 Hashes (*.db)](https://github.com/OpenXRay/xray-16/wiki/Game-Data-MD5-Hashes-(*.db))|MD5-хэши игровых архивов|
 
 
