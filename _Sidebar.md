@@ -1,1 +1,1 @@
-[English wiki](https://github.com/OpenXRay/xray-16/wiki)
+[[EN] English wiki](https://github.com/OpenXRay/xray-16/wiki)
