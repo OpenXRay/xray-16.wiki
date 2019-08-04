@@ -1,4 +1,4 @@
-Witamy was na OpenXRay wiki
+Witamy was na OpenXRay wiki!
 
 ### Dla graczy
 * [Jak zainstalować i grać](https://github.com/OpenXRay/xray-16/wiki/[PL]-Jak-zainstalować-i-grać)
