@@ -1,3 +1,5 @@
+Welcome to the OpenXRay wiki: your source for XRay Engine documentation.
+
 ### General
 * [Changelog](https://github.com/OpenXRay/xray-16/wiki/Changes)
 * [Linux porting status](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-Linux-progress-status)
