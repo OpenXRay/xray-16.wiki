@@ -1,5 +1,5 @@
 ### Instalacja
-1. Install OpenXRay as usual, according to this instruction: : [Jak zainstalować i grać](https://github.com/OpenXRay/xray-16/wiki/[PL]-Jak-zainstalować-i-grać)
+1. Install OpenXRay as usual, according to this instruction: [Jak zainstalować i grać](https://github.com/OpenXRay/xray-16/wiki/[PL]-Jak-zainstalować-i-grać)
 2. Open `gamedata` folder and remove all it's contents (but not the folder itself)
 3. Download [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/3145212/gamedata.zip)
 4. Unpack archive contents to `gamedata` folder
