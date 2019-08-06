@@ -16,4 +16,4 @@
 [error] Line          : 47
 [error] Description   : assertion failed
 ```
-Musisz uruchomić grę z parametrem -show_error_window i nacisnąć "Continue" kiedy pojawi się okno z powyższym komunikatem.
+Musisz uruchomić grę z parametrem `-show_error_window i nacisnąć` "Continue" kiedy pojawi się okno z powyższym komunikatem.
