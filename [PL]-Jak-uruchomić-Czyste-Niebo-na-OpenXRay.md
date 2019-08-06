@@ -9,6 +9,7 @@
 - Na tę chwilę wspierane są tylko renderery R1 i OpenGL.
 
 ### Wyloty i jak je naprawić
+```
 [error] Expression    : height > 0
 [error] Function      : CUIScrollBar::InitScrollBar
 [error] File          : f:\xray-16\src\xruicore\scrollbar\uiscrollbar.cpp
