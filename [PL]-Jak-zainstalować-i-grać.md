@@ -22,7 +22,7 @@ I dwie architektury::
 
 _Archiwa z symbolami debugowania są nazywane jako `Symbols.YxZZ.7z` (potrzebne tylko programistom)_
 
-## Pobrać
+## Pobieranie
 **Wersje stabilne i wydania są zawarte w zakładce [Releases](https://github.com/OpenXRay/xray-16/releases).**
 
 _Możesz pobrać najnowszą kompilację z ostatniego zatwierdzenia na [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (używaj ich tylko w razie potrzeby)_
