@@ -19,7 +19,7 @@
 
 2.    Или установить в ручную. в консоли `make DESTDIR=~./openxray_binlinux install` . будет создана папка   `openxray_binlinux ` в ней папка usr .в ней будут еще три папки:` share, games, lib` их надо переместить в папку `/usr/`  .   в консоли делаем пробный запуск обязательно! `xr_3da` и увидите окно с ошибкой движка  **переходим к этапу 3**!
 
-3. ### самый лучший вариант при помощи `sudo make install` 
+3. ### самый лучший вариант при помощи `sudo make install` **переходим к этапу 3**
 
 4. портативный вариант еще не тестированный лично мною.
 
@@ -30,7 +30,7 @@
 запускаем игру консоли `xr_3da` и радумся жизни)
 
 частые ошибки при компиляций . 
-* .  ошибка версий gcc kde neon . исправить в файле CMakeLists.txt строку `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 7.4.0` на свой gcc к примеру `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 8.0.0`
+* .  ошибка версий gcc kde neon . исправить в файле CMakeLists.txt строку `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 8.0.0` на свой gcc к примеру `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 7.4.0`если вас gcc 7
 * ошибка версий cmake тоже самое как с gcc. но исправить на минимум `cmake_minimum_required(VERSION 2.8)`
 
 
