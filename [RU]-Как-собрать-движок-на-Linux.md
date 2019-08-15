@@ -1,4 +1,7 @@
 ### статья по сборке движка от 14.09.2019.
+я настоятельно рекомедую установить gcc8 и g++ 8
+для ос на базе 18.04. ввиду того что программисты перешли на 8 версию.и в официально репозитарий используется именно 8 версия gcc.  
+ 
 ## первый 1.
 ### установка зависимостей для компилятора. установка с терминала 
 * `sudo apt install git cmake libglew-dev libfreeimage-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libpugixml-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3`
