@@ -4,7 +4,7 @@
 ***
   
  
-## первый 1.
+## этап 1.
 ### установка зависимостей для компилятора. установка с терминала 
 * `sudo apt install git cmake libglew-dev libfreeimage-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libpugixml-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3`
 * затем клонируем репозиторий в любой папке `git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules`
