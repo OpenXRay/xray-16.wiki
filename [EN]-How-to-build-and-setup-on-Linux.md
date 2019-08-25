@@ -82,7 +82,7 @@ Icon = stalker_cop
 Path = /path/to/your/SCOP/linux-bin
 # Full path to binaries
 Exec = /path/to/your/SCOP/linux-bin/xr_3da.sh -fsltx ../fsgame.ltx
-Name = S.T.A.L.K.E.R.: Call of Pripyat (Powered by OpenXRay)
+Name = S.T.A.L.K.E.R.: Call of Pripyat (OpenXRay)
 Comment=S.T.A.L.K.E.R.: Call of Pripyat (Powered by OpenXRay)
 Comment[ru_RU]=S.T.A.L.K.E.R.: Зов Припяти (Powered by OpenXRay)
 Comment[uk]=S.T.A.L.K.E.R.: Поклик Прип'яті (Powered by OpenXRay)
