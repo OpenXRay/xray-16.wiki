@@ -6,6 +6,7 @@
 
 ### Примечания
 - На текущий момент, поддерживается работа только рендеров R1 и OpenGL.
+- Не рекомендуется открывать настройки или сетевую игру: произойдёт вылет.
 
 ### Вылеты и их решения
 ```
@@ -16,3 +17,19 @@
 [error] Description   : assertion failed
 ```
 Необходимо запустить игру с ключом командной строки `-show_error_window` и при появлении окна с текстом, указанным выше, нажать `Продолжить`.
+
+```
+[error] Expression    : <no expression>
+[error] Function      : handler_base 
+[error] File          : f:\xray-16\src\xrCore\xrDebug.cpp
+[error] Line          : 855
+[error] Description   : segmentation fault
+```
+Данный вылет происходит на Linux-версии движка. Решение не найдено.
+
+
+
+
+
+
+
