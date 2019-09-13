@@ -9,7 +9,7 @@
 
 * **Для Fedora** `sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel`
 
-* **Для ArchLinux** `sudo pacman -S gcc cmake glew libglvnd openal pugixml intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo libjpeg6-turbo ncurses pcre2 pcre sdl2 lua51`
+* **Для ArchLinux** `sudo pacman -S gcc git cmake libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo`
 
 * затем клонируем репозиторий в любой папке например в домашнюю папку `git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules`
 * далее заходим внутрь локального репозитария и создаем папку для сборки, её название не имеет значения но обязательно на Английском языке рекомендуется `bin` или `build` (далее в примере будит использоваться папка bin)
@@ -30,7 +30,7 @@
 
 * Готовый пакет для **ArchLinux** есть в AUR ищите его по имени `openxray` 
 
-* Если у вас нет возможности собрать пакет для вашего дистрибутва то можно выполнить `sudo make install` для установки в корень системы. Для удаления в каталоге сборки необходимо выполнить `sudo make uninstall`.
+* Если у вас нет возможности собрать пакет для вашего дистрибутива то можно выполнить `sudo make install` для установки в корень системы. Для удаления в каталоге сборки необходимо выполнить `sudo make uninstall`.
 
 **Внимание!!!** при таком способе установке рекомендуется производить первый запуск из терминала введя команду `xr_3da` если будет выдано сообщение вида `bash: xr_3da: команда не найдена` скопируйте или переместите файл xr_3da из /usr/games/ в /usr/bin/ для копирования `sudo cp /usr/games/xr_3da /usr/bin/xr_3da` для перемещения `sudo mv /usr/games/xr_3da /usr/bin/xr_3da`
 
