@@ -49,51 +49,33 @@ Also, to output the log and errors to different files:
 ```
 make -jX >out.log 2>error.log
 ```
-To use linux binaries with the game we need to create directory `bin-linux` there.
-So, once compilation is done in the `xray-16/bin` directory execute the command:
+If use Debian, game can be build as deb package, and installed via dpkg
 ```
-make DESTDIR=/path/to/your/SCOP/bin-linux install
+make package
 ```
-And the `bin-linux` directory will appear where the game is located.
-Yes, `/path/to/your/SCOP` it's the path to your legal copy of  S.T.A.L.K.E.R.: Call of Pripyat,
-
-Backup your `fsgame.ltx` in the original game folder in the form you obtained it by installing the game from Steam, GOG or license disk
-Next copy `fsgame.ltx` file and the contents of `res` folder to the `/path/to/your/SCOP`.
-
+```
+sudo dpkg -i openxray_1.6.02_amd64.deb
+```
+Another case, just run:
+```
+make install
+```
+Before run place game resources to ~/.local/share/GSC/SCOP/, e.g. via steamcmd:
+```
+$ steamcmd  "+@sSteamCmdForcePlatformType windows" +login <username> +force_install_dir ~/.local/share/GSC/SCOP/ +app_update 41700 +quit
+```
 To run the game invoke one of the following commands:
-You can run the game being in `bin-linux` directory using:
 ```
-./xr_3da.sh -fsltx ../fsgame.ltx
+xr_3da
+```
+Or, if game resources located in another place:
+```
+xr_3da -fsltx <path/to/>/fsgame.ltx
 ```
 Or if you want to debug it using gdb:
 ```
-DEBUGGER="gdb --ex=r --args" ./xr_3da.sh -fsltx ../fsgame.ltx
+DEBUGGER="gdb --ex=r --args" xr_3da
 ```
-
-You can also create a "Shortcut" to do this, create a file `S.T.A.L.K.E.R.desktop` with the following content
-```
-[Desktop Entry]
-Type = Application
-Terminal = false
-Categories = Game
-# The icon should be located at ~/.local/share/icons/
-Icon = stalker_cop
-# Full path to working directory
-Path = /path/to/your/SCOP/linux-bin
-# Full path to binaries
-Exec = /path/to/your/SCOP/linux-bin/xr_3da.sh -fsltx ../fsgame.ltx
-Name = S.T.A.L.K.E.R.: Call of Pripyat (OpenXRay)
-Comment=S.T.A.L.K.E.R.: Call of Pripyat (Powered by OpenXRay)
-Comment[ru_RU]=S.T.A.L.K.E.R.: Зов Припяти (Powered by OpenXRay)
-Comment[uk]=S.T.A.L.K.E.R.: Поклик Прип'яті (Powered by OpenXRay)
-GenericName=Unofficial X-Ray Engine Linux port by OpenXRay team (Originally developed by GSC Game World)
-GenericName[ru_RU]=Неофициальный порт игрового движка X-Ray Engine от команды OpenXRay (Оригинальный движок разработан компанией GSC Game World)
-GenericName[uk]=Неофіційний порт ігрового движка X-Ray Engine від команди OpenXRay (Оригінальний движок розроблений компанією GSC Game World)
-```
-
-and place to to `~/.local/share/applications`.
-
-Observe a badge with the name S.T.A.L.K.E.R in the system menu Games section
 
 ## Notes
 
@@ -101,5 +83,4 @@ If you are installing S.T.A.L.K.E.R: Call Pripyat using *wine*. For example if y
 If you are using Russian version, don't forget to install patch 1.6.02. You can download it from [the official page](http://cop.stalker-game.ru/?page=patches#2).
 In *Steam* you can find the game in folder `{STEAM_DIR}/steamapps/common/STALKER Call of Pripyat` if you didn't override default Steam settings.
 
-another way to install via steam:
-`$ steamcmd  "+@sSteamCmdForcePlatformType windows" +login <username> +force_install_dir ~/.local/share/GSC/SCOP/ +app_update 41700 +quit`
+
