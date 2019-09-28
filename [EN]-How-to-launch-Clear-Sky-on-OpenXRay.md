@@ -4,8 +4,10 @@
 3. Download [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/3145212/gamedata.zip)
 4. Unpack archive contents to `gamedata` folder
 
-### Notes
-- For now, only static R1 and OpenGL renderers are supported.
+### Launch
+For now, only static R1 and OpenGL renderers are supported.
+
+To launch, you need to launch the game with `-r1` or `-gl` command line keys or manually replace `renderer renderer_r*` value in your `user.ltx`
 
 ### Crashes and how to solve them
 ```
@@ -15,4 +17,4 @@
 [error] Line          : 47
 [error] Description   : assertion failed
 ```
-You need to launch the game with `-show_error_window` command line key and press `Continue` when window with the message above appear.
+You need to launch the game with `-show_error_window` command line key and press `Continue` when window with this message above appear.
