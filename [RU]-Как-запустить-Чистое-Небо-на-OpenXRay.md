@@ -29,7 +29,7 @@
 [error] Line          : 855
 [error] Description   : segmentation fault
 ```
-Данный вылет происходит на Linux-версии движка. Решение не найдено.
+This crash happens on Linux-build of the engine. Solution is not found.
 
 
 
