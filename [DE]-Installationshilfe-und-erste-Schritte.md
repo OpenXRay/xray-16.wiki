@@ -29,7 +29,7 @@ _Archive mit Debug-Symboldateien(.PDB) sind als `Symbols.YxZZ.7z` bezeichnet und
 _Du kannst die allerneuesten Versionen mit einzelnen neuen Änderungen und Bugfixes hier finden: [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (Nur benutzen falls unbedingt notwendig; Nicht empfohlen für den regulären Spielgebrauch)_
 
 ## Installation
-**Bitte stelle zuerst sicher das Microsoft Visual C++ 2017 Redistributable auf deinem Rechner installiert ist.** (x86 oder x64, je nachdem welches Betriebssystem du benutzt)
+**Bitte stelle zuerst sicher das Microsoft Visual C++ 2019 Redistributable auf deinem Rechner installiert ist.** (x86 oder x64, je nachdem welches Betriebssystem du benutzt)
 1. Downloade das gewünschte Archiv.
 1. Lösche den orginalen `bin` Ordner (Backup vor dem löschen nicht vergessen!)
 1. Extrahiere nun das Archiv in das Hauptinstallationsverzeichnis.
