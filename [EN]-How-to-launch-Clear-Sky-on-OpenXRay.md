@@ -21,3 +21,12 @@ You need to launch the game with `-r1` or `-gl` command line keys or manually re
 [error] Description   : assertion failed
 ```
 You need to launch the game with `-show_error_window` command line key and press `Continue` when window with this message above appear.
+
+```
+[error] Expression    : <no expression>
+[error] Function      : handler_base 
+[error] File          : f:\xray-16\src\xrCore\xrDebug.cpp
+[error] Line          : 855
+[error] Description   : segmentation fault
+```
+This crash happens on Linux-build of the engine. Solution is not found.
