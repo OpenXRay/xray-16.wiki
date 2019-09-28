@@ -28,7 +28,7 @@ _Archiwa z symbolami debugowania są nazywane jako `Symbols.YxZZ.7z` (potrzebne 
 _Możesz pobrać najnowszą kompilację z ostatniego zatwierdzenia na [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (używaj ich tylko w razie potrzeby)_
 
 ## Instalacja
-**Upewnij się, że masz zainstalowany  Microsoft Visual C++ 2017 Redistributable** (x86 lub x64 w zależności od wybranej wersji)
+**Upewnij się, że masz zainstalowany  Microsoft Visual C++ 2019 Redistributable** (x86 lub x64 w zależności od wybranej wersji)
 1. Pobierz archiwum, które chcesz.
 2. Usuń oryginalny folder `bin` (kopia zapasowa przed usunięciem)
 3. Wyodrębnij archiwum do folderu głównego gry
