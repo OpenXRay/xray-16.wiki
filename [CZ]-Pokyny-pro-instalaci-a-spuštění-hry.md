@@ -28,7 +28,7 @@ _Archivy s debug symboly jsou pojmenovány jako `Symbols.YxZZ.7z` (určeno pro v
 _Můžete získat nejaktuálnější verzi buildů na [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (použijte pouze v nejnutnějším případě)_
 
 ## Instalace
-**Musíte mít nainstalovaný Microsoft Visual C++ 2017 Redistributable** (x86 or x64 podle vybraného buildu)
+**Musíte mít nainstalovaný Microsoft Visual C++ 2019 Redistributable** (x86 or x64 podle vybraného buildu)
 1. Stáhněte si vybraný archiv s buildem
 2. Odstraňte bin složku (vytvořte si zálohu)
 3. Extrahujte obsah archivu do složky s hrou
