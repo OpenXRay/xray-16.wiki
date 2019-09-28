@@ -29,7 +29,7 @@ _Archives with debug symbols are named as `Symbols.YxZZ.7z` (needed only for dev
 _You can get the lastest build from the latest commit on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (use them only if necessary)_
 
 ## Installation
-**Make sure that you have Microsoft Visual C++ 2017 Redistributable installed** (x86 or x64 depending on what build you have selected)
+**Make sure that you have Microsoft Visual C++ 2019 Redistributable installed** (x86 or x64 depending on what build you have selected)
 1. Download archive that you want
 1. Delete your original `bin` folder (backup before deleting it)
 1. Extract the archive to game root folder
