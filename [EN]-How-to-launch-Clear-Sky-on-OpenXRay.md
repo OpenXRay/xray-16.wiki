@@ -9,9 +9,6 @@
 
 You need to launch the game with `-r1` or `-gl` command line keys or manually replace `renderer renderer_r*` value in your `user.ltx`
 
-### Notes
-- Don't open settings or network game folder.
-
 ### Crashes and how to solve them
 ```
 [error] Expression    : height > 0
