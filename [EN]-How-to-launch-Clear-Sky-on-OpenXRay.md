@@ -5,20 +5,11 @@
 4. Unpack archive contents to `gamedata` folder
 
 ### Launch
-- For now, only static R1 and OpenGL renderers are supported.
+- For now, R2 is not supported.
 
-You need to launch the game with `-r1` or `-gl` command line keys or manually replace `renderer renderer_r*` value in your `user.ltx`
+You need to launch the game with `-r1`, `-r3`, `-r4` or `-gl` command line keys or manually replace `renderer renderer_r*` value in your `user.ltx`
 
 ### Crashes and how to solve them
-```
-[error] Expression    : height > 0
-[error] Function      : CUIScrollBar::InitScrollBar
-[error] File          : f:\xray-16\src\xruicore\scrollbar\uiscrollbar.cpp
-[error] Line          : 47
-[error] Description   : assertion failed
-```
-You need to launch the game with `-show_error_window` command line key and press `Continue` when window with this message above appear.
-
 ```
 [error] Expression    : <no expression>
 [error] Function      : handler_base 
