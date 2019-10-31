@@ -5,20 +5,11 @@
 4. Распаковать содержимое архива в папку `gamedata`
 
 ### Запуск
-- На текущий момент, поддерживается работа только рендеров R1 и OpenGL.
+- На текущий момент, не поддерживается работа рендера R2.
 
-Чтобы запустить игру, нужно запускать её с ключом командной строки `-r1` или `-gl`, либо же вы можете вручную заменить значение `renderer renderer_r*` в `user.ltx`
+Чтобы запустить игру, нужно запускать её с ключом командной строки `-r1`, `-r3`, `-r4` или `-gl`, либо же вы можете вручную заменить значение `renderer renderer_r*` в `user.ltx`
 
 ### Вылеты и их решения
-```
-[error] Expression    : height > 0
-[error] Function      : CUIScrollBar::InitScrollBar
-[error] File          : f:\xray-16\src\xruicore\scrollbar\uiscrollbar.cpp
-[error] Line          : 47
-[error] Description   : assertion failed
-```
-Необходимо запустить игру с ключом командной строки `-show_error_window` и при появлении окна с текстом, указанным выше, нажать `Продолжить`.
-
 ```
 [error] Expression    : <no expression>
 [error] Function      : handler_base 
