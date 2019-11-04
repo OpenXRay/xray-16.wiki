@@ -101,7 +101,7 @@ hru nainstalovat do `c: \ cop` (obvykle je to` ~ / .wine / drive_c / cop` v
 linuxu).
 
 Pokud máte Ruskou verzi hry, musíte nainstalovat patch 1.6.02.
-Můžete ho stáhnout z [the official page](http://cop.stalker-game.ru/?page=patches#2).
+Můžete ho stáhnout z [oficiálních stránek](http://cop.stalker-game.ru/?page=patches#2).
 
 V případě, že máte *Steam*, data hry najdete ve složce
 `{STEAM_DIR}/steamapps/common/STALKER Call of Pripyat`
