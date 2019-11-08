@@ -1,10 +1,10 @@
 Current Linux port step:
-- [x] ~~_Project is not compileable._~~
-- [x] ~~_Project is compileable but doesn't run._~~
-- [x] ~~_Project runs, but doesn't work properly._~~
-- [x] Alpha.
-- [x] Beta.
-- [ ] Release.
+- [x] ~~_Project is not compileable_~~
+- [x] ~~_Project is compileable but doesn't run_~~
+- [x] ~~_Project runs, but doesn't work properly_~~
+- [x] ~~_Alpha_~~
+- [x] Beta
+- [ ] Release
 
 Libraries unbundling status:
 - [x] LuaBind (Use custom version for initial port)
