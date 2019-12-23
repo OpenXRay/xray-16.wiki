@@ -11,7 +11,6 @@ You will definitely need to install the following items that are available for i
 * Windows Universal CRT
 * Windows Universal CRT SDK
 * Windows 8.1 SDK (or newer)
-* Visual C++ MFC for x86 and x64
 * C++/CLI support
 * NuGet package manager
 
