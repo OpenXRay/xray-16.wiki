@@ -1,4 +1,4 @@
-Layered sound shoot system created by [Alundaio](https://github.com/revolucas) allows you to play a group of sounds from a specified section for snd_shoot.
+Layered shoot sound system created by [Alundaio](https://github.com/revolucas) allows you to play a group of sounds from a specified section for snd_shoot.
 
 You can have as many layers as you want, but you must follow naming convention,
 ```
