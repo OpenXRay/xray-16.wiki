@@ -2,4 +2,4 @@
 1. Instalujte OpenXRay běžným způsobem podle následujících instrukcí: [`Pokyny pro instalaci a spuštení hry`](https://github.com/OpenXRay/xray-16/wiki/%5BCZ%5D-Pokyny-pro-instalaci-a-spu%C5%A1t%C4%9Bn%C3%AD-hry)
 2. Pokud máte cokoliv ve složce `gamedata`, kde máte nainstalovanou hru, vše vymažte (adresář ponechejte, případně vytvořte)
 3. Stáhněte [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip)
-4. Rozbalte archiv a překopírujte obsah do složky `gamedata`
+4. Rozbalte archiv a překopírujte celý obsah do kořenové složky s hrou.
