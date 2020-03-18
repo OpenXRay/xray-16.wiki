@@ -3,13 +3,3 @@
 2. Open `gamedata` folder and remove all it's contents (but not the folder itself)
 3. Download [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip)
 4. Unpack archive contents to `gamedata` folder
-
-### Crashes and how to solve them
-```
-[error] Expression    : <no expression>
-[error] Function      : handler_base 
-[error] File          : f:\xray-16\src\xrCore\xrDebug.cpp
-[error] Line          : 855
-[error] Description   : segmentation fault
-```
-This crash happens on Linux-build of the engine. Solution is not found.
