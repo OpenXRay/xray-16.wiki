@@ -3,8 +3,3 @@
 2. Pokud máte cokoliv ve složce `gamedata`, kde máte nainstalovanou hru, vše vymažte (adresář ponechejte, případně vytvořte)
 3. Stáhněte [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip)
 4. Rozbalte archiv a překopírujte obsah do složky `gamedata`
-
-### Upozornění
-- V současné době funguje pouze R1 a OpenGL renderer. Ostatní zatím nejsou podporovány.
-
-### Pády hry a jak je řešit
