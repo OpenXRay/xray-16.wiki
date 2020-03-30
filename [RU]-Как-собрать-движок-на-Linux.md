@@ -5,11 +5,11 @@
    
 ## Этап 1.
 ### Установка зависимостей для сборки открываем терминал и выполняем.
-* **Для Ubuntu** `sudo apt install git cmake libglew-dev libfreeimage-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libpugixml-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3`
+* **Для Ubuntu** `sudo apt install git cmake make libglew-dev libfreeimage-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libpugixml-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3`
 
-* **Для Fedora** `sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel`
+* **Для Fedora** `sudo dnf install git cmake make glew-devel pcre-devel pcre2 freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel`
 
-* **Для ArchLinux** `sudo pacman -S gcc git cmake libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo`
+* **Для ArchLinux** `sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo`
 
 * затем клонируем репозиторий в любой папке например в домашнюю папку `git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules`
 * далее заходим внутрь локального репозитария и создаем папку для сборки, её название не имеет значения но обязательно на Английском языке рекомендуется `bin` или `build` (далее в примере будит использоваться папка bin)
