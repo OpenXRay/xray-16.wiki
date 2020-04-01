@@ -7,3 +7,9 @@ https://github.com/REGoth-project/REGoth - Gothic 1 and 2 Engine. Uses bgfx rend
 https://github.com/Ziple/kT - A little set of libraries to help developing 3D applications with D3D and OGL.
 
 https://github.com/blueshogun96/KunaiEngine - An open source engine consisting of open source and highly portable code libraries written in C/C++.
+
+https://alain.xyz/blog/comparison-of-modern-graphics-apis - basic functions for DX/OGL/VK
+
+https://github.com/Gocnak/sdk-2013-hammer - Hammer from 2007 brought up to 2013 standards, with added features
+
+https://dev.ds-servers.com/sip/engine/-/tree/branchX/ - stalker like engine. MIT -> AGPLv3
