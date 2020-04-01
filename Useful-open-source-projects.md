@@ -13,3 +13,5 @@ https://alain.xyz/blog/comparison-of-modern-graphics-apis - basic functions for 
 https://github.com/Gocnak/sdk-2013-hammer - Hammer from 2007 brought up to 2013 standards, with added features
 
 https://dev.ds-servers.com/sip/engine/-/tree/branchX/ - stalker like engine. MIT -> AGPLv3
+
+https://github.com/wwwtyro/glsl-atmosphere - Renders sky colors with Rayleigh and Mie scattering.
