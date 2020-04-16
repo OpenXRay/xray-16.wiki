@@ -27,7 +27,7 @@ _Архивы с отладочной информацией именуются 
 
 **Стабильные сборки и релиз-кандидаты можно скачать на странице [Releases](https://github.com/OpenXRay/xray-16/releases).**
 
-_Самые новые сборки можно скачать на [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (используйте их только в случае необходимости)_
+_Самые новые сборки можно скачать на [GitHub Actions](https://github.com/OpenXRay/xray-16/actions) (для скачивания необходимо залогиниться в GitHub) или [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) (иногда сборки недоступны из-за нехватки места)._
 
 ## Установка
 **Удостоверьтесь, что у вас установлена Microsoft Visual C++ 2019 Redistributable** (x86 или x64, смотря какую сборку вы выбрали)
