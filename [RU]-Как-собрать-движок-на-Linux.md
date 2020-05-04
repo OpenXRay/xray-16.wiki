@@ -72,6 +72,7 @@
 * Не рекомендуется исправить в файле CMakeLists.txt но если в репозитории вашего дистрибутива нет GCC 8 то измените строку `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 8.0.0` на свой GCC к примеру `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 7.4.0`если вас gcc 7. Однако возможны проблемы.
 
 **Звук плохо позиционируется**
+
 Нужно принудительно включить HRTF в OpenAL:
 `echo "hrtf = true" >> ~/.alsoftrc`
 Если это не заработало, проверьте, что в системе присутствуют файлы default-44100.mhr и default-48000.mhr (В Ubuntu это пакет libopenal-data)
