@@ -1,6 +1,6 @@
 ## How to build and setup OpenXRay on Linux
 
-Make sure you are using S.T.A.L.K.E.R.: Call Of Pripyat 1.6.02 and your system
+Make sure you are using S.T.A.L.K.E.R.: Call Of Pripyat 1.6.02, your system supports OpenGL 4.1 and
 has the following packages: git, cmake, GLEW, FreeImage, FreeImagePlus,
 Lockfile, OpenAL, TBB, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
 
