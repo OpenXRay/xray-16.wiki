@@ -1,6 +1,6 @@
 ## Jak skompilować oraz skonfigurować OpenXRay na platformie Linux
 
-Upewnij się że korzystasz z S.T.A.L.K.E.R.: Zew Prypeci 1.6.02, Twój system podtrzymywa OpenGL 4.1
+Upewnij się że korzystasz z S.T.A.L.K.E.R.: Zew Prypeci 1.6.02, Twój system wspiera OpenGL 4.1
 oraz posiada następujące pakiety:
 git, cmake, GLEW, FreeImage, FreeImagePlus, Lockfile, OpenAL, TBB, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
 
