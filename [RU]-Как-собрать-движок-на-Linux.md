@@ -1,40 +1,100 @@
 ### Cтатья по сборке движка от 16.08.2019. отредактировано 3.01.2020 
 
 ***
-  На текущий момент поддерживаются только компиляторы GCC8 и GCC9, однако, ниже предусмотрены инструкции по сборке в GCC7.
+  На текущий момент поддерживаются только компиляторы GCC8, GCC9, GCC10, однако, ниже предусмотрены инструкции по сборке в GCC7.
 
   Для работы также необходимо, чтобы ваша система поддерживала OpenGL 4.1.
    
 ## Этап 1.
-### Установка зависимостей для сборки открываем терминал и выполняем.
-* **Для Ubuntu** `sudo apt install git cmake make libglew-dev libfreeimage-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libpugixml-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3`
+### Установка зависимостей и получение исходников.
+#### Для установки всех необходимых пакетов для сборки движка выполните:
+* **Для Debian/Ubuntu** 
+```bash
+sudo apt install git cmake make libglew-dev libfreeimage-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libpugixml-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3 dpkg-dev
+```
 
-* **Для Fedora** `sudo dnf install git cmake make gcc gcc-c++ glew-devel pcre-devel pcre2 freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel`
+* **Для Fedora/CentOS** 
+```bash
+sudo dnf install git cmake make gcc gcc-c++ glew-devel pcre-devel pcre2 freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
+```
 
-* **Для ArchLinux** `sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo`
+* **Для ArchLinux/Manjaro** 
+```bash
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
+```
 
-* затем клонируем репозиторий в любой папке например в домашнюю папку `git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules`
-* далее заходим внутрь локального репозитария и создаем папку для сборки, её название не имеет значения но обязательно на Английском языке рекомендуется `bin` или `build` (далее в примере будит использоваться папка bin)
-в терминале будет проще `cd xray-16 && mkdir bin && cd bin`
-* находясь в папке `xray-16/bin` следует выполнить настройку проекта выполнив `cmake ..` для сборки релиза (скорее всего это ваш выбор) или `cmake .. -DCMAKE_BUILD_TYPE=Debug` для сборки отладочной версии 
-* для непосредственной компиляции выполните `make -jx`  _х обозначает число ядер участвующих в компиляций, например 4 `make -j4`_ .
+#### Для получение исходников выполните:
+```bash
+git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules
+```
+## Этап 2.
+### Настройка проекта
+* перейдите во внутрь локального репозитария и создайте в нём каталог для сборки, название каталога не имеет значения но обязательно на Английском языке рекомендуется `bin` или `build` (далее в примере будит использоваться папка bin)
+в терминале будет проще 
+```bash 
+cd xray-16 && mkdir bin && cd bin
+```
+ находясь в каталоге ```bash xray-16/bin``` настройте проект выполнив:
+* **Для Debian/Ubuntu** 
+```bash 
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_BINDIR=/usr/games
+``` 
+
+* **Для Fedora/CentOS** 
+```bash 
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+```
+
+* **Для ArchLinux/Manjaro** 
+```bash 
+cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
+```
+-----
+**DCMAKE_BUILD_TYPE** - Тип сборки может быть:
+* `Debug` - Отладка 
+* `Mixed` - Смешанная 
+* `RelWithDebInfo` - Релиз с отладочными символами 
+* `Release` - Релиз значение по умолчанию (скорее всего это ваш выбор)
+
+**DCMAKE_INSTALL_PREFIX** - Каталог установки рекомендуется `/usr`. 
+
+! За более подробной информацией обратитесь к документации вашего дистрибутива.
+
+**DCMAKE_INSTALL_LIBDIR** - Каталог расположения библиотек определяется автоматически при необходимости можно назначить `lib` или `lib64`. 
+
+! За более подробной информацией обратитесь к документации вашего дистрибутива.
+
+**DCMAKE_INSTALL_BINDIR** - Каталог расположения исполняемого файла 
+* Для Ubuntu рекомендуется `/usr/games`
+* Для Gentoo рекомендуется `/usr/games/bin`
+* Так же допустимо значение по умолчанию
+
+! За более подробной информацией обратитесь к документации вашего дистрибутива.
+
+### Компиляция
+* для непосредственной компиляции выполните `make -jx` _х обозначает число ядер участвующих в компиляций, например 4 `make -j4`_ .
 
 если у вас все завершилось без ошибок то можно продолжать !
 
-## Этап 2
-### Установка и запуск
+## Этап 3
+### Установка
 
-На данный момент имеется возможность собрать deb пакет для Ubuntu используя утилиту сheckinstall или make, если вы являетесь пользователем Ubuntu то рекомендуем собрать deb пакет.
+**Debian/Ubuntu** На данный момент имеется возможность собрать deb пакет для Debian/Ubuntu используя утилиту сheckinstall или make, если вы являетесь пользователем Ubuntu то рекомендуем собрать deb пакет.
 
 * **сборка deb пакет при помощи make** в папке `xray-16/bin` выполнить команду `make package` и установите его командой `sudo dpkg -i openxray_1.6.02_amd64.deb`
 
 * **собрать deb пакет при помощи сheckinstall** в папке `xray-16/bin` выполнить команду `sudo сheckinstall -D` и ответить на несколько вопросов. В итоге собирается deb пакет который можно установить при помощи `dpkg -i *.deb`
 
-* Готовый пакет для **ArchLinux** есть в AUR ищите его по имени `openxray` 
+**ArchLinux/Manjaro** 
+* В каталоге `xray-16/ArchLinux/` находится готовый `PKGBUILD` для сборки пакета перейдите в `xray-16/ArchLinux/` и выполните `makepkg` после сборки пакет можно установить `sudo pacman -U openxray-dev...x86_64.pkg.tar.xz`
+
+В AUR имеется готовый пакет ищите его по имени 
+* `openxray` - Текущий стабильный релиз
+* `openxray-git` - Не стабильная версия в разработке 
+
+**Прочие дистрибутивы**
 
 * Если у вас нет возможности собрать пакет для вашего дистрибутива то можно выполнить `sudo make install` для установки в корень системы. Для удаления в каталоге сборки необходимо выполнить `sudo make uninstall`.
-
-**Внимание!!!** при таком способе установке рекомендуется производить первый запуск из терминала введя команду `xr_3da` если будет выдано сообщение вида `bash: xr_3da: команда не найдена` скопируйте или переместите файл xr_3da из /usr/games/ в /usr/bin/ для копирования `sudo cp /usr/games/xr_3da /usr/bin/xr_3da` для перемещения `sudo mv /usr/games/xr_3da /usr/bin/xr_3da`
 
 ### Игровые ресурсы
 
@@ -46,20 +106,30 @@
 * Теперь игру можно запустить выбрав пункт `S.T.A.L.K.E.R.: Call of Pripyat (OpenXRay)` из меню приложений или выполнив в терминале `xr_3da`
 
 ## Портативная установка
-Данный вариант является устаревшим
-* В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.CoP`, в каталоге сборки `xray-16/bin` в терминале выполните команду `make DESTDIR=~/S.T.A.L.K.E.R.CoP install`, в каталоге `~/S.T.A.L.K.E.R.CoP` будет создана папка `usr`. Содержимое `~/S.T.A.L.K.E.R.CoP/usr/games` и `~/S.T.A.L.K.E.R.CoP/usr/lib` переместить в `~/S.T.A.L.K.E.R.CoP/usr`, из `~/S.T.A.L.K.E.R.CoP/usr/share/openxray` скопируйте каталог `gamedata` и файл `fsgame.ltx` в `~/S.T.A.L.K.E.R.CoP` каталог `share` находящийся в `~/S.T.A.L.K.E.R.CoP/usr` теперь можно удалить, из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/usr`, теперь каталог `usr` можно переименовать в `bin`, в `~/S.T.A.L.K.E.R.CoP/` поместите игровые ресурсы `levels, localization, mp, patches, resources`. 
+Если вы не имеете возможности создать пакет для своей системы и(или) не хотите устанавливать движок в свою систему то можете воспользоватся данным способом.
+
+* В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.CoP`
+* Выполните **Этап 1** и **Этап 2** этого руководства (на Этапе 2 можно особо не настраивать проект выполнив `cmake .. -DCMAKE_BUILD_TYPE=Release`).
+* После компиляции скопируйте содержимое каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R.CoP/bin/`
+* Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R.CoP/`
+* Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
+* В `~/S.T.A.L.K.E.R.CoP/` поместите игровые ресурсы `levels, localization, mp, patches, resources`. 
 Должно получиться примерно так:
 ![S.T.A.L.K.E.R.CoP](https://i89.fastpic.ru/big/2019/0831/87/2ff0a5afec0df4bf8f02f30df8e7ce87.png)
 ![bin](https://i89.fastpic.ru/big/2019/0831/37/049f06ae69129020ac90e8d4835b5937.png)
-Для запуска откройте терминал перейдите в каталог `~/S.T.A.L.K.E.R.CoP/bin` и выполните команду `./xr_3da.sh -fsltx /home/Имя пользователя/S.T.A.L.K.E.R.CoP/fsgame.ltx`
+Для запуска откройте терминал перейдите в каталог `~/S.T.A.L.K.E.R.CoP/bin` и выполните команду 
+```bash
+./xr_3da.sh -fsltx /home/Имя пользователя/S.T.A.L.K.E.R.CoP/fsgame.ltx
+```
+
+**!!! На данный момент путь к fsgame.ltx должен быть абсолютным начиная от корня системы**
 
 # Известные баги и ошибки. 
-1.  При выходе из игры процесс может зависнуть
+1.  При выходе из игры процесс может зависнуть (по состоянию на май 2020 данная проблема наблюдается при сборке с использованием gcc9 )
 2.  Сохранения и логи не поддерживают UTF-8
-3.  Во время дождя присутствуют графические артефакты
-4.  На видеокартах AMD замечены баги с включенным SSAO, поэтому рекомендуется его полностью отключить. 
-5.  Не создаются превью для сохранения 
-6.  При первом запуске могут сбиться настройки разрешения экрана в вашем DE
+3.  На видеокартах AMD замечены баги с включенным SSAO, поэтому рекомендуется его полностью отключить. 
+4.  Не создаются превью для сохранения 
+5.  При первом запуске могут сбиться настройки разрешения экрана в вашем DE
 
 **У меня низкий FPS**
 
@@ -70,6 +140,7 @@
 * Качество теневых карт. Этой опции также не было в оригинальном движке, значения были «захардкодены» и единственным методом смены были ключи запуска, однако даже через ключ запуска максимальным значением было 4096, в то время как у нас максимум – 16384.
 
 **Не могу собрать ошибка версии GCC**
+
 * Некоторые пользователи сталкиваются с проблемой не совместимости версии GCC поскольку в ряде дистрибутивов по умолчанию предоставляется GCC версии 7, для сборки рекомендуется использовать GCC версии 8 и выше для решения этой проблем вы можете установить GCC 8 штатными средствами вашего дистрибутива и на этапе конфигурации выполнить `cmake -DCMAKE_C_COMPILER=gcc-8 -DCMAKE_CXX_COMPILER=g++-8 -DCMAKE_BUILD_TYPE=Debug -w ..`
 * Не рекомендуется исправить в файле CMakeLists.txt но если в репозитории вашего дистрибутива нет GCC 8 то измените строку `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 8.0.0` на свой GCC к примеру `CMAKE_CXX_COMPILER_VERSION VERSION_LESS 7.4.0`если вас gcc 7. Однако возможны проблемы.
 
@@ -79,9 +150,3 @@
 `echo "hrtf = true" >> ~/.alsoftrc`
 Если это не заработало, проверьте, что в системе присутствуют файлы default-44100.mhr и default-48000.mhr (В Ubuntu это пакет libopenal-data)
 Если и после этого не заработало, запускайте игру с переменными `ALSOFT_LOGLEVEL=3 ALSOFT_LOGFILE=/tmp/openallog.txt ./xr_3da` и анализируйте лог на предмет HRTF.
-
-
-
-
-
-
