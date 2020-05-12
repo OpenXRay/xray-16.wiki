@@ -40,7 +40,7 @@ sudo dnf install git cmake make gcc gcc-c++ glew-devel pcre-devel pcre2 freeimag
 sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 
-#### Для получение исходников выполните:
+#### Для получения исходников выполните:
 ```bash
 git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules
 ```
