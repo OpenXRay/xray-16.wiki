@@ -10,6 +10,7 @@
 * Установка
 * Сборка пакета для Debian/Ubuntu
 * Сборка пакета для ArchLinux/Manjaro
+* Пользовательские репозитории
 * Игровые ресурсы
 * Портативная установка
 
@@ -107,9 +108,40 @@ cmake .. -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr
 **ArchLinux/Manjaro** 
 * В каталоге `xray-16/ArchLinux/` находится готовый `PKGBUILD` для сборки пакета перейдите в `xray-16/ArchLinux/` и выполните `makepkg` после сборки пакет можно установить `sudo pacman -U openxray-dev...x86_64.pkg.tar.xz`
 
-В AUR имеется готовый пакет ищите его по имени 
-* `openxray` - Текущий стабильный релиз
-* `openxray-git` - Не стабильная версия в разработке 
+### Пользовательские репозитории
+
+Репозитории сообщества созданные пользователями
+
+**Ubuntu 18.04**
+
+[Launchpad.net](https://launchpad.net/~eagleivg/+archive/ubuntu/openxray)
+
+добавить репозиторий и установить
+```bash
+sudo add-apt-repository ppa:eagleivg/openxray
+sudo apt-get update
+```
+**ArchLinux/Manjaro**
+
+В AUR имеется готовые пакеты
+* [openxray](https://aur.archlinux.org/packages/openxray/) - Текущий стабильный релиз
+* [openxray-git](https://aur.archlinux.org/packages/openxray-git/) - Не стабильная версия в разработке 
+
+**OpenSUSE**
+
+[Build.opensuse.org](https://build.opensuse.org/package/show/games/openxray)
+
+Установить в один клик[OpenSUSE Install](https://software.opensuse.org/package/openxray?search_term=openxray) или добавить репозиторий и установить
+```bash
+sudo zypper ar obs://games games
+sudo zypper ref
+sudo zypper in openxray
+```
+
+**Gentoo**
+
+ Portage
+[Ebuild](https://github.com/nightloli/NightLoliRepo/blob/master/games-fps/openxrayx16/openxrayx16-9999.ebuild)
 
 ### Игровые ресурсы
 
