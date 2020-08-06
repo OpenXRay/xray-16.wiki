@@ -12,6 +12,7 @@ You will definitely need to install the following items that are available for i
 * Windows Universal CRT SDK
 * Windows 8.1 SDK (or newer)
 * C++/CLI support
+* Visual C++ MFC
 * NuGet package manager
 
 You will need following [extension](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) to save files in Visual Studio with encoding UTF-8 without BOM.
