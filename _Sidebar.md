@@ -1,6 +1,6 @@
 [Home](https://github.com/OpenXRay/xray-16/wiki)
 
-* [[EN] English](https://github.com/OpenXRay/xray-16/wiki/Main)
+* [[EN] English](https://github.com/OpenXRay/xray-16/wiki/Home)
 * [[RU] Русский](https://github.com/OpenXRay/xray-16/wiki/Главная)
 * [[PL] Polski](https://github.com/OpenXRay/xray-16/wiki/Strona-główna)
 * [[CZ] Český](https://github.com/OpenXRay/xray-16/wiki/Hlavní-stránka)
