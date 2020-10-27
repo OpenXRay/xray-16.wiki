@@ -60,16 +60,16 @@ Linux port status:
     - [x] Lock
     - [x] Event
     - [x] Trivial Threads API
-  - [ ] LZO Wrapper
-  - [ ] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
+  - [x] LZO Wrapper
+  - [x] PPMd (done, except custom locks. Probably can be ported to xrCore/Threading/Lock)
   - [x] xrXMLParser (Should be easy enough)
 - [x] xrEngine (see [src/xrEngine/CMakeLists.txt](https://github.com/Kaffeine/xray-16/blob/linux/src/xrEngine/CMakeLists.txt) for per-file build status)
   - [x] SDL backend for Input system
   - [x] SDL backend for Window system
 - [x] xr_3da (Actual executable file)
-- [ ] xrRender
+- [x] xrRender
   - [x] Implement OpenGL backend
-  - [ ] Replace D3dUtils by glm (https://glm.g-truc.net)
+  - [x] Replace D3dUtils by glm (https://glm.g-truc.net)
 - [x] xrAICore
 - [x] xrCDB
 - [x] xrGame
