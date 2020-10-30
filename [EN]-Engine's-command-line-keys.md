@@ -77,6 +77,7 @@
 |-list_thm|Lists THM files and LTX descriptions in the log|
 |-game_designer|Works on R1-R2 only|
 |-lack_of_shaders|Don't crash if some shaders are missing|
+|-no_gl_context||
 |-no_staging||
 |-nodf24||
 |-r4xx|Emulates ATI-R4XX series GPU|
