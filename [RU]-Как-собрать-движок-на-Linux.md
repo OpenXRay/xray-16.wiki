@@ -156,7 +156,7 @@ sudo zypper in openxray
 
 `mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Clear Sky`
 
-Если у вас есть цифровая копия игры в Steam то ресурсы можно скопировать из `/home/chip/.local/share/Steam/steamapps/common/Stalker...` (Каталог установки игр Steam в Linux по умолчанию).
+Если у вас есть цифровая копия игры в Steam то ресурсы можно скопировать из `~/.local/share/Steam/steamapps/common/Stalker...` (Каталог установки игр Steam в Linux по умолчанию).
 
 Если у вас есть физическая копия игры или копия из GoG то её можно распаковать воспользовавшись консольной утилитой `innoextract` скорее всего она имеется в репозитории вашего дистрибутива и её можно установить: 
 
