@@ -100,6 +100,9 @@ You may have issues if you're installing to a path that has spaces, so we
 recommend you to install it to `c:\cop` (it's usually `~/.wine/drive_c/cop` in
 linux).
 
+If you are using GOG version then you should rename the `Localization` directory
+to `localization`, otherwise you will face the issue #684.
+
 If you are using Russian version, you need to install patch 1.6.02. You can
 download it from
 [the official page](http://cop.stalker-game.ru/?page=patches#2).
