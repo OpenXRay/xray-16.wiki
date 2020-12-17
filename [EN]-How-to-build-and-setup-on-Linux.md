@@ -101,7 +101,7 @@ recommend you to install it to `c:\cop` (it's usually `~/.wine/drive_c/cop` in
 linux).
 
 If you are using GOG version then you should rename the `Localization` directory
-to `localization`, otherwise you will face the issue #684.
+to `localization`, otherwise you will face the issue [#684](https://github.com/OpenXRay/xray-16/issues/684).
 
 If you are using Russian version, you need to install patch 1.6.02. You can
 download it from
