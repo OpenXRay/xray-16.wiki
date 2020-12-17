@@ -14,6 +14,12 @@ In case you are **Fedora** user:
 sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
 ```
 
+For **Arch Linux**:
+
+```bash
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
+```
+
 Then clone the repository with its submodules:
 ```bash
 git clone https://github.com/OpenXRay/xray-16.git --recursive
