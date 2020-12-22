@@ -19,3 +19,6 @@ _Самые новые сборки можно скачать через [GitHub
 2. Удалите папку `gamedata`.
 3. Скачайте архив [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip).
 4. Распакуйте содержимое архива в папку с игрой.
+
+|English|Russian||
+|---|---|---|
