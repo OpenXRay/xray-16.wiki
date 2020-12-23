@@ -1,8 +1,9 @@
 ## Скачать
-|[December 2020 Preview](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)|||
+|December 2020 Preview|||
 |---|---|---|
 |Release версия для игроков:|[Windows 64-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
 |Mixed версия для мододелов:|[Windows 64-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Другие версии|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
 ##### Предыдущие версии можно скачать на странице [Releases](https://github.com/OpenXRay/xray-16/releases).
 _Самые новые сборки можно скачать через [GitHub Actions](https://github.com/OpenXRay/xray-16/actions) (для скачивания необходимо авторизоваться в GitHub) или [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) (авторизация не нужна, но иногда сборки могут быть недоступны)._
