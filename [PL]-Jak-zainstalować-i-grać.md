@@ -1,12 +1,12 @@
 ## Pobieranie
 |December 2020 Preview|||
 |---|---|---|
-|Release wersja dla graczy:|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
-|Mixed wersja dla modderów:|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
-|Inne wersji|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
+|Wersja Кelease (dla graczy):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Wersja Ьixed (dla modderów):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Inne wersje|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
-##### Poprzedni wersji są zawarte w zakładce [Releases](https://github.com/OpenXRay/xray-16/releases).
-_Możesz pobrać najnowszą wersji na [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) lub [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (ostatni potrzebuje autoryzację)_
+##### Poprzednie wersje są zawarte w zakładce [Releases](https://github.com/OpenXRay/xray-16/releases).
+_Możesz pobrać najnowszą wersję na [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) lub [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (ostatni potrzebuje autoryzacji)_
 
 ## Instalacja na Zew Prypeci
 1. Pobierz archiwum, które chcesz.
