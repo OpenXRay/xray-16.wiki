@@ -20,6 +20,12 @@ For **Arch Linux**:
 sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal intel-tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 
+For **Gentoo**:
+
+```bash
+sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses libpcre2 libpcre glew libsdl2 media-libs/openal tbb crypto++ liblockfile freeimage libogg libtheora libvorbis lzo lzop
+```
+
 Then clone the repository with its submodules:
 ```bash
 git clone https://github.com/OpenXRay/xray-16.git --recursive
