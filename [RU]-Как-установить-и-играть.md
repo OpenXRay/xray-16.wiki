@@ -6,7 +6,7 @@
 |Другие версии|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
 ##### Предыдущие версии можно скачать на странице [Releases](https://github.com/OpenXRay/xray-16/releases).
-_Самые новые сборки можно скачать через [GitHub Actions](https://github.com/OpenXRay/xray-16/actions) (для скачивания необходимо авторизоваться в GitHub) или [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) (авторизация не нужна, но иногда сборки могут быть недоступны)._
+_Самые новые сборки можно скачать через [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) или [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (для последнего нужна авторизация)_
 
 ## Установить на Зов Припяти
 1. Скачайте желанный архив.
