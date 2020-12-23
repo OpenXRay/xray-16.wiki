@@ -15,7 +15,7 @@ _Możesz pobrać najnowszą wersji na [AppVeyor](https://ci.appveyor.com/project
 4. Uruchom grę za pomocą oryginalnego programu uruchamiającego `Stalker-COP.exe`
    * Jeśli masz problemy z OpenAL, zainstaluj go przy pomocy `oalinst.exe`
 
-## Instalacja na Czyste niebo
+## Instalacja na Czyste Niebo
 1. Zainstaluj OpenXRay, korzystając z instrukcji dla Zewu Prypeci wyżej.
 2. Usuń folder `gamedata`.
 3. Pobierz [gamedata.zip](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip).
