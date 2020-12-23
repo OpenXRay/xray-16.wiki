@@ -6,7 +6,6 @@ Welcome to the OpenXRay wiki: your source for X-Ray Engine documentation.
 
 ### Gaming
 * [Install and play](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-install-and-play)
-* [Clear Sky with OpenXRay](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-launch-Clear-Sky-on-OpenXRay) 
 
 ### Development
 It is highly recommended to read coding conventions before contributing. This allows to avoid a big amount of edits during PR review.
