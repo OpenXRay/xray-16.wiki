@@ -1,37 +1,22 @@
-## Please, carefully read the text about build naming system:
-
-## Build naming system
-Engine archives are packed using special system used to determine purpose and the architecture of the build
-
-There are six configurations: Dx86, Dx64, Mx86, Mx64, Rx86, Rx64;
-
-They are named using **Y**x**ZZ** template, where
-* **Y** – letter that denotes the configuration;
-* **ZZ** – two numbers denoting architectute.
-
-There are three configurations:
-
-* _D – Debug; Special debugging build intended for engine developers only._
-* M – Mixed; Game debugging build intended for modmakers. _(includes advanced capabilities for debugging the game process)_
-* **R – Release; Game release build intended for players.** _(most likely, this is what you need)_
-
-And two architectures:
-* x86 – 32-bit build
-* x64 – 64-bit build
-
-**Standard game archives are named as `OpenXRay.YxZZ.7z` and intended for players** _(Most likely, this is what you need)_
-
-_Archives with debug symbols are named as `Symbols.YxZZ.7z` (needed only for developers)_
-
 ## Download
-**Stable releases and release candidates are contained on [Releases](https://github.com/OpenXRay/xray-16/releases) page.**
+|December 2020 Preview|||
+|---|---|---|
+|Version for players (Release):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Version for modders (Mixed):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Other versions|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
-_You can get the lastest build from the latest commit on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16). (use them only if necessary)_
+##### Previous releases can be downloaded on the [Releases](https://github.com/OpenXRay/xray-16/releases) page.
+_You can get the latest builds on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) or [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (the latter requires authorization)_
 
-## Installation
-**Make sure that you have Microsoft Visual C++ 2019 Redistributable installed** (x86 or x64 depending on what build you have selected)
+## Installation on Call of Pripyat
 1. Download archive that you want
-1. Delete your original `bin` folder (backup before deleting it)
-1. Extract the archive to game root folder
-1. Launch the game using original launcher `Stalker-COP.exe`
+2. Rename original `bin` folder to some other name. (for example, `bin_backup`)
+3. Extract the archive to game root folder
+4. Launch the game using original launcher `Stalker-COP.exe`
    * If you have problems with OpenAL install it using `oalinst.exe`
+
+## Installation on Clear Sky
+1. Install OpenXRay as usual, according to the instruction for Call of Pripyat above.
+2. Remove `gamedata` folder.
+3. Download [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip).
+4. Unpack archive contents to the game folder.
