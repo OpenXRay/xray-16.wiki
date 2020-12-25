@@ -18,5 +18,5 @@ _You can get the latest builds on [AppVeyor](https://ci.appveyor.com/project/Ope
 ## Installation on Clear Sky
 1. Install OpenXRay as usual, according to the instruction for Call of Pripyat above.
 2. Remove `gamedata` folder.
-3. Download [`gamedata.zip`](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip).
+3. Download [gamedata.zip](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip).
 4. Unpack archive contents to the game folder.
