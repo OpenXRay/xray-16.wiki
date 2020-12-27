@@ -186,6 +186,15 @@ _ключ --gog необходим для распаковки инсталят�
 
 **Внимание!!!** имена каталогов `levels, localization, mp, patches, resources` и файлы в них должны находиться в нижнем регистре то есть маленькими буквами актуально для копии игры из GOG.
 
+* Если по каким либо причинам Вы не хотите занимать дополнительное место в домашнем каталоге но уже имеете установленную игру в Windows или Steam то можете создать символические ссылки на каталоги с ресурсами `levels, localization, mp, patches, resources` Ниже приведён пример создание символических ссылок S.T.A.L.K.E.R. Зов Припяти установленного в Steam:
+
+```mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat
+ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/levels ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/levels
+ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/localization ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/localization
+ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/mp ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/mp
+ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/patches ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/patches
+ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/resources ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/resources```
+
 * Теперь игру можно запустить выбрав пункт `S.T.A.L.K.E.R.: Call of Pripyat (OpenXRay)` или `S.T.A.L.K.E.R.: - Clear Sky (OpenXRay)` из меню приложений или выполнив в терминале `xr_3da` для запуска S.T.A.L.K.E.R. Зов Припяти или `xr_3da -cs` для запуска S.T.A.L.K.E.R. - Чистое Небо
 
 **Внимание!!!** работы по поддержке S.T.A.L.K.E.R. - Чистое Небо не завершены. Возможны баги и ошибки.
