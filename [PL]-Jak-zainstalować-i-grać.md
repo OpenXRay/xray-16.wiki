@@ -2,7 +2,7 @@
 |December 2020 Preview|||
 |---|---|---|
 |Wersja Release (dla graczy):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
-|Wersja Mixed (dla modderów):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Wersja Mixed (dla modderów):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx86.7z)|
 |Inne wersje|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
 ##### Poprzednie wersje są zawarte w zakładce [Releases](https://github.com/OpenXRay/xray-16/releases).
