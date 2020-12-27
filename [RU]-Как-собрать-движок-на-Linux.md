@@ -188,7 +188,8 @@ _ключ --gog необходим для распаковки инсталят�
 
 * Если по каким либо причинам Вы не хотите занимать дополнительное место в домашнем каталоге но уже имеете установленную игру в Windows или Steam то можете создать символические ссылки на каталоги с ресурсами `levels, localization, mp, patches, resources` Ниже приведён пример создание символических ссылок S.T.A.L.K.E.R. Зов Припяти установленного в Steam:
 
-```mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat
+```
+mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat
 ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/levels ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/levels
 ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/localization ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/localization
 ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/mp ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/mp
