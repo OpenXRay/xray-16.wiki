@@ -193,7 +193,8 @@ ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/levels ~/.lo
 ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/localization ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/localization
 ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/mp ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/mp
 ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/patches ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/patches
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/resources ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/resources```
+ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/resources ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/resources
+```
 
 * Теперь игру можно запустить выбрав пункт `S.T.A.L.K.E.R.: Call of Pripyat (OpenXRay)` или `S.T.A.L.K.E.R.: - Clear Sky (OpenXRay)` из меню приложений или выполнив в терминале `xr_3da` для запуска S.T.A.L.K.E.R. Зов Припяти или `xr_3da -cs` для запуска S.T.A.L.K.E.R. - Чистое Небо
 
