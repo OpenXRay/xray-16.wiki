@@ -50,10 +50,13 @@ To enable debugging:
 ```bash
 cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo
 ```
-*Note that `-DCMAKE_BUILD_TYPE=Debug` used to be supported,*
-*but is no longer supported*
+Or 
+```bash
+cmake .. -DCMAKE_BUILD_TYPE=Debug
+```
 
-To use clang:
+~~To use clang:~~
+Clang is not supported, but feel free to try it:
 ```bash
 CC=clang CXX=clang++ cmake ..
 ```
