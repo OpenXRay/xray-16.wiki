@@ -88,11 +88,11 @@ make package
 sudo dpkg -i openxray_1.6.02_amd64.deb
 ```
 
-Before running, put game resources in ~/.local/share/GSC/SCOP/,
+Before running, put game resources in ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/,
 e.g. via `steamcmd`:
 ```bash
 steamcmd "+@sSteamCmdForcePlatformType windows" +login <your_steam_username> \
-    +force_install_dir ~/.local/share/GSC/SCOP/ +app_update 41700 +quit
+    +force_install_dir ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/ +app_update 41700 +quit
 ```
 Start the game by running this command:
 ```bash
@@ -109,7 +109,7 @@ DEBUGGER="gdb --ex=r --args" xr_3da
 
 ## Notes
 
-If you have a S.T.A.L.K.E.R: Call Pripyat windows installer, e.g. if you have a
+If you have a S.T.A.L.K.E.R.: Call Pripyat windows installer, e.g. if you have a
 CD or the GOG version, you can run `wine setup.exe` to start the installation.
 You may have issues if you're installing to a path that has spaces, so we
 recommend you to install it to `c:\cop` (it's usually `~/.wine/drive_c/cop` in
@@ -123,5 +123,5 @@ download it from
 [the official page](http://cop.stalker-game.ru/?page=patches#2).
 
 If you're using *Steam*, you can find the resources in
-`{STEAM_DIR}/steamapps/common/STALKER Call of Pripyat`
+`{STEAM_DIR}/steamapps/common/Stalker - Call of Pripyat`
 (if you did not manually install it in different directory).
