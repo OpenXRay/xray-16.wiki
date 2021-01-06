@@ -3,8 +3,6 @@ Most recent changes are listed first.
 BE AWARE! This is outdated changes list! If you can help with filling this page, please participate.
 
 ## New/changed features
-* [`ca1b93b`](https://github.com/OpenXRay/xray-16/commit/ca1b93bf06a763f29f57647eb7628c2ab9a1daca)
-  ShoC style texture description reading
 * [`2a91825`](https://github.com/OpenXRay/xray-16/commit/2a91825eeb30b3cf8af6b91201a25bd4a90cd01e)
   HQ Geometry by Shoker
 * [`8ed36ae`](https://github.com/OpenXRay/xray-16/commit/8ed36ae2afe8b9113c9cf9ae1cd1057b149afb4f)
@@ -42,8 +40,6 @@ Some technical changes that may be interesting.
   Engine doesn't scan directories with `.xrignore` file
 * [`3964dce`](https://github.com/OpenXRay/xray-16/commit/3964dcec4e98ca13a834100fb36a764d389af6f1)
   Switched to GSC GameSpy server (`gamegsc.com`)
-* [`ac222fe`](https://github.com/OpenXRay/xray-16/commit/ac222fe06406bf84757743e8bc0177cb504c00fe)
-  When running the game in windowed mode, game window appears at the center of screen by default
 * [`12cebe5`](https://github.com/OpenXRay/xray-16/commit/12cebe51eb286a2e934df9c527a5ec70de9890eb)
   When running the game in windowed mode, in-game cursor position matches desktop cursor position
 
@@ -170,5 +166,3 @@ These bugs could lead to crashes, memory leaks or some other pure technical issu
   Plugins use `xrCore` instead of deleted `xrCoreStatic`
 * [`cdd6c53`](https://github.com/OpenXRay/xray-16/commit/cdd6c53d7530b48f9222415409c9f0c352267de4)
   `xrCPU_Pipe` merged into `xrCore`
-* [`32a7801`](https://github.com/OpenXRay/xray-16/commit/32a7801c4a7662c12af0a0ae403dfbd6199265cc)
-  Common level compiler UI moved to `xrLCUtil` dynamic library
