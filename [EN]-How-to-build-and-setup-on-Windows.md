@@ -4,7 +4,7 @@
 
 Currently, the only compiler supported is MSVC of Visual Studio. (that means, you should use Visual Studio .sln solution to build for Windows. We have CMake, but it is only configured for Linux)
 
-If you don't have Visual Studio yet, you can [download](https://visualstudio.microsoft.com) and install Visual Studio 2017 Community Edition - it's absolutely free for open source projects.
+If you don't have Visual Studio yet, you can [download](https://visualstudio.microsoft.com) and install Visual Studio 2019 Community Edition - it's absolutely free for open source projects.
 
 You will definitely need to install the following items that are available for installation in Visual Studio installer:
 
