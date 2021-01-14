@@ -2,7 +2,7 @@
 
 ## Build:
 
-Currently, the only compiler supported is MSVC.
+Currently, the only compiler supported is MSVC of Visual Studio. (that means, you should use Visual Studio .sln solution to build for Windows. We have CMake, but it is only configured for Linux)
 
 If you don't have Visual Studio yet, you can [download](https://visualstudio.microsoft.com) and install Visual Studio 2017 Community Edition - it's absolutely free for open source projects.
 
@@ -30,8 +30,9 @@ All required libraries are already in repository as plain files or as submodules
     - You can just push `Open in Desktop` if you are using Github Desktop.
     - Then type this command in the Git console `git submodule update --init --recursive`
     - If this command fails for any reason, use `git submodule sync` and then retry the above command.
-
 - Now you can build the engine!
+  - Just open `src/engine.sln` in Visual Studio.
+  - Then press `Build -> Build Solution`, or build only `xr_3da` project if you don't need utils. (level compilers, etc.)
 
 ## Debug/Run from Visual Studio:
 
