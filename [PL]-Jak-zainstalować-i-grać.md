@@ -10,7 +10,7 @@ _Możesz pobrać najnowszą wersję na [AppVeyor](https://ci.appveyor.com/projec
 
 ## Instalacja na Zew Prypeci
 1. Pobierz archiwum, które chcesz.
-2. Zmienij nazwę originalnego folderu `bin` (na przyklad, `bin_backup`)
+2. Zmienij nazwę originalnego folderu `bin`. (na przyklad, `bin_backup`)
 3. Wyodrębnij archiwum do folderu głównego gry.
 4. Uruchom grę za pomocą oryginalnego programu uruchamiającego `Stalker-COP.exe`
    * Jeśli masz problemy z OpenAL, zainstaluj go przy pomocy `oalinst.exe`
