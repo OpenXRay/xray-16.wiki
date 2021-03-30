@@ -77,7 +77,7 @@
 |-list_thm|Tworzy listę plików THM i ich opis LTX w logu|
 |-game_designer|Działa tylko na R1-R2|
 |-lack_of_shaders|Wyłącza crash gry podczas brakujących shaderów|
-|-no_staging||
+|-no_staging|Nie dubluje tekstur w pamięci RAM|
 |-nodf24||
 |-r4xx|Emuluje GPU z serii ATI-R4XX |
 |-nonvs|Wyłącza NVidia stencil|
