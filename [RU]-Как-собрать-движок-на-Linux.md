@@ -281,6 +281,48 @@ FATAL ERROR
 4.  Не создаются превью для сохранения 
 5.  При первом запуске могут сбиться настройки разрешения экрана в вашем DE
 
+**Вылет при приближении к персонажу в начале игры**
+
+Подобный вылет в большинстве случаев сопровождается подобным сообщением в логе игры
+```
+[error] Expression  : !m_error_code
+[error] Function    : ~raii_guard
+[error] File        : /.../.../xray-16/src/xrSCRIPTENGINE/script_engine.cpp
+[error] Line        : 569
+[error] Description : ...R. -Call of Pripyat\gamedata\scripts\sound_theme.script:225: bad argument #1 to 'gsub' (string expected, got nil)
+```
+Данная проблема выявлена только на копиях игры из GOG.
+Для её решения Вам необходимо: 
+1) Перейти в каталог с ресурсами по умолчанию это `~/.local/share/GSC Game World/S.T.A.L.K.E.R. - ...`
+2) Убедится в том что имя каталога каталог localization находится в нижнем регистре (То есть маленькими буквами).
+_Правильное имя каталога localization_ 
+_Не правильное имя каталога Localization_
+3) В каталоге localization должны находится архивы с желаемой локализацией игры все остальные файлы и каталоги должны быть удалены.
+Ниже приведён список локализации для всех поддерживаемых языков.
+* English `base_sounds.db xefis_movies.db xenglish.db`
+* French `base_sounds.db xefis_movies.db xfrench.db`
+* German `base_sounds.db xger_movies.db xgerman.db`
+* Italian `base_sounds.db xefis_movies.db xitalian.db`
+* Spanish `base_sounds.db xefis_movies.db xspanish.db`
+* Russian `base_sounds.db xefis_movies.db xrussian.db`
+* Polish `base_sounds.db xpolish_texts.db xrus_sounds.db xxpolish_sounds.db`
+Выше перечисленные файлы находятся в подкаталогах localization/En localization/Fr localization/Ge...
+
+**Как переключить язык игры**
+
+Данная проблема выявлена только на копиях игры из GOG.
+Для её решения перейдите в каталог `~/.local/share/GSC Game World/S.T.A.L.K.E.R. - ...`
+В каталоге localization должны находится архивы с желаемой локализацией игры все остальные файлы и каталоги должны быть удалены.
+Ниже приведён список локализации для всех поддерживаемых языков.
+* English `base_sounds.db xefis_movies.db xenglish.db`
+* French `base_sounds.db xefis_movies.db xfrench.db`
+* German `base_sounds.db xger_movies.db xgerman.db`
+* Italian `base_sounds.db xefis_movies.db xitalian.db`
+* Spanish `base_sounds.db xefis_movies.db xspanish.db`
+* Russian `base_sounds.db xefis_movies.db xrussian.db`
+* Polish `base_sounds.db xpolish_texts.db xrus_sounds.db xxpolish_sounds.db`
+Выше перечисленные файлы находятся в подкаталогах localization/En localization/Fr localization/Ge...
+
 **У меня низкий FPS**
 
 Ограничения некоторых расширенных настроек графики существенно увеличены, по сравнению с оригинальной игрой. Следует быть осторожным со следующими настройками графики:
