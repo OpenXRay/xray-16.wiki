@@ -306,7 +306,8 @@ _Не правильное имя каталога Localization_
 * Polish `base_sounds.db xpolish_texts.db xrus_sounds.db xxpolish_sounds.db`
 * Russian `base_sounds.db xefis_movies.db xrussian.db`
 * Spanish `base_sounds.db xefis_movies.db xspanish.db`
-Выше перечисленные файлы находятся в подкаталогах localization/En localization/Fr localization/Ge...
+Выше перечисленные файлы находятся в подкаталогах `localization/En` `localization/Fr` `localization/Ge` ...
+
 Также в файле настроек `~/.local/share/GSC Game World/S.T.A.L.K.E.R. - .../user.ltx`
 следует удалить параметр `g_language` или задать значение выбранной локализации примеры ниже:
 ```
@@ -332,7 +333,8 @@ g_language spa
 * Polish `base_sounds.db xpolish_texts.db xrus_sounds.db xxpolish_sounds.db`
 * Russian `base_sounds.db xefis_movies.db xrussian.db`
 * Spanish `base_sounds.db xefis_movies.db xspanish.db`
-Выше перечисленные файлы находятся в подкаталогах localization/En localization/Fr localization/Ge...
+Выше перечисленные файлы находятся в подкаталогах `localization/En` `localization/Fr` `localization/Ge` ...
+
 Также в файле настроек `~/.local/share/GSC Game World/S.T.A.L.K.E.R. - .../user.ltx`
 следует удалить параметр `g_language` или задать значение выбранной локализации примеры ниже:
 ```
