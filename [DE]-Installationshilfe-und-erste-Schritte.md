@@ -1,4 +1,4 @@
-# This translation is outdated, please navigate to the [English version](https://github.com/OpenXRay/xray-16/wiki/[EN]-How-to-install-and-play).
+## This translation is outdated, please navigate to the [English version](https://github.com/OpenXRay/xray-16/wiki/[EN]-How-to-install-and-play).
 ***
 ## Bitte seid vorsichtig im Umgang mit den Versionsnamen:
 
