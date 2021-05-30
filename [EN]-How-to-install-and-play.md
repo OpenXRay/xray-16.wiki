@@ -13,9 +13,9 @@
 > The first word denotes the content, `Release Master Gold` is a configuration of the build and `64-bit` is an architecture.
 > ***
 > There are three types of content:
-> * OpenXRay – standard game archive with the engine. This is what players should download.
+> * **OpenXRay – standard game archive with the engine. This is what players should download.**
 > * Utils – archive that contain utilities for modding, like level compilers, build packagers, etc.
-> * Symbols – this is needed only for engine developers. Contains debug symbols.
+> * _Symbols – this is needed only for engine developers. Contains debug symbols._
 >
 > There are four configurations:
 >
