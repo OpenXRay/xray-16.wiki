@@ -5,6 +5,28 @@
 |Version for modders (Mixed):|[Windows 64-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx64.7z)|[Windows 32-bit](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx86.7z)|
 |Other versions|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
+<details>
+  <summary>Build versions explanations</summary>
+
+> Archives are named like `OpenXRay.Release Master Gold 64-bit.7z`
+>
+> The first word denotes the content, `Release Master Gold` is a configuration of the build and `64-bit` is an architecture.
+> ***
+> There are three types of content:
+> * OpenXRay – standard game archive with the engine. This is what players should download.
+> * Utils – archive that contain utilities for modding, like level compilers, build packagers, etc.
+> * Symbols – this is needed only for engine developers. Contains debug symbols.
+>
+> There are four configurations:
+>
+> * _Debug – special debugging build intended for engine developers only._
+> * Mixed – unoptimized build intended for modmakers and engine developers for testing purposes. Includes even more debug functionality than Release.
+> * Release – performance optimized build, which includes advanced capabilities for debugging the game process. Intended for modmakers.
+> * **Release Master Gold – final release build with maximum optimizations for performance, intended for players.**
+>
+> And architectures don't need any explanations I guess.
+</details>
+
 ##### Previous releases can be downloaded on the [Releases](https://github.com/OpenXRay/xray-16/releases) page.
 _You can get the latest builds on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) or [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (the latter requires authorization)_
 
