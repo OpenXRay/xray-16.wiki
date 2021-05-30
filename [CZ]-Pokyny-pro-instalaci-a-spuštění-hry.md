@@ -1,3 +1,5 @@
+## This translation is outdated, please navigate to the [English version](https://github.com/OpenXRay/xray-16/wiki/[EN]-How-to-install-and-play) or [Russian version](https://github.com/OpenXRay/xray-16/wiki/[RU]-Как-установить-и-играть).
+***
 ## Prosím, pečlivě si přečtěte, jak jsou buildy pojmenovávány:
 
 ## Systém pojmenovávání buildů
