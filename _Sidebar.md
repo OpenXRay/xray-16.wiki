@@ -7,3 +7,4 @@
 * [Český](https://github.com/OpenXRay/xray-16/wiki/Hlavní-stránka)
 * [Français](https://github.com/OpenXRay/xray-16/wiki/Page-d'accueil)
 * [Deutsch](https://github.com/OpenXRay/xray-16/wiki/Hauptseite)
+* [Беларуская](https://github.com/OpenXRay/xray-16/wiki/Галоўная)
