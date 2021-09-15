@@ -1,8 +1,8 @@
 ## Скачать
 |December 2020 Preview|||
 |---|---|---|
-|Release версия для игроков:|[Windows 64-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
-|Mixed версия для мододелов:|[Windows 64-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Release версия для игроков:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Mixed версия для мододелов:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
 |Другие версии|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
 <details>
@@ -18,7 +18,7 @@
 > * _Symbols – символы с отладочной информацией, необходимы только для разработчиков движка._
 >
 > Есть четыре типа конфигураций:
-> 
+>
 > * _Debug – специальная отладочная сборка, предназначенная только для разработчиков движка._
 > * Mixed – неоптимизированная сборка для мододелов и разработчиков движка для проведения тестов. Включает ещё больше возможностей отладки чем Release.
 > * Release – оптимизированная сборка для мододелов, включающая расширенные возможности для отладки игры.

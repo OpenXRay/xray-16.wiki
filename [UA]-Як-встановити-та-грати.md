@@ -1,8 +1,8 @@
 ## Завантажити
 |December 2020 Preview|||
 |---|---|---|
-|Release версія для гравців:|[Windows 64-біт](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-біт](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
-|Mixed версія для модмейкерів:|[Windows 64-біт](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx64.7z)|[Windows 32-біт](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx86.7z)|
+|Release версія для гравців:|[Windows 64-біт ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-біт ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
+|Mixed версія для модмейкерів:|[Windows 64-біт ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx64.7z)|[Windows 32-біт ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx86.7z)|
 |інши версії|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
 ##### Старі версії можна скачати на сторінці [Releases](https://github.com/OpenXRay/xray-16/releases).
