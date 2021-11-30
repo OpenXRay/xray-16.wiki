@@ -22,7 +22,7 @@ _Ведь самые новые сборки можно скачать на [Git
 * MSVC версии 142 — средства сборки C++ для VS 2019 для x64 или x86
   * Или MSVC версии 141 — средства сборки C++ для VS 2019 для x64 или x86
 
-Вам потребуется [специальное расширение](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) для того, чтобы Visual Studio автоматически сохраняла файлы в кодировке UTF-8. (без BOM)
+Вам потребуется [специальное расширение](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) для того, чтобы Visual Studio автоматически сохраняла файлы в кодировке UTF-8. (без BOM)
 
 ## Библиотеки:
 Все необходимые библиотеки уже находятся в репозитории в папке `sdk`, либо в качестве подмодулей в папке `Externals`.
