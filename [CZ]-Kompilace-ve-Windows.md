@@ -14,7 +14,7 @@ Pokud budete Visual Studio instalovat, musíte společně s ním mít také nain
 * C++/CLI support
 * NuGet package manager
 
-Potřebujete také následující [rozšíření](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) pro ukládání souborů v kódování UTF-8 bez BOM.
+Potřebujete také následující [rozšíření](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) pro ukládání souborů v kódování UTF-8 bez BOM.
 
 ## Knihovny:
 Všechny knihovny pro úspěšnou kompilaci jsou již obsaženy v repozitáři OpenXray.
