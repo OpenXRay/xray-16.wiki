@@ -13,7 +13,7 @@
 * Підтримка C ++ / CLI
 * Диспетчер пакетів NuGet
 
-Вам буде потрібно [спеціальне розширення](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) для того, щоб Visual Studio автоматично зберігала файли в кодуванні UTF-8. (без BOM)
+Вам буде потрібно [спеціальне розширення](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) для того, щоб Visual Studio автоматично зберігала файли в кодуванні UTF-8. (без BOM)
 
 ## **Бібліотеки:**
 
