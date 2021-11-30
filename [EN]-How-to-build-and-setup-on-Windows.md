@@ -14,7 +14,7 @@ You will definitely need to install the following items that are available for i
 * C++/CLI support
 * NuGet package manager
 
-You will need following [extension](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) to save files in Visual Studio with encoding UTF-8 without BOM.
+You will need following [extension](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) to save files in Visual Studio with encoding UTF-8 without BOM.
 
 ## Libraries:
 All required libraries are already in repository as plain files or as submodules.
