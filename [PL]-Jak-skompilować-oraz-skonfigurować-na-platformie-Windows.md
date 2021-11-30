@@ -14,7 +14,7 @@ Koniecznie potrzebujesz zainstalować następujące komponenty które są dostę
 * C++/CLI support
 * NuGet package manager
 
-Będziesz potrzebować następującego [rozszerzenia](https://marketplace.visualstudio.com/items?itemName=hbuexinxin.ForceUTF8NoBOM) aby zapisywać pliki w Visual studio z kodowaniem UTF-8 bez BOM.
+Będziesz potrzebować następującego [rozszerzenia](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) aby zapisywać pliki w Visual studio z kodowaniem UTF-8 bez BOM.
 
 ## Biblioteki:
 Wszystkie potrzebne biblioteki są od razu w repozytorium w formie plików bądź submodułów.
