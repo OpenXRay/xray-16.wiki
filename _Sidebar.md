@@ -6,5 +6,7 @@
 * [Беларуская](https://github.com/OpenXRay/xray-16/wiki/Галоўная)
 * [Polski](https://github.com/OpenXRay/xray-16/wiki/Strona-główna)
 * [Český](https://github.com/OpenXRay/xray-16/wiki/Hlavní-stránka)
+<!-- OUTDATED
 * [Français](https://github.com/OpenXRay/xray-16/wiki/Page-d'accueil)
 * [Deutsch](https://github.com/OpenXRay/xray-16/wiki/Hauptseite)
+-->
