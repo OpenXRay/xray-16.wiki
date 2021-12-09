@@ -1,9 +1,16 @@
 ## Скачать
+### Cтабильная версия
 |December 2020 Preview|||
 |---|---|---|
 |Release версия для игроков:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
 |Mixed версия для мододелов:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx64.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx86.7z)|
 |Другие версии|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
+### Релиз-кандидат
+|December 2021 RC1|||
+|---|---|---|
+|Версия для игроков:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.64-bit.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.32-bit.7z)|
+|Версия для мододелов:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Release.64-bit.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Release.32-bit.7z)|
+|Другие версии и файлы|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
 
 <details>
   <summary>Пояснение версий сборок</summary>
