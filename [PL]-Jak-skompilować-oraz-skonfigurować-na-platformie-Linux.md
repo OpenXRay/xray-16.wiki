@@ -2,17 +2,17 @@
 
 Upewnij się że korzystasz z S.T.A.L.K.E.R.: Zew Prypeci 1.6.02, Twój system wspiera OpenGL 4.1
 oraz posiada następujące pakiety:
-git, cmake, GLEW, FreeImage, FreeImagePlus, Lockfile, OpenAL, TBB, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
+git, cmake, GLEW, FreeImage, FreeImagePlus, OpenAL, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
 
 Aby zainstalować wyżej wymienione oprogramowanie na systemach **Debian** i **Ubuntu** oraz ich pochodnych, po prostu użyj komendy:
 
 ```
-sudo apt install git cmake libglew-dev libfreeimage-dev libfreeimageplus-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libreadline-dev
+sudo apt install git cmake libglew-dev libfreeimage-dev libfreeimageplus-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libreadline-dev
 ```
 
 W wypadku użytkowników **Fedory** :
 ```
-sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
+sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
 ```
 Następnie sklonuj repozytorium z jego submodułami:
 ```
