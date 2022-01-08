@@ -287,12 +287,14 @@ To unpack the distribution's archives:
 
 You can create symbolic links to the required directories instead of copying them. For example, with the Steam version:
 ```bash
-mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/levels ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/levels
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/localization ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/localization
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/mp ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/mp
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/patches ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/patches
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/resources ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/resources
+STEAM_DIR=~/.local/share/Steam/steamapps/common/Stalker\ Call\ of\ Pripyat
+XRAY_DIR=~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ -\ Call\ of\ Pripyat
+mkdir -p "$XRAY_DIR"
+ln -s "$STEAM_DIR/levels" "$XRAY_DIR/levels"
+ln -s "$STEAM_DIR/localization" "$XRAY_DIR/localization"
+ln -s "$STEAM_DIR/mp" "$XRAY_DIR/mp"
+ln -s "$STEAM_DIR/patches" "$XRAY_DIR/patches"
+ln -s "$STEAM_DIR/resources" "$XRAY_DIR/resources"
 ```
 
 **Launching the game**
