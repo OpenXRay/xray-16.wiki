@@ -37,22 +37,22 @@ To install the required packages for building the engine, run:
 
 * **For Debian/Ubuntu**
 ```bash
-sudo apt install git cmake make libglew-dev libfreeimage-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ libfreeimageplus-dev libfreeimageplus3 dpkg-dev
+sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev libreadline-dev gcc g++ dpkg-dev
 ```
 
 * **For Fedora/CentOS**
 ```bash
-sudo dnf install git cmake make gcc gcc-c++ glew-devel pcre-devel pcre2 freeimage-devel freeimage-plus-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
+sudo dnf install git cmake make gcc gcc-c++ glew-devel pcre-devel pcre2 openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
 ```
 
 * **For ArchLinux/Manjaro**
 ```bash
-sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 
 * **For Gentoo**
 ```bash
-sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses libpcre2 libpcre glew libsdl2 media-libs/openal crypto++ freeimage libogg libtheora libvorbis lzo lzop
+sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses libpcre2 libpcre glew libsdl2 media-libs/openal crypto++ libogg libtheora libvorbis lzo lzop
 ```
 
 ### Getting the source code
