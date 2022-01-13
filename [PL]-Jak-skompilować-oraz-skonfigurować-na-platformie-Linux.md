@@ -1,18 +1,22 @@
+## This translation is outdated, please navigate to the [English version](https://github.com/OpenXRay/xray-16/wiki/[EN]-How-to-install-and-play).
+***
+<br>
+
 ## Jak skompilować oraz skonfigurować OpenXRay na platformie Linux
 
 Upewnij się że korzystasz z S.T.A.L.K.E.R.: Zew Prypeci 1.6.02, Twój system wspiera OpenGL 4.1
 oraz posiada następujące pakiety:
-git, cmake, GLEW, FreeImage, FreeImagePlus, OpenAL, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
+git, cmake, GLEW, OpenAL, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
 
 Aby zainstalować wyżej wymienione oprogramowanie na systemach **Debian** i **Ubuntu** oraz ich pochodnych, po prostu użyj komendy:
 
 ```
-sudo apt install git cmake libglew-dev libfreeimage-dev libfreeimageplus-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libreadline-dev
+sudo apt install git cmake libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev
 ```
 
 W wypadku użytkowników **Fedory** :
 ```
-sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
+sudo dnf install git cmake glew-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel
 ```
 Następnie sklonuj repozytorium z jego submodułami:
 ```
