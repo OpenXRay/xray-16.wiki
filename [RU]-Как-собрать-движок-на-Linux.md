@@ -33,12 +33,12 @@ sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg
 
 * **Для Fedora/CentOS** 
 ```bash
-sudo dnf install git cmake make gcc gcc-c++ glew-devel pcre-devel pcre2 openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
+sudo dnf install git cmake make gcc gcc-c++ glew-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
 ```
 
 * **Для ArchLinux/Manjaro** 
 ```bash
-sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 
 ### Для получения исходников выполните:
