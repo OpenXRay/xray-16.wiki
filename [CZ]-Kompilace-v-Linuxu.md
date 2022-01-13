@@ -1,18 +1,22 @@
+## This translation is outdated, please navigate to the [English version](https://github.com/OpenXRay/xray-16/wiki/[EN]-How-to-install-and-play).
+***
+<br>
+
 ## Kompilace v Linuxu
 
 Ujistěte se, že používáte verzi S.T.A.L.K.E.R.: Call Of Pripyat 1.6.02 a váš systém má nainstalované
 následující balíčky: git, cmake, GLEW, FreeImage, FreeImagePlus,
-Lockfile, OpenAL, TBB, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
+OpenAL, TBB, Crypto++, Theora, Ogg, SDL2, LZO, Jpeg.
 
 Pokud ne, pro instalaci v distribucích **Debian**, **Ubuntu**, a jejich derivátů
 nainstalujte pomocí příkazu:
 ```bash
-sudo apt install git cmake libglew-dev libfreeimage-dev libfreeimageplus-dev liblockfile-dev libopenal-dev libtbb-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libreadline-dev
+sudo apt install git cmake libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev
 ```
 
 V distribucích **Fedora** takto:
 ```bash
-sudo dnf install git cmake glew-devel freeimage-devel freeimage-plus-devel liblockfile-devel openal-devel tbb-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel readline-devel
+sudo dnf install git cmake glew-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel
 ```
 
 Poté naklonujte repozitář se všemi moduly:
