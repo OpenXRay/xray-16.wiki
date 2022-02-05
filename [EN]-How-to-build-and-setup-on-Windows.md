@@ -13,7 +13,7 @@ You will definitely need to install the following items that are available for i
 * Windows 8.1 SDK (or newer)
 * C++/CLI support
 * NuGet package manager
-* .NET Framework SDK 4.*
+* .NET Framework SDK 4.6 (or newer)
 
 You will need following [extension](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) to save files in Visual Studio with encoding UTF-8 without BOM.
 
