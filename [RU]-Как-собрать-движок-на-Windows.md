@@ -21,6 +21,7 @@ _Ведь самые новые сборки можно скачать на [Git
 * Диспетчер пакетов NuGet
 * MSVC версии 142 — средства сборки C++ для VS 2019 для x64 или x86
   * Или MSVC версии 141 — средства сборки C++ для VS 2019 для x64 или x86
+* Пакет SDK для .NET Framework 4.6 (или новее)
 
 Вам потребуется [специальное расширение](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) для того, чтобы Visual Studio автоматически сохраняла файлы в кодировке UTF-8. (без BOM)
 
