@@ -10,7 +10,7 @@
 |---|---|---|
 |Version for players:|[Windows 64-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.64-bit.7z)|[Windows 32-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.32-bit.7z)|
 |Version for modmakers:|[Windows 64-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Release.64-bit.7z)|[Windows 32-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Release.32-bit.7z)|
-|Other versions and files|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
+|Other versions and files|[...](https://github.com/OpenXRay/xray-16/releases/tag/1144-december-2021-rc1)||
 
 <details>
   <summary>Build versions explanations</summary>
