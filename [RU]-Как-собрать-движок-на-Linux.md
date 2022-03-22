@@ -111,31 +111,36 @@ xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.s
 
 **NOTE: На данный момент путь к fsgame.ltx должен быть абсолютным начиная от корня системы**
 
-* **Сборка для ArchLinux/Manjaro** 
-Для ArchLinux можно собрать пакет
+* **Сборка пакета для ArchLinux/Manjaro** 
+
 ```bash
 cd ~/xray-16/ArchLinux/
 makepkg
 sudo pacman -U openxray-dev...x86_64.pkg.tar.xz```
 
-
-* **Сборка для Debian/Ubuntu**
+* **Сборка пакета для Debian/Ubuntu**
 Имеется возможность собрать deb пакет для Debian/Ubuntu используя утилиту сheckinstall или make, если вы являетесь пользователем Ubuntu то рекомендуем собрать deb пакет.
 
 NOTE: Для корректного генерирования списка зависимостей для deb пакета, должен быть установлен пакет `dpkg-dev`
-* **сборка deb пакет при помощи make** в папке `xray-16/bin` выполнить команду 
-```bash 
-cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_BINDIR=/usr/games
-make package
-``` 
-* **собрать deb пакет при помощи сheckinstall** в папке `xray-16/bin` выполнить команду `sudo сheckinstall -D` и ответить на несколько вопросов. В итоге будет собран deb пакет который можно установить при помощи `sudo dpkg -i *.deb`
 
-* **Сборка для Fedora/CentOS** 
-```bash 
-cmake .. -DCMAKE_INSTALL_LIBDIR=lib64 -DCMAKE_INSTALL_PREFIX=/usr
+```bash
+mkdir -p ~/xray-16/bin
+cd ~/xray-16/bin
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_INSTALL_BINDIR=/usr/games
+make package
+```
+
+В итоге будет собран deb пакет который можно установить при помощи `sudo dpkg -i *.deb`
+
+* **Сборка пакета для Fedora/CentOS** 
+```bash
+mkdir -p ~/xray-16/bin
+cd ~/xray-16/bin
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib64
 make
 make package
 ```
+
 В итоге будет собран rpm пакет который можно установить при помощи `sudo rpm -i *.rpm`
 
 NOTE: Для задействования всех ядер процессора во время компиляции их количество можно передать make через ключ -j, например `make -j3` будит задействовано четыре ядра процессора. Почему четыре ядра если указано число три? Потому что ядра считаются начиная с нулевого. 
