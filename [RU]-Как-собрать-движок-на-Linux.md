@@ -25,7 +25,11 @@
    
 ## Этап 1.
 ### Установка зависимостей и получение исходников
-#### Для установки всех необходимых пакетов для сборки движка выполните:
+Для сборки OpenXRay в системе должны быть установлены следующие пакеты
+```
+git gcc cmake libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
+```
+#### Для установки всех необходимых пакетов для сборки выполните:
 * **Для Debian/Ubuntu** 
 ```bash
 sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev gcc g++ dpkg-dev
@@ -40,18 +44,81 @@ sudo dnf install git cmake make gcc gcc-c++ glew-devel openal-devel cryptopp-dev
 ```bash
 sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
-
 ### Для получения исходников выполните:
 ```bash
 git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules
 ```
+NOTE: Здесь и далее будим считать что каталог с исходным кодом xray-16 находится в домашнем каталоге текущего пользователя.
+
+**NOTE: Таким образом вы получите не стабильную версию в разработке которая может иметь как улучшения так и быть не работоспособной.**
+Если текущая версия является не работоспособной то есть появляются ошибки при компиляции рекомендуется перейти к стабильному релизу, для этого:
+Откройте терминал и перейдите в каталог с исходным кодом
+```bash
+cd ~/xray-16
+```
+Для того чтобы увидеть доступные релизы выполните
+```
+git tag
+```
+Вы уведите список доступных тегов
+```bash
+1144-december-2021-rc1
+21
+221
+...
+xd239
+xd261
+xd58
+```
+где 1144-december-2021-rc1 это тег последнего релиза на данный момент
+NOTE: Для того чтобы вернутся обратно в консоль введите q
+для того чтобы переключится на 1144-december-2021-rc1 выполните
+```bash
+git checkout (НЕОБХОДИМЫЙ ТЕГ)
+```
+
 ## Этап 2.
 ### Настройка проекта
+
 * Перейдите внутрь локального репозитория и создайте в нём каталог для сборки. Название каталога не имеет значения, но обязательно на английском языке, `bin` или `build` (далее в примере будет использоваться папка bin). Пример создания каталога и переход в него в терминале
 ```bash 
-cd xray-16 && mkdir bin && cd bin
+cd ~/xray-16 && mkdir bin && cd bin
 ```
- находясь в каталоге ```bash xray-16/bin``` настройте проект выполнив:
+Находясь в каталоге ```bash xray-16/bin``` настройте проект и соберите OpenXRay выполнив:
+* **Портативная (переносная) установка**
+Если вы не имеете возможности создать пакет для своей системы и(или) не хотите устанавливать движок в свою систему то можете воспользоватся данным способом.
+```bash
+cmake ..
+make -jX
+```
+NOTE: X обозначает число ядер участвующих в компиляций, например 4 `make -j4`
+* В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
+* Cкопируйте следующие файлы (Напиши какие файлы) из каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
+* Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
+* Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
+* В `~/S.T.A.L.K.E.R.CoP/` поместите игровые ресурсы `levels, localization, mp, patches, resources`. 
+Должно получиться примерно так:
+![S.T.A.L.K.E.R.CoP](https://i89.fastpic.ru/big/2019/0831/87/2ff0a5afec0df4bf8f02f30df8e7ce87.png)
+![bin](https://i89.fastpic.ru/big/2019/0831/37/049f06ae69129020ac90e8d4835b5937.png)
+Для запуска откройте терминал перейдите в каталог `~/S.T.A.L.K.E.R./bin` и выполните команду 
+```bash
+./xr_3da.sh -fsltx /home/Имя пользователя/S.T.A.L.K.E.R./fsgame.ltx
+```
+Аналогично можно поступить с ресурсами S.T.A.L.K.E.R.: Чистое Небо но для его запуска следует добавить ключ `-cs`
+```bash
+./xr_3da.sh -cs -fsltx /home/Имя пользователя/S.T.A.L.K.E.R./fsgame.ltx
+```
+
+**NOTE: На данный момент путь к fsgame.ltx должен быть абсолютным начиная от корня системы**
+
+
+
+
+
+
+
+
+
 * **Для Debian/Ubuntu** 
 ```bash 
 cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_BINDIR=/usr/games
@@ -65,15 +132,6 @@ cmake .. -DCMAKE_INSTALL_LIBDIR=lib64 -DCMAKE_INSTALL_PREFIX=/usr
 * **Для ArchLinux/Manjaro** 
 ```bash 
 cmake .. -DCMAKE_INSTALL_PREFIX=/usr
-```
-! Если вы планируете собрать пакет перейдите к разделу **Установка**
-
-* **Портативная (переносная) установка**
-
-! Если вы не планируете устанавливать движок в систему
-
-```bash
-cmake ..
 ```
 -----
 **Дополнительные параметры которые можно указать при настройке**
@@ -172,9 +230,9 @@ sudo zypper in openxray
 
 **!!!Внимание** каталог `~/.../GSC Game World/S.T.A.L.K.E.R. -...` необходимо создать самостоятельно
 
-`mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat`
+`mkdir -p ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ -\ Call\ of\ Pripyat`
 
-`mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Clear Sky`
+`mkdir -p ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ -\ Clear\ Sky`
 
 Если у вас есть цифровая копия игры в Steam то ресурсы можно скопировать из `~/.local/share/Steam/steamapps/common/Stalker...` (Каталог установки игр Steam в Linux по умолчанию).
 
@@ -209,40 +267,17 @@ _ключ --gog необходим для распаковки инсталят�
 * Если по каким либо причинам Вы не хотите занимать дополнительное место в домашнем каталоге но уже имеете установленную игру в Windows или Steam то можете создать символические ссылки на каталоги с ресурсами `levels, localization, mp, patches, resources` Ниже приведён пример создание символических ссылок S.T.A.L.K.E.R. Зов Припяти установленного в Steam:
 
 ```
-mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/levels ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/levels
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/localization ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/localization
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/mp ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/mp
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/patches ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/patches
-ln -s ~/.local/share/Steam/steamapps/common/Stalker Call of Pripyat/resources ~/.local/share/GSC Game World/S.T.A.L.K.E.R. - Call of Pripyat/resources
+mkdir -p ~/.local/share/GSC Game World/S.T.A.L.K.E.R.\ -\ Call\ of\ Pripyat
+ln -s ~/.local/share/Steam/steamapps/common/Stalker\ Call\ of\ Pripyat/levels ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ - Call\ of\ Pripyat/levels
+ln -s ~/.local/share/Steam/steamapps/common/Stalker\ Call\ of\ Pripyat/localization ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ - Call\ of\ Pripyat/localization
+ln -s ~/.local/share/Steam/steamapps/common/Stalker\ Call\ of\ Pripyat/mp ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ -\ Call\ of\ Pripyat/mp
+ln -s ~/.local/share/Steam/steamapps/common/Stalker\ Call\ of\ Pripyat/patches ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ - Call\ of\ Pripyat/patches
+ln -s ~/.local/share/Steam/steamapps/common/Stalker\ Call\ of\ Pripyat/resources ~/.local/share/GSC\ Game\ World/S.T.A.L.K.E.R.\ - Call\ of\ Pripyat/resources
 ```
 
 * Теперь игру можно запустить выбрав пункт `S.T.A.L.K.E.R.: Call of Pripyat (OpenXRay)` или `S.T.A.L.K.E.R.: - Clear Sky (OpenXRay)` из меню приложений или выполнив в терминале `xr_3da` для запуска S.T.A.L.K.E.R. Зов Припяти или `xr_3da -cs` для запуска S.T.A.L.K.E.R. - Чистое Небо
 
 **Внимание!!!** работы по поддержке S.T.A.L.K.E.R. - Чистое Небо не завершены. Возможны баги и ошибки.
-
-## Портативная установка
-Если вы не имеете возможности создать пакет для своей системы и(или) не хотите устанавливать движок в свою систему то можете воспользоватся данным способом.
-
-* В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
-* Выполните **Этап 1** и **Этап 2** этого руководства (на Этапе 2 можно особо не настраивать проект выполнив `cmake .. -DCMAKE_BUILD_TYPE=Release`).
-* После компиляции скопируйте содержимое каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
-* Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
-* Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
-* В `~/S.T.A.L.K.E.R.CoP/` поместите игровые ресурсы `levels, localization, mp, patches, resources`. 
-Должно получиться примерно так:
-![S.T.A.L.K.E.R.CoP](https://i89.fastpic.ru/big/2019/0831/87/2ff0a5afec0df4bf8f02f30df8e7ce87.png)
-![bin](https://i89.fastpic.ru/big/2019/0831/37/049f06ae69129020ac90e8d4835b5937.png)
-Для запуска откройте терминал перейдите в каталог `~/S.T.A.L.K.E.R./bin` и выполните команду 
-```bash
-./xr_3da.sh -fsltx /home/Имя пользователя/S.T.A.L.K.E.R./fsgame.ltx
-```
-Аналогично можно поступить с ресурсами S.T.A.L.K.E.R.: Чистое Небо но для его запуска следует добавить ключ `-cs`
-```bash
-./xr_3da.sh -cs -fsltx /home/Имя пользователя/S.T.A.L.K.E.R./fsgame.ltx
-```
-
-**!!! На данный момент путь к fsgame.ltx должен быть абсолютным начиная от корня системы**
 
 # Возможные проблемы
 * Установленный движок не запускается.
