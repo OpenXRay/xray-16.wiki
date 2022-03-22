@@ -88,7 +88,7 @@ make -jX
 ```
 NOTE: X обозначает число ядер участвующих в компиляций, например 4 `make -j4`
 * В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
-* Cкопируйте следующие файлы `xr_3da
+* Cкопируйте следующие файлы ```xr_3da
 xrAICore.so
 xrAPI.so
 xrCDB.so
@@ -102,7 +102,7 @@ xrParticles.so
 xrRender_GL.so
 xrScriptEngine.so
 xrSound.so
-xrUICore.so` из каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
+xrUICore.so``` из каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
 * Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
 * Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
 * В `~/S.T.A.L.K.E.R.CoP/` поместите игровые ресурсы `levels, localization, mp, patches, resources`. 
