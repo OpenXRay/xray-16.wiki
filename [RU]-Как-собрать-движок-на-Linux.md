@@ -76,11 +76,6 @@ git checkout (НЕОБХОДИМЫЙ ТЕГ)
 
 ### 3) Настройка и сборка OpenXRay
 
-* Перейдите внутрь локального репозитория и создайте в нём каталог для сборки. Название каталога не имеет значения, но обязательно на английском языке, `bin` или `build` (далее в примере будет использоваться папка bin). Пример создания каталога и переход в него в терминале
-```bash 
-cd ~/xray-16 && mkdir bin && cd bin
-```
-Находясь в каталоге ```bash xray-16/bin``` настройте проект и соберите OpenXRay выполнив:
 * **Портативная (переносная) установка**
 Если вы не имеете возможности создать пакет для своей системы и(или) не хотите устанавливать движок в свою систему то можете воспользоватся данным способом.
 ```bash
@@ -115,8 +110,8 @@ xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.s
 ```bash
 cd ~/xray-16/ArchLinux/
 makepkg
-sudo pacman -U openxray-dev...x86_64.pkg.tar.xz```
-
+sudo pacman -U openxray-dev...x86_64.pkg.tar.xz
+```
 * **Сборка пакета для Debian/Ubuntu**
 NOTE: Для корректного генерирования списка зависимостей для deb пакета, должен быть установлен пакет `dpkg-dev`
 ```bash
@@ -125,7 +120,6 @@ cd ~/xray-16/bin
 cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=lib -DCMAKE_INSTALL_BINDIR=/usr/games
 make package
 ```
-
 В итоге будет собран deb пакет который можно установить при помощи `sudo dpkg -i *.deb`
 
 * **Сборка пакета для Fedora/CentOS** 
