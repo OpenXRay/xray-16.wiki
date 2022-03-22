@@ -90,8 +90,7 @@ NOTE: X обозначает число ядер участвующих в ко�
 * В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
 * Из каталога `xray-16/bin/x64/Release/` скопируйте следующие файлы: 
 
-```bash
-xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.so xrLuajit.so xrNetServer.so xrParticles.so xrRender_GL.so xrScriptEngine.so xrSound.so xrUICore.so```
+```xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.so xrLuajit.so xrNetServer.so xrParticles.so xrRender_GL.so xrScriptEngine.so xrSound.so xrUICore.so```
 
 в каталог `~/S.T.A.L.K.E.R./bin/`
 * Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
