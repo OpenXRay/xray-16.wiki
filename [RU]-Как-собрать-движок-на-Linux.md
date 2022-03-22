@@ -119,10 +119,7 @@ makepkg
 sudo pacman -U openxray-dev...x86_64.pkg.tar.xz```
 
 * **Сборка пакета для Debian/Ubuntu**
-Имеется возможность собрать deb пакет для Debian/Ubuntu используя утилиту сheckinstall или make, если вы являетесь пользователем Ubuntu то рекомендуем собрать deb пакет.
-
 NOTE: Для корректного генерирования списка зависимостей для deb пакета, должен быть установлен пакет `dpkg-dev`
-
 ```bash
 mkdir -p ~/xray-16/bin
 cd ~/xray-16/bin
