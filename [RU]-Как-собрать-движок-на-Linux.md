@@ -1,12 +1,9 @@
-**Этап 1.**
-* Установка зависимостей
-* Получение исходников
-
-**Этап 2.**
-* Настройка проекта
-* Компиляция
-
-**Этап 3.**
+1) Установка зависимостей
+2) Получение исходников
+3) Настройка и сборка OpenXRay
+* Портативная (переносная) установка
+*
+*
 * Установка
 * Сборка пакета для Debian/Ubuntu
 * Сборка пакета для ArchLinux/Manjaro
@@ -19,12 +16,11 @@
 **Известные баги и ошибки**
 
 ***
-  На текущий момент поддерживаются только компиляторы GCC8, GCC9, GCC10, однако, ниже предусмотрены инструкции по сборке в GCC7.
+NOTE: На текущий момент поддерживаются только компиляторы GCC8, GCC9, GCC10, однако, ниже предусмотрены инструкции по сборке в GCC7.
 
-  Для работы также необходимо, чтобы ваша система поддерживала OpenGL 4.1.
-   
-## Этап 1.
-### Установка зависимостей и получение исходников
+NOTE: Для работы также необходимо, чтобы ваша система поддерживала OpenGL 4.1.
+
+### 1) Установка зависимостей
 Для сборки OpenXRay в системе должны быть установлены следующие пакеты
 ```
 git gcc cmake libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
@@ -44,7 +40,7 @@ sudo dnf install git cmake make gcc gcc-c++ glew-devel openal-devel cryptopp-dev
 ```bash
 sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
-### Для получения исходников выполните:
+### 2) Для получения исходников выполните:
 ```bash
 git clone https://github.com/OpenXRay/xray-16.git --recurse-submodules
 ```
@@ -77,8 +73,7 @@ NOTE: Для того чтобы вернутся обратно в консол
 git checkout (НЕОБХОДИМЫЙ ТЕГ)
 ```
 
-## Этап 2.
-### Настройка проекта
+### Настройка и сборка OpenXRay
 
 * Перейдите внутрь локального репозитория и создайте в нём каталог для сборки. Название каталога не имеет значения, но обязательно на английском языке, `bin` или `build` (далее в примере будет использоваться папка bin). Пример создания каталога и переход в него в терминале
 ```bash 
@@ -93,7 +88,21 @@ make -jX
 ```
 NOTE: X обозначает число ядер участвующих в компиляций, например 4 `make -j4`
 * В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
-* Cкопируйте следующие файлы (Напиши какие файлы) из каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
+* Cкопируйте следующие файлы `xr_3da
+xrAICore.so
+xrAPI.so
+xrCDB.so
+xrCore.so
+xrEngine.so
+xrGame.so
+xrLuabind.so
+xrLuajit.so
+xrNetServer.so
+xrParticles.so
+xrRender_GL.so
+xrScriptEngine.so
+xrSound.so
+xrUICore.so` из каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
 * Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
 * Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
 * В `~/S.T.A.L.K.E.R.CoP/` поместите игровые ресурсы `levels, localization, mp, patches, resources`. 
