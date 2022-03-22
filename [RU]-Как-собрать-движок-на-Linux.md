@@ -90,21 +90,7 @@ NOTE: X обозначает число ядер участвующих в ко�
 * В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
 * Cкопируйте следующие файлы 
 ```bash
-xr_3da
-xrAICore.so
-xrAPI.so
-xrCDB.so
-xrCore.so
-xrEngine.so
-xrGame.so
-xrLuabind.so
-xrLuajit.so
-xrNetServer.so
-xrParticles.so
-xrRender_GL.so
-xrScriptEngine.so
-xrSound.so
-xrUICore.so```
+xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.so xrLuajit.so xrNetServer.so xrParticles.so xrRender_GL.so xrScriptEngine.so xrSound.so xrUICore.so```
 из каталога `xray-16/bin/x64/Release/` в `~/S.T.A.L.K.E.R./bin/`
 * Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
 * Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
