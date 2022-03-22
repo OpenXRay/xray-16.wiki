@@ -2,8 +2,9 @@
 2) Получение исходников
 3) Настройка и сборка OpenXRay
 * Портативная (переносная) установка
-*
-*
+* Сборка для ArchLinux/Manjaro
+* Сборка для Debian/Ubuntu
+* Сборка для Fedora/CentOS
 * Установка
 * Сборка пакета для Debian/Ubuntu
 * Сборка пакета для ArchLinux/Manjaro
@@ -26,6 +27,11 @@ NOTE: Для работы также необходимо, чтобы ваша �
 git gcc cmake libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 #### Для установки всех необходимых пакетов для сборки выполните:
+* **Для ArchLinux/Manjaro** 
+```bash
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
+```
+
 * **Для Debian/Ubuntu** 
 ```bash
 sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev gcc g++ dpkg-dev
@@ -34,11 +40,6 @@ sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg
 * **Для Fedora/CentOS** 
 ```bash
 sudo dnf install git cmake make gcc gcc-c++ glew-devel openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel
-```
-
-* **Для ArchLinux/Manjaro** 
-```bash
-sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 ### 2) Для получения исходников выполните:
 ```bash
@@ -84,14 +85,12 @@ cd ~/xray-16 && mkdir bin && cd bin
 Если вы не имеете возможности создать пакет для своей системы и(или) не хотите устанавливать движок в свою систему то можете воспользоватся данным способом.
 ```bash
 cmake ..
-make -jX
+make
 ```
-NOTE: X обозначает число ядер участвующих в компиляций, например 4 `make -j4`
+NOTE: Для задействования всех ядер процессора во время компиляции их количество можно передать make через ключ -j, например `make -j3` будит задействовано четыре ядра процессора. Почему четыре ядра если указано число три? Потому что ядра считаются начиная с нулевого. 
 * В домашней директории создайте каталог для игры например `S.T.A.L.K.E.R.`
 * Из каталога `xray-16/bin/x64/Release/` скопируйте следующие файлы: 
-
 ```xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.so xrLuajit.so xrNetServer.so xrParticles.so xrRender_GL.so xrScriptEngine.so xrSound.so xrUICore.so```
-
 в каталог `~/S.T.A.L.K.E.R./bin/`
 * Скопируйте каталог `gamedata` и файл `fsgame.ltx` из каталога `xray-16/res` в `~/S.T.A.L.K.E.R./`
 * Из `xray-16/src/xr_3da/` скопируйте скрипт `xr_3da.sh` в `~/S.T.A.L.K.E.R.CoP/bin`. 
@@ -110,32 +109,34 @@ NOTE: X обозначает число ядер участвующих в ко�
 
 **NOTE: На данный момент путь к fsgame.ltx должен быть абсолютным начиная от корня системы**
 
-
-
-
-
-
-
-
-
-* **Для Debian/Ubuntu** 
-```bash 
-cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_BINDIR=/usr/games
-``` 
-
-* **Для Fedora/CentOS** 
-```bash 
-cmake .. -DCMAKE_INSTALL_LIBDIR=lib64 -DCMAKE_INSTALL_PREFIX=/usr
-```
-
-* **Для ArchLinux/Manjaro** 
+* **Сборка для ArchLinux/Manjaro** 
 ```bash 
 cmake .. -DCMAKE_INSTALL_PREFIX=/usr
+make
+make install
 ```
+
+* **Сборка для Debian/Ubuntu** 
+```bash 
+cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_BINDIR=/usr/games
+make
+make install
+``` 
+
+* **Сборка для Fedora/CentOS** 
+```bash 
+cmake .. -DCMAKE_INSTALL_LIBDIR=lib64 -DCMAKE_INSTALL_PREFIX=/usr
+make
+make install
+```
+NOTE: Для задействования всех ядер процессора во время компиляции их количество можно передать make через ключ -j, например `make -j3` будит задействовано четыре ядра процессора. Почему четыре ядра если указано число три? Потому что ядра считаются начиная с нулевого. 
+
+** NOTE: make install необходимо запустить от пользователя root ** 
+
 -----
 **Дополнительные параметры которые можно указать при настройке**
 
-! За более подробной информацией обратитесь к документации вашего дистрибутива.
+NOTE: За более подробной информацией обратитесь к документации вашего дистрибутива.
 
 **DCMAKE_BUILD_TYPE** - Тип сборки может быть равен:
 * `Release` - Релиз (значение по умолчанию, рекомендуется для игроков)
@@ -157,11 +158,6 @@ cmake .. -DCMAKE_INSTALL_PREFIX=/usr
 **DMEMORY_ALLOCATOR** - Выбор распределителя памяти, может быть равен:
 * mimalloc (Значение по умолчанию)
 * standard
-
-### Компиляция
-* Для непосредственной компиляции выполните `make -jx` _х обозначает число ядер участвующих в компиляций, например 4 `make -j4`_ .
-
-Если у вас все завершилось без ошибок то можно продолжать !
 
 ## Этап 3.
 ### Установка
