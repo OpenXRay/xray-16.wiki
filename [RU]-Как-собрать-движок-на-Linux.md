@@ -98,7 +98,7 @@ git checkout (НЕОБХОДИМЫЙ ТЕГ)
 ### 2) Общий пример сборки OpenXRay.
 Для сборки OpenXRay в системе должны быть установлены следующие пакеты
 ```
-git gcc cmake libglvnd libjpeg6-turbo ncurses pcre2 pcre glew sdl2 openal crypto++ freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
+git gcc cmake libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ freeimage libogg libtheora libvorbis lzo lzop libjpeg-turbo
 ```
 
 NOTE: На текущий момент поддерживаются только компиляторы GCC8, GCC9, GCC10
