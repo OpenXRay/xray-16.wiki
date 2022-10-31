@@ -2,6 +2,7 @@ Welcome to the OpenXRay wiki: your source for X-Ray Engine documentation.
 
 ### General
 * [Changelog](https://github.com/OpenXRay/xray-16/wiki/Changes)
+* [Differences from original X-Ray](https://github.com/OpenXRay/xray-16/wiki/[EN]-Differences-from-original-X‐Ray)
 
 ### Gaming
 * [How to install and play](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-install-and-play)
