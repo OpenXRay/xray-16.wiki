@@ -37,7 +37,7 @@ To install the required packages for building the engine, run:
 
 * **For Debian/Ubuntu**
 ```bash
-sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev gcc g++ dpkg-dev
+sudo apt install git cmake make libglew-dev libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev gcc g++ dpkg-dev libmimalloc-dev
 ```
 
 * **For Fedora/CentOS**
@@ -47,12 +47,12 @@ sudo dnf install git cmake make gcc gcc-c++ glew-devel openal-devel cryptopp-dev
 
 * **For ArchLinux/Manjaro**
 ```bash
-sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses glew sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo mimalloc
 ```
 
 * **For Gentoo**
 ```bash
-sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses glew libsdl2 media-libs/openal crypto++ libogg libtheora libvorbis lzo lzop
+sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses glew libsdl2 media-libs/openal crypto++ libogg libtheora libvorbis lzo lzop mimalloc
 ```
 
 ### Getting the source code
