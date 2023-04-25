@@ -44,3 +44,9 @@ Remix should now be working. Press alt+x while in-game to open remix ui. xrEngin
 * Idk if terrain texture mapping is working properly
 * Environment textures look very plasticky when rendered
 
+# Sample screenshots
+
+Your game should look like this if set up properly! Screenshots taken on new game, after jumping to jupiter, with default_clear weather.
+
+![xrEngine_2023_04_25_16_54_20_006](https://user-images.githubusercontent.com/11345783/234432617-5e0fe12a-2731-4da4-aa86-49d4ffce8919.png)
+![xrEngine_2023_04_24_23_06_01_914](https://user-images.githubusercontent.com/11345783/234432637-dab103ef-6efe-42d9-92fd-422e32ec6d82.png)
