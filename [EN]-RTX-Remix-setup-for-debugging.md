@@ -24,4 +24,23 @@ This info is aimed for people who want to help us test the rtx remix implementat
 * Copy **remix binaries** -> `game_root_dir/bin/`
 * Copy **dxvk binary** -> `game_root_dir/bin/`
 
-Remix should now be working. Press alt+x while in-game to open remix ui. xrEngine needs to be launched with `-i` to be able to use remix ui. There is a bat file included on the rtx-support branch to easily do this.
+### Running the game:
+* Open `play_rtx.bat` in `game_root_dir/`.
+* ensure you are using static lighting, by setting it in options menu or doing console command `renderer renderer_r1`
+* enable ffp by doing console command `r1_ffp on`
+* save the config by doing console command `cfg_save`
+* restart the game
+
+Remix should now be working. Press alt+x while in-game to open remix ui. xrEngine needs to be launched with `-i` to be able to use remix ui, handled by `play_rtx.bat`
+
+### Notes:
+* Most stable level is jupiter. Use console command `jump_to_level jupiter` to get there.
+* Sun kind of works, but is glitchy probably due to culling. Use console command `sv_setweather default_clear` to make it sunny.
+
+### Bugs:
+* Sometimes game does not start, just double click the empty window and close it; or use task manager to close xrEngine. It'll run eventually...
+* Often crashes due to `DxvkSubmissionQueue: Command submission failed: VK_ERROR_DEVICE_LOST`
+* Lods rendered with strange colors
+* Idk if terrain texture mapping is working properly
+* Environment textures look very plasticky when rendered
+
