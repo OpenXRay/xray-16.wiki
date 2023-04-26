@@ -6,6 +6,7 @@ This info is aimed for people who want to help us test the rtx remix implementat
 
 * Grab latest **remix binaries** [here](https://github.com/NVIDIAGameWorks/rtx-remix/releases/tag/remix-0.1.1)
 * * At the time of writing, working version is 0.1.1.
+* * Only copy files from within the `.trex/` folder!
 * Grab latest **dxvk binary** [here](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/workflows/build.yml)
 * * At the time of writing, working version is [this](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/runs/4791815713)
 * Follow these resources for building the project: 
