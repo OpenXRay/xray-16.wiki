@@ -44,7 +44,7 @@ Remix should now be working. Press alt+x while in-game to open remix ui. xrEngin
 * Sun kind of works, but is glitchy probably due to culling. Use console command `sv_setweather default_clear` to make it sunny.
 
 ### Bugs:
-* Sometimes game does not start, just double click the empty window and close it; or use task manager to close xrEngine. It'll run eventually...
+* Sometimes game does not start with Release config, just double click the empty window and close it; or use task manager to close xrEngine. It'll run eventually... OR use Mixed config. Seems more reliable to start.
 * Often crashes due to `DxvkSubmissionQueue: Command submission failed: VK_ERROR_DEVICE_LOST`
 * Lods rendered with strange colors
 * Idk if terrain texture mapping is working properly
