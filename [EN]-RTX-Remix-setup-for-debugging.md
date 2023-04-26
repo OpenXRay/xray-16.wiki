@@ -33,6 +33,11 @@ This info is aimed for people who want to help us test the rtx remix implementat
 
 Remix should now be working. Press alt+x while in-game to open remix ui. xrEngine needs to be launched with `-i` to be able to use remix ui, handled by `play_rtx.bat`
 
+### Useful links:
+* [RTX Remix discord server](https://discord.gg/xC3aQWBD)
+* [Original remix discord discussion](https://discord.com/channels/1028444667789967381/1096144330147778681)
+* [New remix discord thread](https://discord.com/channels/1028444667789967381/1100574399037452378)
+
 ### Notes:
 * Most stable level is jupiter. Use console command `jump_to_level jupiter` to get there.
 * Sun kind of works, but is glitchy probably due to culling. Use console command `sv_setweather default_clear` to make it sunny.
