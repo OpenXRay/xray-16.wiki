@@ -29,6 +29,7 @@ This info is aimed for people who want to help us test the rtx remix implementat
 * Open `play_rtx.bat` in `game_root_dir/`.
 * ensure you are using static lighting, by setting it in options menu or doing console command `renderer renderer_r1`
 * enable ffp by doing console command `r1_ffp on`
+* enable ffp lighting by doing console command `r1_ffp_lighting st_opt_ffp_constant`
 * save the config by doing console command `cfg_save`
 * restart the game
 
