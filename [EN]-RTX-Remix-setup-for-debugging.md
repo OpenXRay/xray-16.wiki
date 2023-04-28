@@ -2,37 +2,37 @@
 
 This info is aimed for people who want to help us test the rtx remix implementation on openxray. This implementation is not stable yet, there have been various reported crashes. Please submit any helpful info to [this issue](https://github.com/OpenXRay/xray-16/issues/1314)
 
-### Prerequisites:
+## Prerequisites:
 
 * Grab latest **remix binaries** [here](https://github.com/NVIDIAGameWorks/rtx-remix/releases/tag/remix-0.1.1)
-* * At the time of writing, working version is 0.1.1.
-* * Only copy files from within the `.trex/` folder!
+  * At the time of writing, the latest working version is 0.1.1.
+  * Only copy files from within the `.trex/` folder!
 * Grab latest **dxvk binary** [here](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/workflows/build.yml)
-* * At the time of writing, working version is [this](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/runs/4791815713)
-* Follow these resources for building the project: 
-* * [Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows) 
-* * [Linux](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux)
+  * At the time of writing, working version is [this](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/runs/4825361278)
+* Follow these resources for building the project OR you can download precompiled **openxray binaries** [here](https://github.com/OpenXRay/xray-16/actions): 
+  * [Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows) 
+  * [Linux](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux)
+  * If downloading precompiled binaries, you will want to download the latest ffp branch build artifact. The latest at the time of writing is [here](https://github.com/OpenXRay/xray-16/actions/runs/4826499370)
 
-### Install steps:
+## Install steps:
 
+1. Copy **openxray binaries** into `game_root_dir/bin/`
+1. Copy **remix binaries** -> `game_root_dir/bin/`
+1. Copy **dxvk binary** -> `game_root_dir/bin/`
 1. `git checkout rtx-support`
-2. `git pull origin rtx-support`
-3. Build the project, mixed or release configuration recommended to be able to use cheats (e.g. for jumping levels, spawning items, general debug)
-4. Delete or rename the original `game_root_dir/bin`
-5. Copy all files from `openxray_dir/bin/x64/[config_name]` -> `game_root_dir/bin/`
-6. Copy rtx.conf from `openxray_dir/res/` -> `game_root_dir/`
-7. Copy play_rtx.bat from `openxray_dir/res/` -> `game_root_dir/`
-8. Copy **remix binaries** -> `game_root_dir/bin/`
-9. Copy **dxvk binary** -> `game_root_dir/bin/`
-10. If you want to check out the latest changes, repeat steps 1-5 with the branch `ffp`
+1. `git pull origin rtx-support`
+1. Copy rtx.conf from `openxray_dir/res/` -> `game_root_dir/`
+1. Copy play_rtx.bat from `openxray_dir/res/` -> `game_root_dir/`
+1. copy rtx-remix folder from `openxray_dir/res/` -> `game_root_dir/`
 
-### Running the game:
-* Open `play_rtx.bat` in `game_root_dir/`.
-* ensure you are using static lighting, by setting it in options menu or doing console command `renderer renderer_r1`
-* enable ffp by doing console command `r1_ffp on`
-* enable ffp lighting by doing console command `r1_ffp_lighting st_opt_ffp_constant`
-* save the config by doing console command `cfg_save`
-* restart the game
+
+## Running the game:
+1. Open `play_rtx.bat` in `game_root_dir/`.
+1. ensure you are using static lighting, by setting it in options menu or doing console command `renderer renderer_r1`
+1. enable ffp by doing console command `r1_ffp on`
+1. enable ffp lighting by doing console command `r1_ffp_lighting st_opt_ffp_constant`
+1. save the config by doing console command `cfg_save`
+1. restart the game
 
 Remix should now be working. Press alt+x while in-game to open remix ui. xrEngine needs to be launched with `-i` to be able to use remix ui, handled by `play_rtx.bat`
 
