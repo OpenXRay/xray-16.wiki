@@ -15,15 +15,16 @@ This info is aimed for people who want to help us test the rtx remix implementat
 
 ### Install steps:
 
-* `git checkout rtx-support`
-* `git pull origin rtx-support`
-* Build the project, mixed or release configuration recommended to be able to use cheats (e.g. for jumping levels, spawning items, general debug)
-* Delete or rename the original `game_root_dir/bin`
-* Copy all files from `openxray_dir/bin/x64/[config_name]` -> `game_root_dir/bin/`
-* Copy rtx.conf from `openxray_dir/res/` -> `game_root_dir/`
-* Copy play_rtx.bat from `openxray_dir/res/` -> `game_root_dir/`
-* Copy **remix binaries** -> `game_root_dir/bin/`
-* Copy **dxvk binary** -> `game_root_dir/bin/`
+1. `git checkout rtx-support`
+2. `git pull origin rtx-support`
+3. Build the project, mixed or release configuration recommended to be able to use cheats (e.g. for jumping levels, spawning items, general debug)
+4. Delete or rename the original `game_root_dir/bin`
+5. Copy all files from `openxray_dir/bin/x64/[config_name]` -> `game_root_dir/bin/`
+6. Copy rtx.conf from `openxray_dir/res/` -> `game_root_dir/`
+7. Copy play_rtx.bat from `openxray_dir/res/` -> `game_root_dir/`
+8. Copy **remix binaries** -> `game_root_dir/bin/`
+9. Copy **dxvk binary** -> `game_root_dir/bin/`
+10. If you want to check out the latest changes, repeat steps 1-5 with the branch `ffp`
 
 ### Running the game:
 * Open `play_rtx.bat` in `game_root_dir/`.
