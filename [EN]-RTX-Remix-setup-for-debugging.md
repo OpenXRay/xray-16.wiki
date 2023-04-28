@@ -17,13 +17,13 @@ This info is aimed for people who want to help us test the rtx remix implementat
 ## Install steps:
 
 1. Copy **openxray binaries** into `game_root_dir/bin/`
-1. Copy **remix binaries** -> `game_root_dir/bin/`
-1. Copy **dxvk binary** -> `game_root_dir/bin/`
+1. Copy **remix binaries** into `game_root_dir/bin/`
+1. Copy **dxvk binary** into `game_root_dir/bin/`
 1. `git checkout rtx-support`
 1. `git pull origin rtx-support`
-1. Copy rtx.conf from `openxray_dir/res/` -> `game_root_dir/`
-1. Copy play_rtx.bat from `openxray_dir/res/` -> `game_root_dir/`
-1. copy rtx-remix folder from `openxray_dir/res/` -> `game_root_dir/`
+1. Copy rtx.conf from `openxray_dir/res/` into `game_root_dir/`
+1. Copy play_rtx.bat from `openxray_dir/res/` into `game_root_dir/`
+1. copy rtx-remix folder from `openxray_dir/res/` into `game_root_dir/`
 
 
 ## Running the game:
