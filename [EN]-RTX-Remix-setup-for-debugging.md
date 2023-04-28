@@ -9,7 +9,7 @@ This info is aimed for people who want to help us test the rtx remix implementat
   * Only copy files from within the `.trex/` folder!
 * Grab latest **dxvk binary** [here](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/workflows/build.yml)
   * At the time of writing, working version is [this](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/runs/4825361278)
-* Follow these resources for building the project OR you can download precompiled **openxray binaries** [here](https://github.com/OpenXRay/xray-16/actions): 
+* Follow these resources for building **openxray binaries** OR you can download precompiled **openxray binaries** [here](https://github.com/OpenXRay/xray-16/actions): 
   * [Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows) 
   * [Linux](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux)
   * If downloading precompiled binaries, you will want to download the latest ffp branch build artifact. The latest at the time of writing is [here](https://github.com/OpenXRay/xray-16/actions/runs/4826499370)
