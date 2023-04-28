@@ -7,7 +7,7 @@ This info is aimed for people who want to help us test the rtx remix implementat
 * Grab latest **remix binaries** [here](https://github.com/NVIDIAGameWorks/rtx-remix/releases/tag/remix-0.1.1)
   * At the time of writing, the latest working version is 0.1.1.
   * Only copy files from within the `.trex/` folder!
-* Grab latest **dxvk binary** [here](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/workflows/build.yml)
+* Grab latest **dxvk binaries** [here](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/workflows/build.yml)
   * At the time of writing, working version is [this](https://github.com/NVIDIAGameWorks/dxvk-remix/actions/runs/4825361278)
 * Follow these resources for building **openxray binaries** OR you can download precompiled **openxray binaries** [here](https://github.com/OpenXRay/xray-16/actions): 
   * [Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows) 
@@ -18,7 +18,7 @@ This info is aimed for people who want to help us test the rtx remix implementat
 
 1. Copy **openxray binaries** into `game_root_dir/bin/`
 1. Copy **remix binaries** into `game_root_dir/bin/`
-1. Copy **dxvk binary** into `game_root_dir/bin/`
+1. Copy **dxvk binaries** into `game_root_dir/bin/`
 1. `git checkout rtx-support`
 1. `git pull origin rtx-support`
 1. Copy rtx.conf from `openxray_dir/res/` into `game_root_dir/`
