@@ -34,7 +34,7 @@ You can also enable Draw rects option to see the elements borders.
 </details>
 
 When you have selected an item, you will see the properties of the element in the right area called Current element properties.
-Now you can play with them and adjust. Some elements cannot be changed, however, because they are technical and should be changed in the code by a developer.
+Now you can play with them and adjust. Some properties cannot be changed, however, because they are technical and should be changed in the code by a developer.
 
 <details>
   <summary>Figure 3. UI Debugger with selected element and it's properties</summary>
