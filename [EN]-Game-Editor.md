@@ -1,4 +1,5 @@
-OpenXRay builds (non player ones) include 
+Currently, we are developing and expanding the Game Editor functionality.
+Read further and stay tuned!
 
 ## How to open the editor
 By default, you can open the editor by pressing F10 key. <br>
