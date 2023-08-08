@@ -37,6 +37,6 @@ When you have selected an item, you will see the properties of the element in th
 Now you can play with them and adjust. Some elements cannot be changed, however, because they are technical and should be changed in the code by a developer.
 
 <details>
-  <summary>Figure 3. UI Debugger with selected element and properties</summary>
+  <summary>Figure 3. UI Debugger with selected element and it's properties</summary>
   <img src="https://github.com/OpenXRay/xray-16/assets/2989212/1df51142-f3a1-4b56-8857-c46ef2a500a6"/>
 </details>
