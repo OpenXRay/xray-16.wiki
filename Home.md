@@ -7,6 +7,10 @@ Welcome to the OpenXRay wiki: your source for X-Ray Engine documentation.
 ### Gaming
 * [How to install and play](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-install-and-play)
 
+### Modding
+* [Game Editor](https://github.com/OpenXRay/xray-16/wiki/[EN]-Game-Editor)
+
+
 ### Development
 It is highly recommended to read coding conventions before contributing. This allows avoiding a big amount of edits during PR review.
 * [Coding conventions](https://github.com/OpenXRay/xray-16/wiki/Cpp-Coding-Conventions)
