@@ -1,7 +1,11 @@
 OpenXRay builds (non player ones) include 
 
 ## How to open the editor
-By default, you can open the editor by pressing F10 key.
+By default, you can open the editor by pressing F10 key. <br>
+You can change it to any other key using console command `bind editor k<your key>` e.g.
+```
+bind editor kF11
+```
 
 ## Tools
 In the main menu bar in the upper corner select Tools menu.
