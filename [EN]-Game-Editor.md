@@ -1,11 +1,28 @@
-OpenXRay builds (non player ones) include some handy and useful tools:
-* [Weather editor](#weather-editor)
-* [UI Debugger](#ui-debugger)
+OpenXRay builds (non player ones) include 
 
 ## How to open the editor
 By default, you can open the editor by pressing F10 key.
 
-## Weather editor
+## Tools
+In the main menu bar in the upper corner select Tools menu.
+There you will find some handy and useful tools:
+* [Weather editor](#weather-editor)
+* [UI Debugger](#ui-debugger)
 
-## UI Debugger
-![image](https://github.com/OpenXRay/xray-16/assets/2989212/fc75c329-ff63-4046-9618-46091b0d9851)
+### Weather editor
+![image](https://github.com/OpenXRay/xray-16/assets/2989212/5eefee50-3d2d-4007-be4b-3dcdcfea3db5)
+
+### UI Debugger
+The interface is pretty simple. Make sure to expand the window as currently it's very small at first open.
+
+In the left area called Tree you will see the entire UI structure will all parents and children.
+You can select the element by a left click, use double click to see the children of the element.
+Left click on an element that is already selected to unselect it.
+You can also enable Draw rects option to see the elements borders.
+
+![image](https://github.com/OpenXRay/xray-16/assets/2989212/45fd0f85-2283-4abf-a642-137b2401996e)
+
+When you have selected an item, you will see the properties of the element in the right area called Current element properties.
+Now you can play with them and adjust. Some elements cannot be changed, however, because they are technical and should be changed in the code by a developer.
+
+![image](https://github.com/OpenXRay/xray-16/assets/2989212/1df51142-f3a1-4b56-8857-c46ef2a500a6)
