@@ -2,7 +2,7 @@
 | |X-Ray|OpenXRay|
 |-|-|-|
 |OS|Windows-only|Windows, Linux, macOS, OSL (Elbrus OS)|
-|Architecture|x86 (32-bit) only|x86, x64, ARM, ARM64, E2K (Elbrus 2000)|
+|Architecture|x86 (32-bit) only|x86, x64, ARM, ARM64, E2K (Elbrus 2000), PPC64LE|
 |Graphics API|DX9, DX10, DX11|DX9, DX11 (and DX11 in DX10 mode), OpenGL|
 |Input|Keyboard and mouse only|Keyboard, mouse, work on gamepad support is in progress, you can try already|
 |Performance|Ok for the original games, not that bad.<br>Not enough for mods requirements and community wishes|Many optimizations and refactorings to speed up the game|
