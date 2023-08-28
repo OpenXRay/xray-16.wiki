@@ -54,6 +54,6 @@ _Самые новые сборки можно скачать через [AppVey
 ## Установить на Чистое небо
 1. Установите движок как обычно, согласно инструкции для Зова Припяти выше.
 2. Установите геймдату для ЧН.
-    * ![](download.png)][gamedata.zip](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – если вы используете версии OpenXRay за 2020-2021
-    * ![](download.png)][gamedata.zip](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – если вы используете свежайшую тестовую сборку OpenXRay
+    * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – если вы используете версии OpenXRay за 2020-2021
+    * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – если вы используете свежайшую тестовую сборку OpenXRay
 3. Распакуйте архив в папку с игрой.
