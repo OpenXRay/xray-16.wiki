@@ -4,16 +4,16 @@
 
 Currently, the only compiler supported is MSVC of Visual Studio. (that means, you should use Visual Studio .sln solution to build for Windows. We have CMake, but it is only configured for Linux)
 
-If you don't have Visual Studio yet, you can [download](https://visualstudio.microsoft.com) and install Visual Studio 2019 Community Edition - it's absolutely free for open source projects.
+If you don't have Visual Studio yet, you can [download](https://visualstudio.microsoft.com) and install Visual Studio 2022 (or 2019) Community Edition - it's absolutely free for open source projects.
 
 You will definitely need to install the following items that are available for installation in Visual Studio installer:
 
+* C++ workload
 * Windows Universal CRT
-* Windows Universal CRT SDK
-* Windows 8.1 SDK (or newer)
-* C++/CLI support
+* Windows 10.0 SDK (any)
 * NuGet package manager
-* .NET Framework SDK 4.6 (or newer)
+* MSVC v143 – build tools for VS 2022 for x64 and x86
+  * or MSVC v142 – build tools for VS 2019 for x64 and x86
 
 You will need following [extension](https://marketplace.visualstudio.com/items?itemName=SergeyVlasov.FixFileEncoding) to save files in Visual Studio with encoding UTF-8 without BOM.
 
