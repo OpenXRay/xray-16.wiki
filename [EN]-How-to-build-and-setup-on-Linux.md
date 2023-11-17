@@ -380,7 +380,6 @@ When using a portable installation, you may need to copy the shaders from the `x
 2. Saves and logs do not support UTF-8
 3. On AMD GPUs, bugs may be encountered with SSAO enabled. We recommend turning this setting off on such systems.
 4. Save file previews do not get generated.
-5. When first launching the game, the screen resolution setting may confuse your desktop.
 
 ### Crash when approaching a character at the start of the game
 
