@@ -32,7 +32,7 @@
 
 ## Installation for mods
 OpenXRay is compatible with most original mods for COP, but there are few things to consider:
-- No compatibility with mods that use modified engine (OpenXRay is a modified engine itself, so no compatibility with other engines). There are few exceptions to this.
+- Compatibility with mods that use modified engine is not guaranteed (OpenXRay is a modified engine itself, so no compatibility with other engines).
 - Engine is less tolerant to errors in mods, so it may crash or won't even load where original X-Ray would ignore the error (but that might lead to strange bugs or even saves corruption). We plan to return compatibility with original engine and ignore some of the errors in player's version of the engine.
 
 Installation steps per se:
