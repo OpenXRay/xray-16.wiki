@@ -1,11 +1,5 @@
 ## Скачать
 ### Cтабильная версия
-|December 2020 Preview|||
-|---|---|---|
-|Версия для игроков:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx64.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Rx86.7z)|
-|Версия для мододелов:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx64.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/822-december-preview/OpenXRay.Mx86.7z)|
-|Другие версии|[...](https://github.com/OpenXRay/xray-16/releases/tag/822-december-preview)||
-### Релиз-кандидат
 |December 2021 RC1|||
 |---|---|---|
 |Версия для игроков:|[Windows 64-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.64-bit.7z)|[Windows 32-бит ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.32-bit.7z)|
@@ -41,14 +35,12 @@
 </details>
 
 ##### Предыдущие версии можно скачать на странице [Releases](https://github.com/OpenXRay/xray-16/releases).
-_Самые новые сборки можно скачать через [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) или [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (для последнего нужна авторизация)_
 
 ## Установить на Зов Припяти
 1. Скачайте желаемый архив.
 2. Переименуйте оригинальную папку `bin` в какое-нибудь другое название, например, `bin_backup`.
 3. Распакуйте скачанный архив в корень папки с игрой.
-    1. Если распаковываете поверх какого-либо мода, рекомендуется распаковать только папку bin.
-4. Запустите игру через оригинальный лаунчер `Stalker-COP.exe`
+4. Запустите игру через оригинальный лаунчер `Stalker-COP.exe`.
    * Если у возникает ошибка `OpenAL: Can't create sound device.`, то установите OpenAL через `oalinst.exe`, который есть в архиве.
      * В новых тестовых сборках отсутствует `oalinst.exe`, т.к. ошибка больше не возникает.
 
@@ -57,5 +49,15 @@ _Самые новые сборки можно скачать через [AppVey
 2. Переименуйте оригинальную папку `bin` в какое-нибудь другое название, например, `bin_backup`.
 3. Распакуйте **только папку bin** из скачанного архива в корень папки с игрой.
 4. Скачайте геймдату для ЧН и распакуйте архив в корень папки с игрой.
-    * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – если вы используете версии OpenXRay за 2020-2021
-    * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – если вы используете свежайшую тестовую сборку OpenXRay
+    * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – если вы используете версию December 2021 RC1.
+    * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – если вы используете свежайшую тестовую сборку.
+
+## Установка вместе с модами
+OpenXRay совместим с большинством оригинальных модов для Зова Припяти, но есть некоторые вещи, которые нужно учесть:
+- Совместимость с модами, которые используют модифицированный движок не гарантируется (OpenXRay это итак модифицированный движок, так что нет совместимости с другими движками).
+- Движок меньше дружит с багами и ошибками в модах, так что он может вылететь там, где оригинальный X-Ray бы проигнорировал ошибку (но это привело бы к странным багам или повреждениям сохранений). Мы планируем вернуть совместимость с оригинальным движком и игнорировать некоторые ошибки в версии движка для игроков.
+Шаги по установке:
+1. Скачайте желаемый архив.
+2. Переименуйте оригинальную папку `bin` в какое-нибудь другое название, например, `bin_backup`.
+3. Установите сначала мод.
+4. Распакуйте **только папку bin** из скачанного архива OpenXRay в корень папки с игрой.
