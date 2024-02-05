@@ -35,7 +35,6 @@
 </details>
 
 ##### Previous releases can be downloaded on the [Releases](https://github.com/OpenXRay/xray-16/releases) page.
-_You can get the latest builds on [AppVeyor](https://ci.appveyor.com/project/OpenXRay/xray-16) or [GitHub Actions](https://github.com/OpenXRay/xray-16/actions). (the latter requires authorization)_
 
 ## Installation on Call of Pripyat
 1. Download archive that you want
