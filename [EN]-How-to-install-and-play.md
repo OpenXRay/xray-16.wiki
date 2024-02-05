@@ -19,6 +19,8 @@
 2. Rename original `bin` folder to some other name (for example, `bin_backup`).
 3. Extract the archive to the game root folder.
 4. Launch the game using original launcher `Stalker-COP.exe`.
+   * If you have `OpenAL: Can't create sound device.` error, then install OpenAL using `oalinst.exe` from the archive.
+     * In nightly builds `oalinst.exe` is missing, because the error is fixed.
 
 ## Installation on Clear Sky
 1. Download archive that you want.
