@@ -326,22 +326,19 @@ If you can't and/or don't want to install OpenXRay system-wide (as a package or 
 2. Follow the steps outlined in [Preparation](#preparation) and [Building](#building) of this tutorial.
 3. After compiling, copy the contents of the `xray-16/bin/<arch>/Release/` directory to `~/S.T.A.L.K.E.R./bin/`. (`<arch>` depends on your CPU architecture, for example on a 64-bit Intel/AMD system replace `<arch>` with `x64`)
 4. Copy the `gamedata` directory and `fsgame.ltx` file from `xray-16/res` to `~/S.T.A.L.K.E.R./`.
-5. Copy the `xr_3da.sh` script from `xray-16/src/xr_3da/` to `~/S.T.A.L.K.E.R.CoP/bin`.
-6. Copy/Symlink the required directories (`levels`, `localization` etc) into `~/S.T.A.L.K.E.R.CoP/`. It should look like this afterwards:
+5. Copy/Symlink the required directories (`levels`, `localization` etc) into `~/S.T.A.L.K.E.R.CoP/`. It should look like this afterwards:
 ![S.T.A.L.K.E.R.CoP](https://i89.fastpic.ru/big/2019/0831/87/2ff0a5afec0df4bf8f02f30df8e7ce87.png)
 ![bin](https://i89.fastpic.ru/big/2019/0831/37/049f06ae69129020ac90e8d4835b5937.png)
 
-To launch the game open a terminal, go to `~/S.T.A.L.K.E.R./bin` and run:
+To launch the game open a terminal, go to `~/S.T.A.L.K.E.R.` and run:
 ```bash
-./xr_3da.sh -fsltx ~/S.T.A.L.K.E.R./fsgame.ltx
+./bin/xr_3da -fsltx ./fsgame.ltx
 ```
 
 For S.T.A.L.K.E.R. - Clear Sky, use the `-cs` switch:
 ```bash
-./xr_3da.sh -cs -fsltx ~/S.T.A.L.K.E.R./fsgame.ltx
+./bin/xr_3da -cs -fsltx ./fsgame.ltx
 ```
-
-**!!! The path to fsgame.ltx must be absolute (starting with `/`, `~` will expand to `/home/YOURNAME`)**
 
 ## Possible issues
 ### The installed engine doesn't start
@@ -373,7 +370,24 @@ FATAL ERROR
 [error] Description   : Can't setup renderer
 ```
 
-When using a portable installation, you may need to copy the shaders from the `xray-16/res/gamedata/` directory into your game's resources directory.
+When using a portable installation, you may need to copy the shaders from the `xray-16/res/gamedata/` directory into your game's resources directory:
+```
+.
+├── bin/
+├── gamedata/
+├── levels/
+├── localization/
+├── mp/
+├── patches/
+├── resources/
+└── fsgame.ltx
+```
+
+To launch the game open a terminal, go to ~/S.T.A.L.K.E.R./bin and run:
+```bash
+LD_LIBRARY_PATH="./bin:$LD_LIBRARY_PATH" ./bin/xr_3da -fsltx ./fsgame.ltx
+```
+
 
 ## Known bugs and errors
 1. When quitting the game, the process may hang indefinitely (as of May 2020, this problem has been observed when building with GCC9 or higher)
