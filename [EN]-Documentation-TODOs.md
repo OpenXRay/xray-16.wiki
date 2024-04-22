@@ -9,6 +9,4 @@ Document this:
 - [ ] https://github.com/OpenXRay/xray-16/pull/1414
 - [ ] https://github.com/OpenXRay/xray-16/pull/1462
 - [ ] https://github.com/OpenXRay/xray-16/pull/1463
-
-Coding TODO:
-- [ ] Move that function to xrCore -> https://github.com/OpenXRay/xray-16/pull/1337#discussion_r1199492173
+- [ ] https://github.com/OpenXRay/xray-16/commit/bae660595ff1c26f67dfa1b9d617e8f649c28dff
