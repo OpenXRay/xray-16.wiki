@@ -215,12 +215,14 @@ xr_3da xrAICore.so xrAPI.so xrCDB.so xrCore.so xrEngine.so xrGame.so xrLuabind.s
 ![bin](https://i89.fastpic.ru/big/2019/0831/37/049f06ae69129020ac90e8d4835b5937.png)
 Для запуска откройте терминал перейдите в каталог `~/S.T.A.L.K.E.R.` и выполните команду 
 ```bash
-./bin/xr_3da -fsltx -fsltx ./fsgame.ltx
+./bin/xr_3da -fsltx /home/Имя пользователя/S.T.A.L.K.E.R./fsgame.ltx
 ```
 Аналогично можно поступить с ресурсами S.T.A.L.K.E.R.: Чистое Небо но для его запуска следует добавить ключ `-cs`
 ```bash
-./bin/xr_3da -cs -fsltx -fsltx ./fsgame.ltx
+./bin/xr_3da -cs -fsltx /home/Имя пользователя/S.T.A.L.K.E.R./fsgame.ltx
 ```
+
+**NOTE: На данный момент путь к fsgame.ltx должен быть абсолютным начиная от корня системы**
 
 NOTE: Для задействования всех ядер процессора во время компиляции их количество можно передать make через ключ -j, например `make -j4` будет задействовано четыре ядра процессора.
 
