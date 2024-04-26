@@ -311,8 +311,9 @@ ln -s "$STEAM_DIR/resources" "$XRAY_DIR/resources"
 
 If the game resources are located in a different directory than what we recommend, use the `-fsltx` switch with the path to your `fsgame.ltx`:
 ```bash
-xr_3da -fsltx <path/to/>/fsgame.ltx
+xr_3da -fsltx /path/to/fsgame.ltx
 ```
+NOTE: path to fsgame.ltx must be absolute, starting from the `/` (filesystem root).
 
 If you want to debug the engine with `gdb`, run:
 ```bash
