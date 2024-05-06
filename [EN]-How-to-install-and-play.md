@@ -25,7 +25,7 @@
 ## Installation on Clear Sky
 1. Download archive that you want.
 2. Rename original `bin` folder to some other name (for example, `bin_backup`).
-3. Extract `bin` folder (only) from the archive to the game root folder.
+3. Extract `bin` folder (**ONLY!!!**) from the archive to the game root folder.
 4. Download gamedata for CS and extract it to the game root folder.
     * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – if you use December 2021 RC1 release of OpenXRay.
     * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – if you use use latest nightly build of OpenXRay.
@@ -39,4 +39,4 @@ Installation steps per se:
 1. Download archive that you want.
 2. Rename original `bin` folder to some other name (for example, `bin_backup`).
 3. Install mod first.
-4. Extract only `bin` folder from the OpenXRay archive to the game root folder.
+4. Extract **only** `bin` folder from the OpenXRay archive to the game root folder.
