@@ -9,4 +9,5 @@ Document this:
 - [ ] https://github.com/OpenXRay/xray-16/pull/1414
 - [ ] https://github.com/OpenXRay/xray-16/pull/1462
 - [ ] https://github.com/OpenXRay/xray-16/pull/1463
+- [ ] https://github.com/OpenXRay/xray-16/pull/1690
 - [ ] https://github.com/OpenXRay/xray-16/commit/bae660595ff1c26f67dfa1b9d617e8f649c28dff
