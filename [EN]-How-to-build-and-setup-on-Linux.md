@@ -260,7 +260,7 @@ steamcmd "+@sSteamCmdForcePlatformType windows" +login <your_steam_username> \
 **Physical / GOG version**
 If you bought a physical copy of the game or a digital one on GOG, you can unpack the resources with the `innoextract` CLI tool. To install `innoextract` via your package manager, run:
 * **Debian/Ubuntu** - `sudo apt install innoextract`
-* **Fedora** - `sudo dnf install innoextract`
+* **Fedora** - `sudo dnf install innoextract` (For GOG archives you'll also need `unrar` from `rpmfusion-nonfree` repository, as unrar-free from default Fedora repositories lacks support for password-protected and multi-part archives).
 * **ArchLinux/Manjaro** - `sudo pacman -S innoextract`
 * **Nixpkgs** - `nix-env -iA nixpkgs.innoextract`
 
