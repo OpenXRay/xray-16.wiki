@@ -13,3 +13,4 @@ Document this:
 - [ ] https://github.com/OpenXRay/xray-16/pull/1690
 - [ ] https://github.com/OpenXRay/xray-16/commit/bae660595ff1c26f67dfa1b9d617e8f649c28dff
 - [ ] https://github.com/OpenXRay/xray-16/commit/040933172e85f93db149b06867ace1101a055232
+- [ ] Lua export https://github.com/OpenXRay/xray-16/commit/3d614e4e8141059ba71c2850e8324c23bc4859d1
