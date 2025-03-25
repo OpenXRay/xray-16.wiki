@@ -30,6 +30,13 @@
     * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – if you use the December 2021 RC1 release of OpenXRay.
     * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – if you use use the latest nightly build of OpenXRay.
 
+## Installation on Call of Chernobyl
+1. Download the latest nightly build (only nightly builds have support for COC).
+2. Rename original `bin` folder to some other name (for example, `bin_backup`).
+3. Extract `bin` folder (**ONLY!!!**) from the archive to the game root folder.
+4. Download gamedata for COC and extract it to the game root folder.
+    * [gamedata.zip ![](download.png)](https://github.com/user-attachments/files/19356418/gamedata.zip)
+
 ## Installation for mods
 OpenXRay is compatible with most original mods for COP, but there are a few things to consider:
 - Compatibility with mods that use modified engine is not guaranteed (OpenXRay is a modified engine itself, so no compatibility with other engines).
