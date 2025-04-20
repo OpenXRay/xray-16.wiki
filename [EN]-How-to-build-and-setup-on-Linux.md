@@ -42,7 +42,7 @@ sudo apt install git cmake make libopenal-dev libcrypto++-dev libogg-dev libtheo
 
 * **For Fedora/CentOS**
 ```bash
-sudo dnf install git cmake make gcc gcc-c++ openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel
+sudo dnf install git cmake make gcc gcc-c++ openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel mimalloc-devel
 ```
 
 * **For ArchLinux/Manjaro**
