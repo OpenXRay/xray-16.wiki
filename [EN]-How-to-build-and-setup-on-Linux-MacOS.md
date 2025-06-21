@@ -55,6 +55,11 @@ sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses sdl2 openal cr
 sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses libsdl2 media-libs/openal crypto++ libogg libtheora libvorbis lzo lzop mimalloc
 ```
 
+* **For MacOS**
+```bash
+brew install git cmake sdl2 libogg libvorbis theora lzo mimalloc jpeg-turbo
+```
+
 ### Getting the source code
 To get the source code, run:
 
