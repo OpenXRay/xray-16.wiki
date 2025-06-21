@@ -15,7 +15,7 @@ Welcome to the OpenXRay wiki: your source for X-Ray Engine documentation.
 It is highly recommended to read coding conventions before contributing. This allows avoiding a big amount of edits during PR review.
 * [Coding conventions](https://github.com/OpenXRay/xray-16/wiki/Cpp-Coding-Conventions)
 * [Building on Windows](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Windows)
-* [Building on Linux and Mac OS](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux-and-Mac-OS)
+* [Building on Linux and Mac OS](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-How-to-build-and-setup-on-Linux-and-MacOS)
 
 ### Engine knowledge base
 * [Engine command line arguments](https://github.com/OpenXRay/xray-16/wiki/%5BEN%5D-Engine's-command-line-keys)
