@@ -29,6 +29,7 @@
 4. Download gamedata for CS and extract it to the game root folder.
     * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/4348865/gamedata.zip) – if you use the December 2021 RC1 release of OpenXRay.
     * [gamedata.zip ![](download.png)](https://github.com/OpenXRay/xray-16/files/12452881/gamedata.zip) – if you use use the latest nightly build of OpenXRay.
+5. Launch the game just how you did it before (e.g. using a shortcut or through Steam, etc.).
 
 ## Installation on Call of Chernobyl
 1. Download the latest nightly build (only nightly builds have support for COC).
@@ -36,6 +37,7 @@
 3. Extract `bin` folder (**ONLY!!!**) from the archive to the game root folder.
 4. Download gamedata for COC and extract it to the game root folder.
     * [gamedata.zip ![](download.png)](https://github.com/user-attachments/files/19356418/gamedata.zip)
+5. Launch the game using original launcher `Stalker-COC.exe`.
 
 ## Installation for mods
 OpenXRay is compatible with most original mods for COP, but there are a few things to consider:
