@@ -37,22 +37,22 @@ To install the required packages for building the engine, run:
 
 * **For Debian/Ubuntu**
 ```bash
-sudo apt install git cmake make libopenal-dev libcrypto++-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev libncurses5-dev gcc g++ dpkg-dev libmimalloc-dev
+sudo apt install git cmake make libopenal-dev libogg-dev libtheora-dev libvorbis-dev libsdl2-dev liblzo2-dev libjpeg-dev gcc g++ dpkg-dev libmimalloc-dev
 ```
 
 * **For Fedora/CentOS**
 ```bash
-sudo dnf install git cmake make gcc gcc-c++ openal-devel cryptopp-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel mimalloc-devel
+sudo dnf install git cmake make gcc gcc-c++ openal-soft-devel libogg-devel libtheora-devel libvorbis-devel SDL2-devel lzo-devel libjpeg-turbo-devel mimalloc-devel
 ```
 
 * **For ArchLinux/Manjaro**
 ```bash
-sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses sdl2 openal crypto++ libogg libtheora libvorbis lzo lzop libjpeg-turbo mimalloc
+sudo pacman -S gcc git cmake make libglvnd libjpeg6-turbo ncurses sdl2 openal libogg libtheora libvorbis lzo lzop libjpeg-turbo mimalloc
 ```
 
 * **For Gentoo**
 ```bash
-sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses libsdl2 media-libs/openal crypto++ libogg libtheora libvorbis lzo lzop mimalloc
+sudo emerge --ask gcc git cmake make libglvnd libjpeg-turbo ncurses libsdl2 media-libs/openal libogg libtheora libvorbis lzo lzop mimalloc
 ```
 
 * **For MacOS**
