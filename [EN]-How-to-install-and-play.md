@@ -1,5 +1,5 @@
 ## Download
-### Stable version
+### Stable
 |December 2021 RC1|||
 |---|---|---|
 |Version for players:|[Windows 64-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.64-bit.7z)|[Windows 32-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.32-bit.7z)|
