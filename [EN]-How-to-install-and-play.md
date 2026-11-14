@@ -1,10 +1,16 @@
 ## Download
 ### Stable
+There are currently no supported stable releases, and the old ones are too old — no bugfixes provided for them.  
+**It's recommended to use nightly builds which are stable enough.**
+<!--
 |December 2021 RC1|||
 |---|---|---|
 |Version for players:|[Windows 64-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.64-bit.7z)|[Windows 32-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Gold.32-bit.7z)|
 |Version for modmakers:|[Windows 64-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Release.64-bit.7z)|[Windows 32-bit ![](download.png)](https://github.com/OpenXRay/xray-16/releases/download/1144-december-2021-rc1/OpenXRay.Release.32-bit.7z)|
 |Other versions and files|[...](https://github.com/OpenXRay/xray-16/releases/tag/1144-december-2021-rc1)||
+
+-->
+
 ### Nightly
 |Latest build|||
 |---|---|---|
@@ -49,3 +55,8 @@ Installation steps per se:
 2. Rename original `bin` folder to some other name (for example, `bin_backup`).
 3. Install the mod first.
 4. Extract **only** the `bin` folder from the OpenXRay archive to the game root folder.
+
+## FAQ – frequently asked questions
+
+- **Q:** Will my old vanilla saves work?  
+  **A:** No, new game is required. Vanilla saves compatibility is considered to be added in the future.
